@@ -14,7 +14,7 @@ from urllib.parse import urlsplit
 import zlib
 
 from .archive_transport import HTTPResponse, visible_text
-from .archived_publisher import _BindingParser
+from .archived_publisher import _BindingParser, _contains_whole_phrase
 from .commoncrawl_index import CapturePointer, parse_commoncrawl_index
 from .contracts import digest
 from .guards import SourceCandidate, VerifiedRecord
@@ -138,9 +138,11 @@ def _verify(pointer,response,request,collection,max_decoded,max_text):
     text=visible_text(payload)
     if not 40<=len(text)<=max_text:raise ValueError(_ERROR)
     parser=_BindingParser();parser.feed(payload.decode('utf-8'))
+    if parser.invalid_headline_nesting:raise ValueError(_ERROR)
     name=' '.join(request.company.name.lower().split())
-    headline=' '.join(' '.join(parser.headline_parts).lower().split())
-    if not 1<=len(name)<=200 or re.search(r'(?<![a-z0-9])'+re.escape(name)+r'(?![a-z0-9])',headline) is None:
+    if not 1<=len(name)<=200:raise ValueError(_ERROR)
+    if not any(_contains_whole_phrase(' '.join(' '.join(block).split()),name)
+               for block in parser.headline_blocks):
         raise ValueError(_ERROR)
     compressed_sha=hashlib.sha256(response.body).hexdigest()
     source_id='commoncrawl-warc:'+digest(collection+'|'+pointer.filename+'|'+str(pointer.offset)+'|'+compressed_sha)
@@ -148,6 +150,7 @@ def _verify(pointer,response,request,collection,max_decoded,max_text):
     record=VerifiedRecord(source_id,candidate.url,candidate.company_id,candidate.topic,digest(text),
         stamp,'READABLE_ARCHIVE',True,stamp,stamp)
     receipt=dict(archive='COMMON_CRAWL_WARC_STRICT_SUBSET',original_url=pointer.url,
+        headline_binding_policy='whole_phrase_in_single_non_nested_title_or_h1_v1',
         archive_data_url=pointer.data_url,range_header=pointer.range_header,record_id=record_id,
         index_capture=pointer.captured_at.isoformat(),warc_capture=stamp.isoformat(),
         compressed_sha256=compressed_sha,decoded_record_sha256=hashlib.sha256(raw).hexdigest(),

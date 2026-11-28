@@ -80,6 +80,14 @@ class ArchivedPublisherVerifierTests(unittest.TestCase):
         receipt = next(r for r in verifier.receipts if r['source_id'] == candidate.source_id)
         self.assertEqual(receipt['editorial_independence'], 'UNKNOWN')
 
+    def test_nested_title_and_h1_cannot_assemble_the_company_name(self):
+        html=(b'<html><head><title>Target<h1>Co</h1></title></head><body>'
+              b'<p>A long invented historical description for this deliberately malformed page.</p>'
+              b'<a href="https://company.example/about">Target Co</a></body></html>')
+        req,budget,gateway,verifier=build(FakeClient(html=html))
+        self.assertIsNone(verifier.verify_discovered_url(task(req),PUBLISHER_URL))
+        self.assertEqual(verifier.receipts,[])
+
     def test_missing_headline_holds_no_fact(self):
         html = GOOD_HTML.replace(b'Target Co Raises Funding', b'Some Other Startup Raises Funding')
         req, budget, gateway, verifier = build(FakeClient(html=html))

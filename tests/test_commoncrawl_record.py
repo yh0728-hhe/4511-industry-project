@@ -140,6 +140,25 @@ class CommonCrawlRecordTests(unittest.TestCase):
         for bad in bads:
             with self.assertRaises(ValueError):verify((bad,r,req))
         with self.assertRaises(ValueError):verify((p,r,replace(req,company=CompanySeed('OTHER','Example Co','other.com'))))
+    def test_company_name_cannot_be_assembled_across_separate_headlines(self):
+        for title in (b'<title>Example</title><h1>Co</h1>',b'<title>Other</title><h1>Example</h1><h1>Co</h1>'):
+            html=title+b'<p>A long invented product description with no company-name evidence in a single headline.</p>'
+            with self.subTest(title=title),self.assertRaises(ValueError):verify(fixture(html=html))
+    def test_nested_headline_tags_cannot_splice_a_company_name(self):
+        for heading in (b'<title>Example<h1>Co</h1></title>',b'<h1>Example<h2>Co</h2></h1>'):
+            html=heading+b'<p>A long invented product description with no independent evidence.</p>'
+            with self.subTest(heading=heading),self.assertRaises(ValueError):verify(fixture(html=html))
+
+    def test_company_name_is_not_a_substring_of_a_unicode_word(self):
+        for name in ('Example Coé','éExample Co','Example Co_suffix'):
+            html=('<title>'+name+'</title><h1>Unrelated product</h1><p>A long invented product description with no independent evidence.</p>').encode('utf-8')
+            with self.subTest(name=name),self.assertRaises(ValueError):verify(fixture(html=html))
+
+    def test_full_name_split_by_inline_markup_within_one_headline_still_passes(self):
+        html=b'<title>Other</title><h1><span>Example</span> <em>Co</em></h1><p>A long invented product description with no independent adoption evidence.</p>'
+        candidate,_,_=verify(fixture(html=html))
+        self.assertIn('Example Co',candidate.text)
+
     def test_headline_binding_and_visible_text_required(self):
         for html in (HTML.replace(b'Example Co',b'Other Co'),b'<title>Example Co</title>',
             b'<title>Other Co</title><script>Example Co does things in hidden script.</script>'+b'x'*50):

@@ -29,6 +29,7 @@ class _BindingParser(HTMLParser):
         super().__init__(convert_charrefs=True)
         self.hidden = 0
         self._headline_depth = 0
+        self.invalid_headline_nesting = False
         self.headline_parts = []
         self.headline_blocks = []
         self.current_href = None
@@ -41,6 +42,8 @@ class _BindingParser(HTMLParser):
             return
         if self.hidden:
             return
+        if tag in ('title','h1','h2','h3','h4','h5','h6') and self._headline_depth:
+            self.invalid_headline_nesting = True
         if tag in ('title', 'h1'):
             if self._headline_depth == 0:self.headline_blocks.append([])
             self._headline_depth += 1
@@ -208,6 +211,7 @@ class ArchivedPublisherVerifier(ArchivedWebsiteProvider):
             parser.feed(response.body.decode('utf-8', errors='strict'))
         except UnicodeDecodeError:
             return False
+        if parser.invalid_headline_nesting:return False
         if not any(_contains_whole_phrase(' '.join(' '.join(block).split()),company_name)
                    for block in parser.headline_blocks):
             return False

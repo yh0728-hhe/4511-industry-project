@@ -3,7 +3,9 @@
 `verify_commoncrawl_record` prepares a strict-subset body check for a future
 independently retrieved Common Crawl record. It performs no HTTP, model calls,
 file writes, proof-ledger registration or default workflow configuration change.
-No real Common Crawl body has been obtained or validated by this project.
+At the initial November27 checkpoint, only invented records were available.
+The November28 independent cloud acquisitions and local reviews are recorded
+below; this is not a general compatibility or business-claim result.
 
 The trusted caller must independently acquire the index and exact archive range
 via HTTPS. The verifier revalidates the untrusted capture pointer, checks the
@@ -83,3 +85,36 @@ Raw publisher text stays private/ignored; share only code and metadata approved
 for the team repository. Four additional invented-bundle regressions exercise
 successful holding, corruption, duplicate/extra fields, oversized input, and
 preservation of existing outputs. No real archive body was acquired this phase.
+
+
+## November28 real records
+
+Two fixed, previously indexed public record ranges were obtained independently
+on existing private GitHub runners, one request each. Local original requests
+remain sealed as failures. Both artifact ZIPs were downloaded privately and
+matched the GitHub API SHA256; selected index fields matched the original saved
+local HTTPS index data. Checkout commit/run provenance and original capture
+pointers were checked. This finite job neither awakens an AI nor creates a
+schedule; artifacts are private and retained for one day, with local E-drive
+copies preserved. No secret or model was needed for acquisition.
+
+AgentHub: March2,2024 record bytes/digests/date passed, but only44visible navigation
+characters and no company headline were available. The existing identity gate
+correctly held it; no rule was relaxed. Danswer: February27,2024 record passed
+all unchanged strict-subset checks locally and in the runner, yielding1514chars
+and the same source/text hashes. This is source provenance, not independent legal
+ownership or verification of the company's marketing claims. No Y label changed.
+
+The first existing preliminary analyst invocation on Danswer made1CLI attempt
+and stopped at the60second process cap with no result; it was not retried or
+reported as end-to-end success. A separate constant-only structured-output
+probe succeeded in4.143seconds. It shows the installed CLI supports the feature,
+not the reason the larger analysis timed out or the accuracy of that analysis.
+The generic code-generation task also timed out while emitting client-estimated
+thinking events; these are not authenticated billing or account remaining quota.
+
+## Single-headline identity hardening
+
+A later offline adversarial review reproduced three false-binding forms: a company name assembled across separate title/h1 elements, a company-name substring embedded in a Unicode/underscore word, and malformed nested headline elements that joined separate names. WARC and publisher paths now require a whole phrase in one nonnested eligible title or h1, using the same Unicode-aware phrase matcher. Normal inline span/em markup inside a single headline remains allowed. The WARC receipt records `whole_phrase_in_single_non_nested_title_or_h1_v1`.
+
+Five new regression methods reproduce these failures and check the positive inline-markup case. Final focused archive/bundle/publisher/index checks:62passed. The unchanged saved real AgentHub record remains held; Danswer revalidates with the same source/fact/text hashes. Original cloud receipts and earlier offline reviews remain preserved; the new receipt field and verifier hashes distinguish the strengthened implementation. No extra source request, model, persisted ledger or Y change was required for this hardening. It does not certify legal ownership or claim truth, and deliberately unsupported malformed HTML stays unknown.
