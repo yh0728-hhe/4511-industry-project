@@ -11,3 +11,9 @@ The new stream controls preserve legacy defaults. They reject duplicate keys, no
 Financing observed remains 153/240, composite Y 164/240, UNKNOWN 76, verified financing negatives zero. No training, source-rule relaxation or persistent label/ledger update. Raw captures, signed URLs, prompts, traces and cloud logs stay private ignored scratch; only reviewed metadata/code/docs are shared.
 
 Next: validate the new commit in CI, synchronize curated code/docs to the team branch, then connect the admitted historic source to a bounded research execution with its own frozen protocol. Do not rerun failed calls or count planned tasks as completed research.
+
+## Subsequent specialist action probe
+
+One new saved-source specialist call returned in 12.510 seconds, using one model call, one local provider/search reservation and zero HTTP requests. Claude explicitly described the absence of independent adoption evidence, but chose `INSUFFICIENT_EVIDENCE` instead of an allowed action. The provider returned structured output successfully; runtime correctly rejected it as INVALID_SPECIALIST_ACTION. This is a failed integration, not completed research or a successful abstention action. No retry.
+
+The observed contract gap is repaired by exposing only SUBMIT_FACT / FOLLOW_LINK / STOP in the JSON schema, strict string-Literal decoding, and a model-facing action contract explaining STOP for insufficient evidence/no more leads. The contract participates in the prompt/cache fingerprint. Five offline regressions cover enum exposure, rejection of the actual unsupported value without alias coercion, valid null-path STOP, type rejection and fingerprint invalidation. This repair has not yet been live-revalidated.

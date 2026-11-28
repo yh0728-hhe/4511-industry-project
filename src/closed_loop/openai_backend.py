@@ -10,7 +10,7 @@ import os
 from pathlib import Path
 import uuid
 from threading import Lock
-from typing import get_args,get_origin,get_type_hints
+from typing import Literal,get_args,get_origin,get_type_hints
 import types
 
 from .guards import BudgetStopped
@@ -29,6 +29,10 @@ def schema_for(kind):
     if kind is bool:return {'type':'boolean'}
     if kind is type(None):return {'type':'null'}
     origin=get_origin(kind)
+    if origin is Literal:
+        choices=get_args(kind)
+        if not choices or any(type(x) is not str for x in choices):raise ValueError('only string literal schemas supported')
+        return {'type':'string','enum':list(choices)}
     if origin is list:return {'type':'array','items':schema_for(get_args(kind)[0])}
     if origin is types.UnionType:return {'anyOf':[schema_for(x) for x in get_args(kind)]}
     if is_dataclass(kind):
@@ -40,6 +44,11 @@ def schema_for(kind):
 
 def decode_as(kind,value):
     origin=get_origin(kind)
+    if origin is Literal:
+        choices=get_args(kind)
+        if not choices or any(type(x) is not str for x in choices):raise ValueError('only string literal schemas supported')
+        if type(value) is not str or value not in choices:raise ValueError('literal value mismatch')
+        return value
     if origin is list:
         if not isinstance(value,list):raise ValueError('expected list')
         return [decode_as(get_args(kind)[0],x) for x in value]

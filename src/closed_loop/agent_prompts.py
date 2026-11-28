@@ -108,13 +108,21 @@ RESEARCH_NAVIGATION_INSTRUCTION = (
     'or use knowledge outside the admitted evidence. The question stays fixed.'
 )
 
+SPECIALIST_ACTION_CONTRACT = dict(
+    allowed_decisions=['SUBMIT_FACT','FOLLOW_LINK','STOP'],
+    SUBMIT_FACT='Return admitted source facts; this does not certify they answer every research question.',
+    FOLLOW_LINK='Use only a provided untried link hint; set path to its exact relative path.',
+    STOP='No more admissible leads or insufficient evidence: explain missing evidence in reason; never invent a new decision value.',
+    path='Use null unless FOLLOW_LINK.')
+
+
 def prompt_fingerprint():
     """Include real upstream prompt bodies, so a label-only version cannot stale-cache."""
     vendor = Path(__file__).with_name('vendor')
     payload = dict(version=VERSION, guard=HISTORICAL_GUARD, cli_system=CLI_RESEARCH_SYSTEM, structured_text=STRUCTURED_TEXT_INSTRUCTION,
         lead=LEAD_INSTRUCTION, review=EVIDENCE_REVIEW_INSTRUCTION,
         roles=ROLE_BRIEFS, research=RESEARCH_PROTOCOL, thesis=THESIS_SYNTHESIS_INSTRUCTION,
-        navigation=RESEARCH_NAVIGATION_INSTRUCTION,
+        navigation=RESEARCH_NAVIGATION_INSTRUCTION, specialist_action=SPECIALIST_ACTION_CONTRACT,
         vendor={name: hashlib.sha256((vendor/name).read_bytes()).hexdigest()
                 for name in ('dialectic_committee_nodes.py', 'dialectic_decision.py')})
     return hashlib.sha256(json.dumps(payload, sort_keys=True).encode()).hexdigest()

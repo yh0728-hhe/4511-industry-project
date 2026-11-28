@@ -1,5 +1,7 @@
 # Workflow progress through November 28, 2026
 
+Latest checkpoint: two fixed private-runner archive acquisitions completed. AgentHub was held for insufficient static identity/content; Danswer passed unchanged historical verification and yielded 1,514 characters. One actual lead call generated two historically bounded research questions in 17.970 seconds. A separate saved-source specialist call returned an unsupported action and was correctly held; its contract is now explicit in prompts and finite JSON schema, with no coercion/retry. The repair is offline-verified, not live-revalidated. Latest shared profile: 977 tests (976 passed, 1 skipped), all five stages. Private profile: 1,207 tests (1,204 passed, 3 skipped), all six stages. No quality accuracy, training, label changes or completed independent adoption research is claimed. See [full checkpoint](../../workflow_automation_20261121/real_archive_lead_checkpoint.md). Raw archive and model traces remain private.
+
 Latest: an explicitly enabled sealed archive replay client reproduced the exact
 same existing April2,2024 Hatchet source/fact hash from private saved bytes,
 with2local reads,0HTTP and0models. Cache miss/corruption stops without network

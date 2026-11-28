@@ -9,17 +9,18 @@ surface. `RESEARCH_PROTOCOL` is reused verbatim and placed in the real request
 payload (not merely hashed into a fingerprint, unlike before this change).
 """
 from dataclasses import dataclass, replace
+from typing import Literal
 import json
 from types import SimpleNamespace
 
-from .agent_prompts import RESEARCH_PROTOCOL
+from .agent_prompts import RESEARCH_PROTOCOL, SPECIALIST_ACTION_CONTRACT
 from .guards import BudgetStopped
 from .native_support import NativeBinding, get_llm, HumanMessage
 
 
 @dataclass
 class SpecialistAction:
-    decision: str
+    decision: Literal['SUBMIT_FACT','FOLLOW_LINK','STOP']
     path: str | None = None
     reason: str | None = None
 
@@ -92,7 +93,8 @@ class SpecialistResearchLoop:
         payload=dict(research_protocol=RESEARCH_PROTOCOL,role=task.role,question=task.question,
             subject_id=task.subject_id or task.company_id,
             admitted_fact_ids=[fact.fact_id for fact in admitted],
-            link_hints=[dict(h) for h in hints])
+            link_hints=[dict(h) for h in hints],
+            action_contract=SPECIALIST_ACTION_CONTRACT)
         with binding.activate():
             try:
                 action=get_llm(temperature=0).with_structured_output(SpecialistAction).invoke([HumanMessage(json.dumps(payload))])
