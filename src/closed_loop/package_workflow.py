@@ -84,7 +84,7 @@ def _parse_config(config):
 
     components=('ragas_faithfulness.py','evidence_checked_committee.py','native_support.py','package_runner.py',
         'package_registry.py','package_source.py','npm_source.py','npm_names.py',
-        'registry_process.py','registry_worker.py','cli_backend.py','cli_limits.py')
+        'registry_process.py','registry_worker.py','cli_backend.py','cli_stream.py','openai_backend.py','cli_limits.py')
     build=hashlib.sha256(json.dumps({name:hashlib.sha256(Path(__file__).with_name(name).read_bytes()).hexdigest() for name in components},sort_keys=True).encode()).hexdigest()
     prompt_version = f'package-workflow-v1:{prompt_fingerprint()}:{build}:support={check_argument_support}'
     deadline = datetime.now(timezone.utc) + timedelta(seconds=max_seconds)

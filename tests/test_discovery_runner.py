@@ -38,6 +38,21 @@ class DiscoveryRunnerTests(unittest.TestCase):
         self.assertTrue((self.root/'archive_http_002.body').is_file())
         self.assertFalse(r['Y_changed']);self.assertFalse(r['training_run'])
         self.assertIsNone(r['managed_discovery_process_attempts']) # injected agent does not certify a count
+    def test_stream_and_schema_decoder_mutation_changes_recorded_component_hash(self):
+        self.run_case()
+        baseline=json.loads((self.root/'plan.json').read_text())['component_sha256']
+        read=Path.read_text
+        for filename in ('cli_stream.py','openai_backend.py'):
+            self.root=self.root.with_name('mutated_'+filename.replace('.','_'))
+            def changed(path,*args,**kwargs):
+                text=read(path,*args,**kwargs)
+                return text+'\n# synthetic dependency mutation' if path.name==filename else text
+            with self.subTest(filename=filename),patch.object(Path,'read_text',changed):
+                self.run_case(http_client=DiscoveryHTTP())
+            updated=json.loads((self.root/'plan.json').read_text())['component_sha256']
+            self.assertIn(filename,updated)
+            self.assertNotEqual(baseline.get(filename),updated[filename])
+
     def test_archive_timeout_is_terminal_and_attempt_survives_without_body(self):
         calls=[]
         class HangingClient:
@@ -169,7 +184,7 @@ class DiscoveryRunnerTests(unittest.TestCase):
         p=json.loads((self.root/'plan.json').read_text())
         from closed_loop.contracts import digest
         fingerprint=p.pop('fingerprint');self.assertEqual(fingerprint,digest(json.dumps(p,sort_keys=True)))
-        self.assertEqual(len(p['component_sha256']),30);self.assertIn('archive_process.py',p['component_sha256']);self.assertIn('archive_worker.py',p['component_sha256']);self.assertIn('registry_process.py',p['component_sha256']);self.assertIn('registry_worker.py',p['component_sha256']);self.assertIn('npm_names.py',p['component_sha256']);self.assertIn('ragas_faithfulness.py',p['component_sha256']);self.assertIn('UNKNOWN',p['resource_units'])
+        self.assertTrue({'cli_stream.py','openai_backend.py'} <= set(p['component_sha256']));self.assertIn('archive_process.py',p['component_sha256']);self.assertIn('archive_worker.py',p['component_sha256']);self.assertIn('registry_process.py',p['component_sha256']);self.assertIn('registry_worker.py',p['component_sha256']);self.assertIn('npm_names.py',p['component_sha256']);self.assertIn('ragas_faithfulness.py',p['component_sha256']);self.assertIn('UNKNOWN',p['resource_units'])
         self.assertIn('cli_limits.py',p['component_sha256'])
         self.assertIn('progressive_committee.py',p['component_sha256']);self.assertIn('single_analyst.py',p['component_sha256'])
         self.assertFalse(p['Y_read'])

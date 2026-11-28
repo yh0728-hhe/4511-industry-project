@@ -125,6 +125,24 @@ class VerifyDiscoveredUrlTests(unittest.TestCase):
 
 
 class DiscoveredResearchProviderTests(unittest.TestCase):
+    def test_discovery_provider_rejects_second_navigation_loop_before_any_dispatch(self):
+        from closed_loop.fixtures import FixtureLead,FixtureCommittee
+        from closed_loop.runtime import ClosedLoopRuntime
+        from closed_loop.specialist_loop import SpecialistResearchLoop
+        req,budget,gateway,archive=build();dispatched=[]
+        def factory(task):
+            dispatched.append(task)
+            return FakeDiscoveryAgent(req,budget,discovery_result([GOOD_URL]))
+        provider=DiscoveredResearchProvider(req,gateway,budget,factory,archive)
+        class NeverCalled:
+            def generate(self,*args):raise AssertionError('model dispatched before composition validation')
+        specialist=SpecialistResearchLoop(NeverCalled(),budget,max_iterations=1)
+        with self.assertRaisesRegex(ValueError,'Choose one research navigation controller'):
+            ClosedLoopRuntime(req,gateway,budget,FixtureLead(),FixtureCommittee(),provider,specialist=specialist)
+        self.assertEqual(dispatched,[]);self.assertEqual(archive.client.calls,[])
+        self.assertEqual(budget.used,{'model':0,'search':0})
+
+
     def test_full_cycle_admits_verified_discovered_fact(self):
         req, budget, gateway, archive = build()
         agent_holder = {}

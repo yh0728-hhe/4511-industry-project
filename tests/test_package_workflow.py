@@ -29,7 +29,7 @@ class PackageWorkflowTests(unittest.TestCase):
         from closed_loop.package_workflow import _parse_config
         before=_parse_config(self.config)[0].prompt_version
         read=Path.read_bytes
-        for filename in ['package_registry.py','package_source.py','npm_source.py','npm_names.py','registry_process.py','registry_worker.py']:
+        for filename in ['package_registry.py','package_source.py','npm_source.py','npm_names.py','registry_process.py','registry_worker.py','cli_stream.py','openai_backend.py']:
             def changed(path):
                 value=read(path)
                 return value+b'\n# fixture changed dependency' if path.name==filename else value

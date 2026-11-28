@@ -67,7 +67,7 @@ def execute_discovery_run(*,request,output_dir,backend_factory,discovery_factory
         (root/name).write_text(json.dumps(value,indent=2,sort_keys=True)+'\n',encoding='utf-8')
     code_names=('discovery_runner.py','discovered_research.py','web_discovery.py','archive_transport.py',
         'ragas_faithfulness.py','evidence_checked_committee.py','native_committee.py','model_lead.py',
-        'archive_process.py','archive_worker.py','agent_prompts.py','cli_backend.py','cli_limits.py','thesis_synthesis.py','evidence_gap_triage.py','archived_publisher.py','runtime.py','guards.py','contracts.py','native_support.py','model_identity.py',
+        'archive_process.py','archive_worker.py','agent_prompts.py','cli_backend.py','cli_stream.py','openai_backend.py','cli_limits.py','thesis_synthesis.py','evidence_gap_triage.py','archived_publisher.py','runtime.py','guards.py','contracts.py','native_support.py','model_identity.py',
         'progressive_committee.py','single_analyst.py','discovered_package.py','package_registry.py','package_source.py','npm_source.py','npm_names.py','registry_process.py','registry_worker.py')
     plan=dict(company=asdict(request.company),mandate=request.mandate,as_of=request.as_of.isoformat(),
         model=request.model_version,source_policy=request.source_policy,prompt_version=request.prompt_version,
