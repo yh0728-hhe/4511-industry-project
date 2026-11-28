@@ -11,6 +11,7 @@ from pathlib import Path
 import time
 
 from .agent_prompts import prompt_fingerprint
+from .source_inventory import local_source_inventory
 from .contracts import digest
 from .guards import CallBudget, TemporalGateway, BudgetStopped
 from .runtime import FactStore, committee_input
@@ -80,6 +81,7 @@ def execute_equal_allowance_pair(*, request, source_items, output_dir, backend_f
         global_deadline=request.deadline.isoformat(),fairness=fairness,
         source_retrieval_http_allowed=0,Y_read=False,training_run=False,
         independent_human_gold=False,predictive_accuracy_evaluated=False)
+    plan['local_package_source_sha256']=local_source_inventory()
     plan['fingerprint']=digest(json.dumps(plan,sort_keys=True))
     (root/'plan.json').write_text(json.dumps(plan,indent=2)+'\n',encoding='utf-8')
     results=[];global_stop=None;seen_backends=[];requested_settings=None

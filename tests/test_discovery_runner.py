@@ -38,6 +38,15 @@ class DiscoveryRunnerTests(unittest.TestCase):
         self.assertTrue((self.root/'archive_http_002.body').is_file())
         self.assertFalse(r['Y_changed']);self.assertFalse(r['training_run'])
         self.assertIsNone(r['managed_discovery_process_attempts']) # injected agent does not certify a count
+    def test_nonselected_acceptance_logic_changes_full_local_inventory(self):
+        from closed_loop import source_inventory
+        isolated=self.root.parent/'isolated_source';isolated.mkdir();leaf=isolated/'analysis_acceptance.py';leaf.write_text('SYNTHETIC_VERSION=1')
+        with patch.object(source_inventory,'PACKAGE_ROOT',isolated):
+            self.run_case();before=json.loads((self.root/'plan.json').read_text())['local_package_source_sha256']
+            self.root=self.root.with_name('second_source_version');leaf.write_text('SYNTHETIC_VERSION=2')
+            self.run_case(http_client=DiscoveryHTTP());after=json.loads((self.root/'plan.json').read_text())['local_package_source_sha256']
+        self.assertNotEqual(before['analysis_acceptance.py'],after['analysis_acceptance.py'])
+
     def test_stream_and_schema_decoder_mutation_changes_recorded_component_hash(self):
         self.run_case()
         baseline=json.loads((self.root/'plan.json').read_text())['component_sha256']

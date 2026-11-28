@@ -10,6 +10,7 @@ import json
 import hashlib
 
 from .agent_prompts import prompt_fingerprint
+from .source_inventory import local_source_inventory
 from .analysis_acceptance import gate_analysis
 from .archive_transport import ArchivedWebsiteProvider
 from .archived_publisher import ArchivedPublisherVerifier
@@ -72,6 +73,7 @@ def execute_discovery_run(*,request,output_dir,backend_factory,discovery_factory
     plan=dict(company=asdict(request.company),mandate=request.mandate,as_of=request.as_of.isoformat(),
         model=request.model_version,source_policy=request.source_policy,prompt_version=request.prompt_version,
         prompt_bundle_sha256=prompt_fingerprint(),
+        local_package_source_sha256=local_source_inventory(),
         component_sha256={name:digest(Path(__file__).with_name(name).read_text(encoding='utf-8')) for name in code_names},
         domain_anchors=anchors,deadline=request.deadline.isoformat(),max_model_calls=request.max_model_calls,
         max_search_reservations=request.max_search_calls,max_research_passes=request.max_research_passes,

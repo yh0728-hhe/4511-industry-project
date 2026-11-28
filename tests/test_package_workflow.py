@@ -25,6 +25,15 @@ class PackageWorkflowTests(unittest.TestCase):
         self.assertEqual(budget.used['search'],2);self.factories.append((budget,path));return Backend()
     def run_case(self,**kw):
         args=dict(config=self.config,output_dir=self.out,http_client=self.client,backend_factory=self.factory,approved=True);args.update(kw);return execute_workflow(**args)
+    def test_nonselected_local_acceptance_source_changes_package_cache_identity(self):
+        from closed_loop import source_inventory
+        from closed_loop.package_workflow import _parse_config
+        local=self.root/'isolated_source';local.mkdir();leaf=local/'analysis_acceptance.py';leaf.write_text('SYNTHETIC_VERSION=1')
+        with patch.object(source_inventory,'PACKAGE_ROOT',local):
+            before,extra=_parse_config(self.config);leaf.write_text('SYNTHETIC_VERSION=2');after,_=_parse_config(self.config)
+        self.assertNotEqual(before.prompt_version,after.prompt_version)
+        self.assertIn('analysis_acceptance.py',extra['local_package_source_sha256'])
+
     def test_source_verifiers_participate_in_package_prompt_fingerprint(self):
         from closed_loop.package_workflow import _parse_config
         before=_parse_config(self.config)[0].prompt_version

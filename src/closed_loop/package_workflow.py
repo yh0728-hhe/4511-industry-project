@@ -13,6 +13,7 @@ import subprocess
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
+from .source_inventory import local_source_inventory
 from .agent_prompts import prompt_fingerprint
 from .cli_backend import ClaudeCliBackend
 from .registry_process import IsolatedRegistryHTTPClient
@@ -85,13 +86,14 @@ def _parse_config(config):
     components=('ragas_faithfulness.py','evidence_checked_committee.py','native_support.py','package_runner.py',
         'package_registry.py','package_source.py','npm_source.py','npm_names.py',
         'registry_process.py','registry_worker.py','cli_backend.py','cli_stream.py','openai_backend.py','cli_limits.py')
-    build=hashlib.sha256(json.dumps({name:hashlib.sha256(Path(__file__).with_name(name).read_bytes()).hexdigest() for name in components},sort_keys=True).encode()).hexdigest()
+    inventory=local_source_inventory()
+    build=hashlib.sha256(json.dumps(dict(selected={name:hashlib.sha256(Path(__file__).with_name(name).read_bytes()).hexdigest() for name in components},local_package=inventory),sort_keys=True).encode()).hexdigest()
     prompt_version = f'package-workflow-v1:{prompt_fingerprint()}:{build}:support={check_argument_support}'
     deadline = datetime.now(timezone.utc) + timedelta(seconds=max_seconds)
     request = RunRequest(seed, mandate, as_of, 'registry-artifact-v1', model, prompt_version,
         deadline, max_model_calls, 2, 1, 2)
     return request, dict(package_name=package_name, artifact_format=artifact_format,
-        check_argument_support=check_argument_support)
+        check_argument_support=check_argument_support,local_package_source_sha256=inventory)
 
 
 def execute_workflow(config, output_dir, *, http_client, backend_factory, approved=False):
@@ -111,7 +113,8 @@ def execute_workflow(config, output_dir, *, http_client, backend_factory, approv
     root.mkdir(parents=True, exist_ok=False)
     snapshot = dict(config=config, intent='PACKAGE_WORKFLOW_RUN',
         source_policy=request.source_policy, prompt_version=request.prompt_version,
-        model=request.model_version, deadline=request.deadline.isoformat())
+        model=request.model_version, deadline=request.deadline.isoformat(),
+        local_package_source_sha256=extra['local_package_source_sha256'])
     (root / 'config_snapshot.json').write_text(
         json.dumps(snapshot, indent=2, sort_keys=True) + '\n', encoding='utf-8')
 

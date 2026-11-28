@@ -10,6 +10,7 @@ from pathlib import Path
 import time
 
 from .agent_prompts import prompt_fingerprint
+from .source_inventory import local_source_inventory
 from .contracts import digest
 from .guards import CallBudget,TemporalGateway,BudgetStopped,SourceCandidate,VerifiedRecord
 from .package_source import verify_wheel_source
@@ -96,6 +97,7 @@ def _run_pair_core(*,request,facts,plan_extra,output_dir,backend_factory,arm_ord
         fairness=dict(shared_budget=True,equal_per_arm_allowance=False,equal_cost=False,
             randomized_order=False,note='order must be frozen by caller; changed order alone cannot establish superiority'),
         **plan_extra)
+    plan['local_package_source_sha256']=local_source_inventory()
     plan['fingerprint']=digest(json.dumps(plan,sort_keys=True))
     (root/'plan.json').write_text(json.dumps(plan,indent=2)+'\n',encoding='utf-8')
     try:
