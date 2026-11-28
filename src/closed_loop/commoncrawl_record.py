@@ -60,7 +60,8 @@ def verify_commoncrawl_record(pointer,response,*,request,collection,
     authentication. SHA256s also identify the compressed record and HTML bytes.
     The candidate URL is the original page locator, NOT newly fetched live text;
     its archive range location must be retained from the returned receipt.
-    No real Common Crawl body has yet been validated by this project.
+    Real-record acquisition, identity holds and validation are recorded separately
+    in the dated metadata receipts; no business-claim truth is certified.
     """
     try:
         return _verify(pointer,response,request,collection,max_decompressed_bytes,max_text_chars)

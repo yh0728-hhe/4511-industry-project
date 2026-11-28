@@ -65,7 +65,7 @@ def execute_equal_allowance_pair(*, request, source_items, output_dir, backend_f
         physical_cli_ceiling_enforced_by='explicit trusted backend factory',
         shared_model_version_string=True,equal_per_arm_cli_process_ceiling=True,
         model_weights_independently_verified=False,
-        order_randomized=False)
+        order_randomized=False,matching_requested_effort_checked=True,actual_effort_independently_verified=False)
     plan=dict(mode='EQUAL_ALLOWANCE_FIXED_EVIDENCE_NOT_QUALITY_VALIDATION',
         company=asdict(request.company),mandate=request.mandate,
         as_of=request.as_of.isoformat(),model=request.model_version,
@@ -82,7 +82,7 @@ def execute_equal_allowance_pair(*, request, source_items, output_dir, backend_f
         independent_human_gold=False,predictive_accuracy_evaluated=False)
     plan['fingerprint']=digest(json.dumps(plan,sort_keys=True))
     (root/'plan.json').write_text(json.dumps(plan,indent=2)+'\n',encoding='utf-8')
-    results=[];global_stop=None;seen_backends=[]
+    results=[];global_stop=None;seen_backends=[];requested_settings=None
     def save():
         value=dict(status='EQUAL_ALLOWANCE_EXECUTION_RECORDED_NOT_A_QUALITY_RESULT',
             plan_fingerprint=plan['fingerprint'],arms=results,
@@ -116,6 +116,13 @@ def execute_equal_allowance_pair(*, request, source_items, output_dir, backend_f
                 raise ValueError('equal allowance backend must own exact arm budget')
             if any(backend is previous for previous in seen_backends):
                 raise ValueError('backend reuse across independent arms forbidden')
+            settings=(getattr(backend,'effort',None),getattr(backend,'stream_output',False))
+            if ((settings[0] is not None and settings[0] not in ('low','medium','high')) or
+                    type(settings[1]) is not bool):
+                raise ValueError('explicit valid requested backend settings required')
+            if requested_settings is None:requested_settings=settings
+            elif settings!=requested_settings:
+                raise ValueError('backend requested effort/output format differs between arms')
             seen_backends.append(backend)
             if getattr(backend,'model_id',None)!=request.model_version:
                 raise ValueError('explicit backend model must match frozen request')
@@ -147,6 +154,8 @@ def execute_equal_allowance_pair(*, request, source_items, output_dir, backend_f
             evidence_sha256=evidence_sha,elapsed_seconds=round(time.monotonic()-start,3),
             arm_deadline=arm_req.deadline.isoformat(),
             cli_process_attempts=getattr(backend,'process_count',None),
+            requested_effort=getattr(backend,'effort',None),
+            requested_stream_output=getattr(backend,'stream_output',False),
             semantic_support_certified=False)
         results.append(entry);save()
     return save()

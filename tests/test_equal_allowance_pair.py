@@ -35,6 +35,30 @@ class EqualAllowanceTests(unittest.TestCase):
             output_dir=self.root,backend_factory=self.factory,per_arm_calls=12,
             per_arm_seconds=120,approved=True)
         args.update(updates);return execute_equal_allowance_pair(**args)
+    def test_matching_explicit_requested_effort_and_output_are_retained(self):
+        def factory(budget,root):
+            backend=self.factory(budget,root);backend.effort='low';backend.stream_output=True
+            return backend
+        result=self.run_pair(backend_factory=factory)
+        self.assertTrue(all(a['requested_effort']=='low' and a['requested_stream_output'] for a in result['arms']))
+        self.assertTrue(result['fairness']['matching_requested_effort_checked'])
+        self.assertFalse(result['fairness']['actual_effort_independently_verified'])
+
+    def test_mismatched_requested_settings_stop_before_second_arm_inference(self):
+        for mode in ('effort','stream'):
+            with self.subTest(mode=mode):
+                backends=[]
+                def factory(budget,root):
+                    backend=MeteredPair(budget);backend.effort='low';backend.stream_output=False
+                    if backends:
+                        if mode=='effort':backend.effort='high'
+                        else:backend.stream_output=True
+                    backends.append(backend);return backend
+                result=self.run_pair(backend_factory=factory,output_dir=self.root.with_name('pair_'+mode))
+                self.assertEqual(result['arms'][1]['status'],'SETUP_FAILED_NO_RETRY')
+                self.assertEqual(backends[1].process_count,0)
+                self.assertEqual(result['global_stop_reason'],'EQUAL_ALLOWANCE_BACKEND_SETUP_FAILED')
+
     def test_same_evidence_and_separate_equal_unborrowed_allocations(self):
         result=self.run_pair()
         self.assertEqual(len(self.backends),2)

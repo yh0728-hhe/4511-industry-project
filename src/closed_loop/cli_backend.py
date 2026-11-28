@@ -15,7 +15,8 @@ import sys
 import uuid
 
 from .agent_prompts import CLI_RESEARCH_SYSTEM
-from .cli_limits import is_quota_result_envelope
+from .cli_limits import is_quota_result_envelope, find_primary_rate_limit_rejection
+from .cli_stream import decode_events, StreamParseError
 from .guards import BudgetStopped
 from .openai_backend import schema_for, decode_as
 
@@ -61,13 +62,17 @@ class ClaudeCliBackend:
     stop_on_validation_error=True
 
     def __init__(self,*,approved,executable_path,model_id,call_budget,max_process_count,journal_path,
-            executor=None,per_call_timeout_seconds=60,max_input_bytes=32768):
+            executor=None,per_call_timeout_seconds=60,max_input_bytes=32768,stream_output=False,effort=None):
         if approved is not True:raise PermissionError('Separate CLI usage approval required; subscription quota is not implied by this class')
         if not isinstance(executable_path,str) or not executable_path.strip():raise ValueError('explicit CLI executable path required')
         if not isinstance(model_id,str) or not model_id.strip():raise ValueError('explicit model id required')
         if type(max_process_count) is not int or max_process_count<1:raise ValueError('explicit positive process cap required')
         if type(per_call_timeout_seconds) is not int or per_call_timeout_seconds<1:raise ValueError('explicit per-call timeout required')
         if type(max_input_bytes) is not int or not 1<=max_input_bytes<=1_000_000:raise ValueError('explicit input byte cap required')
+        if type(stream_output) is not bool:raise ValueError('explicit stream boolean required')
+        if effort is not None and (type(effort) is not str or effort not in ('low','medium','high')):
+            raise ValueError('requested effort must be low, medium, high or unspecified')
+        self.stream_output=stream_output;self.effort=effort
         self.call_budget=call_budget
         self.executable_path=executable_path
         self.model_id=model_id
@@ -85,6 +90,8 @@ class ClaudeCliBackend:
 
     def _append_journal(self,**event):
         event.setdefault('actual_usage','UNKNOWN')
+        if self.stream_output:event.setdefault('output_format','stream-json')
+        if self.effort is not None:event.setdefault('requested_effort',self.effort)
         with self.journal_path.open('a',encoding='utf-8',newline='\n') as stream:
             stream.write(json.dumps(event,sort_keys=True)+'\n')
             stream.flush()
@@ -104,8 +111,17 @@ class ClaudeCliBackend:
         return selected
 
     def _decode(self,schema,stdout):
-        try:envelope=json.loads(stdout.decode('utf-8'))
-        except (ValueError,UnicodeDecodeError):return None,'MALFORMED','UNKNOWN'
+        if self.stream_output:
+            try:events=decode_events(stdout)
+            except StreamParseError:return None,'MALFORMED','UNKNOWN'
+            if find_primary_rate_limit_rejection(events) is not None:
+                return None,'QUOTA_EXHAUSTED','UNKNOWN'
+            results=[e for e in events if e.get('type')=='result']
+            if len(results)!=1:return None,'MALFORMED','UNKNOWN'
+            envelope=results[0]
+        else:
+            try:envelope=json.loads(stdout.decode('utf-8'))
+            except (ValueError,UnicodeDecodeError):return None,'MALFORMED','UNKNOWN'
         if not isinstance(envelope,dict):return None,'MALFORMED','UNKNOWN'
         usage=self._usage_from_envelope(envelope)
         if envelope.get('is_error') is True:
@@ -124,6 +140,17 @@ class ClaudeCliBackend:
         except (ValueError,TypeError):return None,'MALFORMED',usage
         return value,'SUCCEEDED',usage
 
+    @staticmethod
+    def _partial_stream_quota(raw):
+        if not isinstance(raw,bytes) or len(raw)>2000000:return False
+        for line in raw.split(b'\n'):
+            if not line.strip():continue
+            try:events=decode_events(line,max_events=1)
+            except StreamParseError:break
+            if find_primary_rate_limit_rejection(events) is not None:return True
+            if events and events[0].get('type')=='result' and is_quota_result_envelope(events[0]):return True
+        return False
+
     def generate(self,schema,messages,temperature):
         with self._lock:
             self.call_budget.check()
@@ -134,9 +161,13 @@ class ClaudeCliBackend:
             attempt_id=uuid.uuid4().hex
             prompt_hash=hashlib.sha256(prompt_bytes).hexdigest()
             argv=[self.executable_path,'--safe-mode','--permission-mode','dontAsk','--tools','',
-                '--disable-slash-commands','--no-session-persistence','--output-format','json',
+                '--disable-slash-commands','--no-session-persistence','--output-format',
+                'stream-json' if self.stream_output else 'json',
                 '--system-prompt',CLI_RESEARCH_SYSTEM,
-                '--json-schema',json.dumps(schema_for(schema)),'--model',self.model_id,'-p']
+                '--json-schema',json.dumps(schema_for(schema)),'--model',self.model_id]
+            if self.stream_output:argv.append('--verbose')
+            if self.effort is not None:argv.extend(['--effort',self.effort])
+            argv.append('-p')
             with self.call_budget.reserve('model'):
                 self.process_count+=1
                 try:
@@ -150,9 +181,11 @@ class ClaudeCliBackend:
                 try:
                     returncode,stdout,stderr=self.executor.run(argv,prompt_bytes,timeout)
                 except subprocess.TimeoutExpired as exc:
-                    self.call_budget.stop('CLI_PROCESS_TIMEOUT')
+                    reason='CLI_PROCESS_TIMEOUT'
+                    if self.stream_output and self._partial_stream_quota(exc.output):reason='CLI_QUOTA_EXHAUSTED'
+                    self.call_budget.stop(reason)
                     self._safe_journal(attempt_id=attempt_id,schema=schema.__name__,prompt_hash=prompt_hash,
-                        model_id=self.model_id,process_count=self.process_count,status='PROCESS_TIMEOUT',
+                        model_id=self.model_id,process_count=self.process_count,status='QUOTA_EXHAUSTED' if reason=='CLI_QUOTA_EXHAUSTED' else 'PROCESS_TIMEOUT',
                         error_type=type(exc).__name__)
                     raise BudgetStopped(self.call_budget.stop_reason) from None
                 except Exception as exc:
