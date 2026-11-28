@@ -1,5 +1,19 @@
 # Equal allowance comparison and independent source review
 
+## Actual real-WARC process integration — November 28
+
+Protocol DANSWER-REAL-WARC-EQUAL-ALLOWANCE-20261128-001 was committed at fb8ec20 before execution; core source1084898. Both arms used the same previously inspected Danswer February27,2024 historical webpage context, reverified under the strengthened identity gate. Each received its own12-call/process and180-second allowance; per-call ceiling45seconds, global380seconds, no transfer, retry or source HTTP. Requested model alias, low effort and stream output matched. This was one purposive development case, not heldout or independent quality evaluation.
+
+The single analyst dispatched once and stopped at CLI_PROCESS_TIMEOUT (45.635seconds observed, including cleanup). The committee dispatched11times and completed in126.841seconds with MORE_DILIGENCE; the final gate retained that decision. Parent elapsed173.384seconds,12total CLI attempts,0sourceHTTP. The baseline failure is retained, not rerun or filled in. Completion differences in one case do not establish superiority, quality, efficiency or matched actual token/cost usage.
+
+A separate offline audit checked all12actual model-visible contexts: identical source evidence, cutoff and mandate, with no selected outcome-label fields. The local closed_loop source inventory still matched the recorded runtime inventory after execution. This does not exclude public-data pretraining or independently attest executing model weights.
+
+The new audit_equal_allowance_usage.py supports equal-allowance arms that stopped or never ran, unlike the earlier complete shared-budget-pair audit. It verifies a local sealed capture snapshot, plan fingerprint, arm allocations, dispatch identities, prompt hashes, result envelopes and reported usage. Unknown or partial usage remains null; known subtotals have explicit coverage and do not become full totals.13new offline regression tests cover partial/absent counters, failed/omitted arms, tampering, duplicates and type errors. The local seal is not independent billing authentication; no dollars or remaining subscription balance are inferred.
+
+Committee reported counters reconcile across11of11calls:18uncached input tokens,8,693output tokens,48,748cache-creation input tokens and7,579cache-read input tokens. The timed-out baseline has no final reported counters, so its usage is unknown rather than zero. No quality agreement metric is calculated. Original earlier preliminary-screen timeout and prior comparison records remain untouched. Raw prompts, model outputs and capture seals remain private ignored scratch; public code/tests and curated receipts alone cannot recreate private raw inputs on a fresh checkout.
+
+## Original design and pre-run notes — recorded before this experiment
+
 The opt-in `execute_equal_allowance_pair` API allocates independent, identical
 logical-call and CLI-process ceilings and requested durations to the single
 analyst and committee. It reuses the existing evidence gate, analysis functions
