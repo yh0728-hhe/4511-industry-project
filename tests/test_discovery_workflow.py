@@ -44,6 +44,34 @@ class CommandTests(unittest.TestCase):
             c=config();c.update(delta)
             with self.assertRaises(ValueError):cli._parse_config(c)
 
+    def test_analysis_options_default_legacy_and_change_cache_identity_only_when_enabled(self):
+        req,extra=cli._parse_config(config())
+        self.assertFalse(extra['analysis_cli_stream_output']);self.assertIsNone(extra['analysis_cli_effort'])
+        c=config();c.update(analysis_cli_stream_output=False,analysis_cli_effort=None)
+        same,_=cli._parse_config(c);self.assertEqual(req.prompt_version,same.prompt_version)
+        c.update(analysis_cli_stream_output=True,analysis_cli_effort='low')
+        changed,extra=cli._parse_config(c);self.assertNotEqual(req.prompt_version,changed.prompt_version)
+        self.assertEqual(req.max_model_calls,changed.max_model_calls);self.assertEqual(req.max_search_calls,changed.max_search_calls)
+    def test_invalid_analysis_options_fail_before_auth_or_output(self):
+        for option in ({'analysis_cli_stream_output':1},{'analysis_cli_effort':True},{'analysis_cli_effort':'MAX'}):
+            c=config();c.update(option);self.cfg.write_text(json.dumps(c),encoding='utf-8');m=self.mocks()
+            self.assertEqual(cli.main(self.args()),1);m['_verify_subscription_auth'].assert_not_called();self.assertFalse(self.out.exists())
+    def test_analysis_options_reach_backend_not_managed_discovery(self):
+        self.mocks();c=config();c.update(analysis_cli_stream_output=True,analysis_cli_effort='low')
+        self.cfg.write_text(json.dumps(c),encoding='utf-8')
+        def execute(**kwargs):
+            req=kwargs['request'];budget=CallBudget(req);self.out.mkdir()
+            backend=kwargs['backend_factory'](budget,self.out)
+            self.assertTrue(backend.stream_output);self.assertEqual(backend.effort,'low');self.assertEqual(backend.per_call_timeout_seconds,60)
+            agent=kwargs['discovery_factory'](ResearchRequest('product','Synthetic query',req.company.company_id),budget,self.out)
+            self.assertNotIn('--effort',agent._build_argv());self.assertEqual(budget.used,{'model':0,'search':0})
+            return dict(status='DISCOVERY_RUNTIME_EXECUTED',decision='MORE_DILIGENCE')
+        with patch.object(cli,'execute_discovery_run',side_effect=execute):self.assertEqual(cli.main(self.args()),0)
+    def test_invalid_factory_options_rejected_before_closure_can_write(self):
+        req,_=cli._parse_config(config())
+        with self.assertRaises(ValueError):cli.make_backend_factory(req,'fixture',effort='MAX')
+        self.assertFalse(self.out.exists())
+
     def test_package_optin_defaults_false_and_boolean_subset_options_are_valid(self):
         _,extra=cli._parse_config(config());self.assertIs(extra['verify_packages'],False)
         for options in ({'verify_packages':True},{'preliminary_screen':True},

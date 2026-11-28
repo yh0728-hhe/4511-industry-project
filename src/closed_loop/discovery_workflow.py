@@ -30,7 +30,7 @@ _REQUIRED_CONFIG_KEYS = frozenset({
     'max_specialists', 'max_sources', 'check_argument_support',
     'verify_publishers', 'publisher_max_body_bytes',
 })
-_OPTIONAL_CONFIG_KEYS = frozenset({'preliminary_screen','verify_packages'})
+_OPTIONAL_CONFIG_KEYS = frozenset({'preliminary_screen','verify_packages','analysis_cli_stream_output','analysis_cli_effort'})
 _SOURCE_POLICY = 'archived-web-discovery-managed-search-v1'
 
 
@@ -146,25 +146,41 @@ def _parse_config(config):
     if type(preliminary_screen) is not bool:
         raise ValueError('EXPLICIT_BOOLEAN_PRELIMINARY_SCREEN_FLAG_REQUIRED')
 
+    analysis_stream = config.get('analysis_cli_stream_output', False)
+    analysis_effort = config.get('analysis_cli_effort')
+    _validate_analysis_options(analysis_stream, analysis_effort)
+
     prompt_version = (f'discovery-workflow-v1:{prompt_fingerprint()}:'
         f'support={check_argument_support}:publishers={verify_publishers}:packages={verify_packages}')
+    if analysis_stream or analysis_effort is not None:
+        prompt_version += f':analysis_stream={analysis_stream}:analysis_effort={analysis_effort}'
     deadline = datetime.now(timezone.utc) + timedelta(seconds=max_seconds)
     request = RunRequest(seed, mandate, as_of, _SOURCE_POLICY, model, prompt_version,
         deadline, max_model_calls, max_search_reservations, 1, max_research_passes)
     return request, dict(max_specialists=max_specialists, max_sources=max_sources,
         check_argument_support=check_argument_support, verify_publishers=verify_publishers,
-        publisher_max_body_bytes=publisher_max_body_bytes, preliminary_screen=preliminary_screen,verify_packages=verify_packages)
+        publisher_max_body_bytes=publisher_max_body_bytes, preliminary_screen=preliminary_screen,verify_packages=verify_packages,
+        analysis_cli_stream_output=analysis_stream,analysis_cli_effort=analysis_effort)
 
 
-def make_backend_factory(request, executable):
+def _validate_analysis_options(stream_output, effort):
+    if type(stream_output) is not bool:
+        raise ValueError('EXPLICIT_ANALYSIS_STREAM_BOOLEAN_REQUIRED')
+    if effort is not None and (type(effort) is not str or effort not in ('low','medium','high')):
+        raise ValueError('EXPLICIT_ANALYSIS_EFFORT_REQUIRED')
+
+
+def make_backend_factory(request, executable, *, stream_output=False, effort=None):
     """Builds the ClaudeCliBackend factory used by execute_discovery_run."""
+    _validate_analysis_options(stream_output, effort)
     def backend_factory(budget, root):
         root = Path(root)
         executor = RecordingExecutor(root / 'backend_wire')
         return ClaudeCliBackend(approved=True, executable_path=executable,
             model_id=request.model_version, call_budget=budget,
             max_process_count=request.max_model_calls, journal_path=root / 'dispatch.jsonl',
-            executor=executor, per_call_timeout_seconds=60, max_input_bytes=64000)
+            executor=executor, per_call_timeout_seconds=60, max_input_bytes=64000,
+            stream_output=stream_output,effort=effort)
     return backend_factory
 
 
@@ -230,7 +246,8 @@ def main(argv=None):
     try:
         # Authentication has its own bounded check; analysis deadline starts now.
         request,extra=_parse_config(config)
-        backend_factory=make_backend_factory(request,executable)
+        backend_factory=make_backend_factory(request,executable,
+            stream_output=extra['analysis_cli_stream_output'],effort=extra['analysis_cli_effort'])
         def configured_backend(budget,root):
             with (Path(root)/'config_snapshot.json').open('x',encoding='utf-8') as stream:
                 json.dump(config,stream,indent=2,sort_keys=True)

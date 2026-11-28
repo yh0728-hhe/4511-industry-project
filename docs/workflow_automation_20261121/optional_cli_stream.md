@@ -33,3 +33,15 @@ The attempted Claude generic parser implementation returned no code before its
 60second cap. Codex implemented this module and tests; do not attribute it to
 Claude or claim an independent Claude approval. The structured constant probe's
 saved real stream is separately replayable without a new model call.
+
+## Guarded discovery command configuration
+
+The existing discovery command also accepts two optional JSON fields:
+
+```json
+{"analysis_cli_stream_output": true, "analysis_cli_effort": "low"}
+```
+
+These fields extend the existing complete config; this fragment alone is not a valid config. Both are optional: absent/false stream and absent/null effort preserve legacy JSON/default behavior and legacy prompt-version identity. Nondefault requested settings are included in the prompt/cache version; the complete operator config is saved in config_snapshot.json. Invalid types or effort values fail before authentication or output creation. The analysis backend keeps the same call/process/input/deadline limits.
+
+Scope is the no-tool analysis backend (lead, committee and support calls), not the managed WebSearch agent. Managed search retains its independently logged current defaults. Requested low/medium/high effort is not independently measured actual thinking, and no token-budget equivalence or speed guarantee is claimed. No new live command run was triggered to test config plumbing; fake-executor/injected-runtime checks cover assembly.
