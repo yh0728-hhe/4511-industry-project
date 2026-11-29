@@ -88,12 +88,19 @@ class SavedAnalysisReviewTests(unittest.TestCase):
             review_saved_run(self.source,self.target)
         self.assertFalse(self.target.exists());self.assertEqual(path.read_bytes(),raw)
 
-    def test_deep_supplied_review_has_stable_cli_error_not_traceback(self):
+    def test_review_decoder_recursion_has_stable_cli_error_not_traceback(self):
         import io
         from contextlib import redirect_stdout
         path=self.root/'deep_review.json';path.write_text('{"x":'+'['*10000+'0'+']'*10000+'}',encoding='utf-8')
+        from unittest.mock import patch
+        # Decoder recursion thresholds differ between Python runtimes. Exercise
+        # the precise exception contract instead of assuming a numeric threshold.
+        original_loads=json.loads;review_text=path.read_text(encoding='utf-8')
+        def decode(value,*args,**kwargs):
+            if value==review_text:raise RecursionError('fixture decoder failure')
+            return original_loads(value,*args,**kwargs)
         output=io.StringIO()
-        with redirect_stdout(output):
+        with patch('closed_loop.saved_analysis_review.json.loads',side_effect=decode), redirect_stdout(output):
             code=main(['--run-dir',str(self.source),'--output-dir',str(self.target),'--review',str(path)])
         self.assertEqual(code,2);self.assertEqual(json.loads(output.getvalue())['status'],'INVALID_SAVED_REVIEW_INPUT')
         self.assertFalse(self.target.exists())
