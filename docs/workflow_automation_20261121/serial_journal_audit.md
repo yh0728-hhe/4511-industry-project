@@ -1,0 +1,9 @@
+# Serial capture journal audit — November 29, 2026
+
+The equal-allowance usage auditor previously matched event IDs without validating causal ordering. Three malformed fixtures demonstrated that it accepted a terminal before its dispatch, overlapping starts despite a serialized backend, or a terminal paired to a different current attempt. The corrected auditor requires alternating dispatch/terminal rows and matching current attempt identities. These checks follow ClaudeCliBackend's existing lock contract; they do not authenticate execution or billing independently.
+
+Four new regression tests cover these defects and a positive control: two distinct recorded attempts may have identical prompts and output bytes. Identical content alone does not establish duplicate execution and must not silently remove a call from counter totals. All19focused audit tests pass. The previously saved12-call real-case capture was checked offline again; counters, failed-arm retention and unknown baseline usage are unchanged. No company analysis was rerun.
+
+Claude performed one bounded no-tool review of the two already-public audit files in27.255seconds. Neither returned finding was adopted: the first explicitly withdrew itself as unsupported; the second suggested deduplicating byte-identical captures, which is not justified by content equality. The causal-order defects were separately found and reproduced by Codex. Reviewer output is advisory, not proof of correctness.
+
+Final private profile:1,248tests/1,245passed/3skipped/sixstages. Shared profile:1,018tests/1,017passed/1skipped/fivestages. Test validation does not establish evaluator or investment accuracy. Composite Y remains164/240, financing153/240, UNKNOWN76; no labels changed and no training ran. Original reports and failed-run artifacts remain intact.

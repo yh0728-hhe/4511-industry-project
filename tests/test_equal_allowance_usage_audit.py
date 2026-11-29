@@ -102,4 +102,30 @@ class EqualUsageAuditTests(unittest.TestCase):
   with self.assertRaisesRegex(ValueError,'UNKNOWN_OUTPUT_FORMAT'):self.run_audit()
 
 
+ def add_second_success(self):
+  import copy
+  start=copy.deepcopy(self.events['committee'][0]);start.update(process_count=2,attempt_id='committee-2')
+  end=copy.deepcopy(self.events['committee'][1]);end.update(process_count=2,attempt_id='committee-2')
+  self.events['committee'] += [start,end]
+  wire=self.root/'committee/wire'
+  for suffix in ('stdin','stdout'):(wire/('call_002.'+suffix)).write_bytes((wire/('call_001.'+suffix)).read_bytes())
+  self.result['arms'][1].update(model_reservations=2,cli_process_attempts=2);self.result['model_reservations']=3
+  self.write_journal('committee');self.write_result();self.reseal()
+ def test_identical_contents_with_distinct_intents_are_not_deduplicated(self):
+  self.add_second_success();value=self.run_audit()
+  self.assertEqual(value['arms'][1]['reported_counter_sums']['output_tokens'],14)
+  self.assertFalse(value['independently_authenticated_billing'])
+ def test_terminal_before_dispatch_is_not_a_valid_serial_journal(self):
+  self.events['single_analyst'].reverse();self.write_journal('single_analyst');self.reseal()
+  with self.assertRaisesRegex(ValueError,'NON_SERIAL_DISPATCH_JOURNAL'):self.run_audit()
+ def test_overlapping_starts_are_not_a_valid_serial_backend_history(self):
+  self.add_second_success();rows=self.events['committee'];self.events['committee']=[rows[0],rows[2],rows[1],rows[3]]
+  self.write_journal('committee');self.reseal()
+  with self.assertRaisesRegex(ValueError,'NON_SERIAL_DISPATCH_JOURNAL'):self.run_audit()
+ def test_swapped_terminals_do_not_match_the_current_attempt(self):
+  self.add_second_success();rows=self.events['committee'];self.events['committee']=[rows[0],rows[3],rows[2],rows[1]]
+  self.write_journal('committee');self.reseal()
+  with self.assertRaisesRegex(ValueError,'NON_SERIAL_DISPATCH_JOURNAL'):self.run_audit()
+
+
 if __name__=='__main__':unittest.main()

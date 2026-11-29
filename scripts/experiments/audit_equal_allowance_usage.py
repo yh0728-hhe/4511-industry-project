@@ -116,6 +116,12 @@ def audit(root,seal_path):
         terminal_statuses={'SUCCEEDED','PROCESS_TIMEOUT','PROCESS_FAILED','QUOTA_EXHAUSTED','MALFORMED','CLI_QUOTA_EXHAUSTED','CLI_NONZERO_RETURNCODE'}
         if any(e.get('status') not in terminal_statuses for e in ends):raise ValueError('UNKNOWN_TERMINAL_DISPATCH_STATUS')
         if any(e.get('output_format') not in (None,'json','stream-json') for e in starts):raise ValueError('UNKNOWN_OUTPUT_FORMAT')
+        # ClaudeCliBackend serializes each dispatch and terminal append under its lock.
+        # Validate causal order, not just the unordered set of matching event IDs.
+        if ([e.get('status')=='DISPATCHING' for e in rows] != [True,False]*count or
+                any(a.get('process_count')!=b.get('process_count') or a.get('attempt_id')!=b.get('attempt_id')
+                    for a,b in zip(rows[::2],rows[1::2]))):
+            raise ValueError('NON_SERIAL_DISPATCH_JOURNAL')
         if count and (type(arm.get('cli_process_attempts')) is not int or arm.get('cli_process_attempts')!=count):raise ValueError('CLI_ATTEMPT_COUNT_MISMATCH')
         if arm['status']=='EXECUTED_REVIEW_PENDING' and any(e.get('status')!='SUCCEEDED' for e in ends):raise ValueError('EXECUTED_ARM_WITH_FAILED_DISPATCH')
         attempts=[]
