@@ -70,7 +70,7 @@ def review_saved_run(run_dir,output_dir,*,review_path=None,proposal_name='propos
         target.mkdir(parents=True,exist_ok=False)
         (target/'review_result.json').write_text(json.dumps(report,indent=2)+'\n',encoding='utf-8')
         return report
-    except (ValueError,KeyError,TypeError,OSError,UnicodeError):
+    except (ValueError,KeyError,TypeError,OSError,UnicodeError,RecursionError):
         raise ValueError('INVALID_SAVED_REVIEW_INPUT') from None
 
 

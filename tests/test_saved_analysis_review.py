@@ -81,4 +81,21 @@ class SavedAnalysisReviewTests(unittest.TestCase):
         self.assertEqual(main(['--run-dir',str(self.source),'--output-dir',str(self.source)]),2)
 
 
+    def test_deep_proposal_json_is_invalid_without_output_or_source_mutation(self):
+        raw=('{"x":'+'['*10000+'0'+']'*10000+'}').encode()
+        path=self.source/'proposal.json';path.write_bytes(raw)
+        with self.assertRaisesRegex(ValueError,'INVALID_SAVED_REVIEW_INPUT'):
+            review_saved_run(self.source,self.target)
+        self.assertFalse(self.target.exists());self.assertEqual(path.read_bytes(),raw)
+
+    def test_deep_supplied_review_has_stable_cli_error_not_traceback(self):
+        import io
+        from contextlib import redirect_stdout
+        path=self.root/'deep_review.json';path.write_text('{"x":'+'['*10000+'0'+']'*10000+'}',encoding='utf-8')
+        output=io.StringIO()
+        with redirect_stdout(output):
+            code=main(['--run-dir',str(self.source),'--output-dir',str(self.target),'--review',str(path)])
+        self.assertEqual(code,2);self.assertEqual(json.loads(output.getvalue())['status'],'INVALID_SAVED_REVIEW_INPUT')
+        self.assertFalse(self.target.exists())
+
 if __name__=='__main__':unittest.main()
