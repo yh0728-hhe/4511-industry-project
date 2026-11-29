@@ -17,3 +17,7 @@ Final validation after this source change: private1,250tests/1,247passed/3skippe
 ### Retained CI portability failure
 
 The first team audit run after the decoder fix (commit da892eb, run46263983046, job141349701070) failed: its decoder accepted the deeply nested review JSON, contrary to the test's assumed nesting threshold. The separate shared verification passed. This was a nonportable regression test, not evidence that every parser has the same limit. The corrected test now simulates RecursionError only while decoding the supplied review, leaving plan/proposal decoding intact, and verifies the exact public error-response/no-output contract. Production validation is unchanged by this test correction; the original failed CI run is retained.
+
+### Final named code/test CI receipts
+
+After the portable test correction, private commit713b1c7 passed run46264242357. Team commitc793069 passed both shared verification46264250914 and runtime/funding audit46264250873. The earlier failure46263983046 remains in the record. These receipts refer to named code/test commits; this later documentation addition does not assert that future commits or environments have been checked.
