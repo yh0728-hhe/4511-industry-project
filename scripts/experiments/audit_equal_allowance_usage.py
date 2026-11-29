@@ -113,6 +113,9 @@ def audit(root,seal_path):
                 len({e.get('attempt_id') for e in starts})!=count or
                 any(not isinstance(e.get('attempt_id'),str) or not e['attempt_id'] for e in starts)):
             raise ValueError('UNRECONCILED_DISPATCH_JOURNAL')
+        terminal_statuses={'SUCCEEDED','PROCESS_TIMEOUT','PROCESS_FAILED','QUOTA_EXHAUSTED','MALFORMED','CLI_QUOTA_EXHAUSTED','CLI_NONZERO_RETURNCODE'}
+        if any(e.get('status') not in terminal_statuses for e in ends):raise ValueError('UNKNOWN_TERMINAL_DISPATCH_STATUS')
+        if any(e.get('output_format') not in (None,'json','stream-json') for e in starts):raise ValueError('UNKNOWN_OUTPUT_FORMAT')
         if count and (type(arm.get('cli_process_attempts')) is not int or arm.get('cli_process_attempts')!=count):raise ValueError('CLI_ATTEMPT_COUNT_MISMATCH')
         if arm['status']=='EXECUTED_REVIEW_PENDING' and any(e.get('status')!='SUCCEEDED' for e in ends):raise ValueError('EXECUTED_ARM_WITH_FAILED_DISPATCH')
         attempts=[]

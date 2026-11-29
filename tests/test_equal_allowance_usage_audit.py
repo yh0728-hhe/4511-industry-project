@@ -94,4 +94,12 @@ class EqualUsageAuditTests(unittest.TestCase):
   with self.assertRaisesRegex(ValueError,'EXECUTED_ARM_WITH_FAILED_DISPATCH'):self.run_audit()
 
 
+ def test_unknown_terminal_status_is_not_a_recorded_failure(self):
+  self.events['single_analyst'][1]['status']='UNRECOGNIZED_STATUS';self.write_journal('single_analyst');self.reseal()
+  with self.assertRaisesRegex(ValueError,'UNKNOWN_TERMINAL_DISPATCH_STATUS'):self.run_audit()
+ def test_unknown_output_mode_is_rejected_even_for_failed_call(self):
+  self.events['single_analyst'][0]['output_format']='made-up';self.write_journal('single_analyst');self.reseal()
+  with self.assertRaisesRegex(ValueError,'UNKNOWN_OUTPUT_FORMAT'):self.run_audit()
+
+
 if __name__=='__main__':unittest.main()
