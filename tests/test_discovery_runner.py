@@ -85,6 +85,14 @@ class DiscoveryRunnerTests(unittest.TestCase):
         self.assertEqual(r['status'],'DISCOVERY_RUNTIME_EXECUTED')
         self.assertEqual(r['stop_reason'],'NO_ADMITTED_FACTS')
         self.assertEqual(self.http.calls,[])
+    def test_job_deadline_up_to_900_seconds_runs_and_longer_is_rejected(self):
+        from dataclasses import replace
+        now=datetime.now(timezone.utc)
+        self.req=replace(self.req,deadline=now+timedelta(seconds=895))
+        r=self.run_case()
+        self.assertEqual(r['status'],'DISCOVERY_RUNTIME_EXECUTED')
+        with self.assertRaises(ValueError):
+            self.run_case(request=replace(self.req,deadline=now+timedelta(seconds=960)),output_dir=self.root.parent/'run2')
     def test_approval_before_side_effects(self):
         with self.assertRaises(PermissionError):self.run_case(approved=False)
         self.assertFalse(self.root.exists());self.assertFalse(self.seen);self.assertFalse(self.http.calls)
@@ -198,6 +206,23 @@ class DiscoveryRunnerTests(unittest.TestCase):
         self.assertIn('progressive_committee.py',p['component_sha256']);self.assertIn('single_analyst.py',p['component_sha256'])
         self.assertFalse(p['Y_read'])
         self.assertFalse(p['preliminary_screen_enabled']);self.assertEqual(p['analysis_strategy'],'full_committee')
+
+    def test_official_root_seed_requires_boolean_before_side_effects(self):
+        with self.assertRaises(ValueError):self.run_case(seed_official_root=1)
+        self.assertFalse(self.root.exists());self.assertFalse(self.seen);self.assertFalse(self.http.calls)
+
+    def test_official_root_seed_default_off_recorded_and_no_root_lookup(self):
+        self.run_case(discovery_factory=lambda t,b,p:FakeDiscoveryAgent(self.req,b,discovery_result([])))
+        self.assertIs(json.loads((self.root/'plan.json').read_text())['official_root_seed_enabled'],False)
+        self.assertEqual(self.http.calls,[])
+
+    def test_official_root_seed_opt_in_reaches_provider_and_plan(self):
+        r=self.run_case(seed_official_root=True,
+            discovery_factory=lambda t,b,p:FakeDiscoveryAgent(self.req,b,discovery_result([])))
+        self.assertIs(json.loads((self.root/'plan.json').read_text())['official_root_seed_enabled'],True)
+        self.assertTrue(self.http.calls)
+        self.assertIn(self.req.company.domain,str(self.http.calls[0]))
+        self.assertNotEqual(r['decision'],'PASS')
 
     def test_preliminary_screen_rejected_when_not_boolean(self):
         with self.assertRaises(ValueError):self.run_case(preliminary_screen=1)
