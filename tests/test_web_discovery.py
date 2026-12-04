@@ -97,6 +97,15 @@ class DiscoveryTests(unittest.TestCase):
         a,b,e,t=self.setup_agent(max_search_calls=0)
         with self.assertRaises(BudgetStopped):a.discover(t)
         self.assertFalse(e.calls)
+    def test_effort_flag_optional_validated_and_before_prompt_flag(self):
+        a,b,e,t=self.setup_agent()
+        self.assertNotIn('--effort',a._build_argv());self.assertEqual(a._build_argv()[-1],'-p')
+        req=request();temp=tempfile.TemporaryDirectory();self.addCleanup(temp.cleanup)
+        low=ManagedWebDiscoveryAgent(req,CallBudget(req),approved=True,executable_path='claude',output_dir=Path(temp.name)/'r',effort='low')
+        argv=low._build_argv();self.assertEqual(argv[argv.index('--effort')+1],'low');self.assertEqual(argv[-1],'-p')
+        for bad in ('max','LOW',1):
+            with self.assertRaises(ValueError):
+                ManagedWebDiscoveryAgent(req,CallBudget(req),approved=True,executable_path='claude',output_dir=Path(temp.name)/'x',effort=bad)
     def test_approval_required(self):
         req=request()
         with self.assertRaises(PermissionError):ManagedWebDiscoveryAgent(req,CallBudget(req),executable_path='claude',output_dir='unused')

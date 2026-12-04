@@ -81,7 +81,7 @@ class ManagedWebDiscoveryAgent:
     """Dispatches one managed CLI WebSearch probe; never admits facts."""
 
     def __init__(self, request, budget, *, approved=False, executable_path,
-            output_dir, executor=None, per_call_timeout_seconds=90, package_leads=False):
+            output_dir, executor=None, per_call_timeout_seconds=90, package_leads=False, effort=None):
         if approved is not True:
             raise PermissionError('Separate existing-agent usage approval required; subscription billing is not implied by this class')
         if not isinstance(request, RunRequest):
@@ -94,6 +94,9 @@ class ManagedWebDiscoveryAgent:
             raise ValueError('explicit per-call timeout in 1..90 seconds required')
         if type(package_leads) is not bool:
             raise ValueError('explicit package-lead capability boolean required')
+        if effort is not None and effort not in ('low', 'medium', 'high'):
+            raise ValueError('discovery effort must be low, medium, high or unspecified')
+        self.effort = effort
         self.package_leads=package_leads
         self.request = request
         self.call_budget = budget
@@ -116,8 +119,8 @@ class ManagedWebDiscoveryAgent:
             '--max-turns', '3', '--disable-slash-commands', '--no-session-persistence',
             '--output-format', 'stream-json', '--verbose',
             '--model', self.model_id, '--system-prompt', WEB_DISCOVERY_SYSTEM,
-            '--json-schema', json.dumps(DISCOVERY_SCHEMA), '-p',
-        ]
+            '--json-schema', json.dumps(DISCOVERY_SCHEMA),
+        ] + (['--effort', self.effort] if self.effort else []) + ['-p']
 
     def _build_prompt(self, task):
         seed = self.request.company

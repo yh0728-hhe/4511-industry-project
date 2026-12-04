@@ -64,7 +64,7 @@ class CommandTests(unittest.TestCase):
             backend=kwargs['backend_factory'](budget,self.out)
             self.assertTrue(backend.stream_output);self.assertEqual(backend.effort,'low');self.assertEqual(backend.per_call_timeout_seconds,120)
             agent=kwargs['discovery_factory'](ResearchRequest('product','Synthetic query',req.company.company_id),budget,self.out)
-            self.assertNotIn('--effort',agent._build_argv());self.assertEqual(budget.used,{'model':0,'search':0})
+            argv=agent._build_argv();self.assertEqual(argv[argv.index('--effort')+1],'low');self.assertEqual(argv[-1],'-p');self.assertEqual(budget.used,{'model':0,'search':0})
             return dict(status='DISCOVERY_RUNTIME_EXECUTED',decision='MORE_DILIGENCE')
         with patch.object(cli,'execute_discovery_run',side_effect=execute):self.assertEqual(cli.main(self.args()),0)
     def test_invalid_factory_options_rejected_before_closure_can_write(self):
@@ -77,7 +77,7 @@ class CommandTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             from closed_loop.guards import CallBudget
             agent=cli.make_discovery_factory(req,'fixture-cli')('task',CallBudget(req),Path(tmp))
-        self.assertEqual(agent.per_call_timeout_seconds,90)
+        self.assertEqual(agent.per_call_timeout_seconds,90);self.assertEqual(agent.effort,'low')
 
     def test_analysis_backend_uses_120_second_per_call_limit(self):
         req,_=cli._parse_config(config())
