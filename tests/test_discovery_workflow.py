@@ -72,6 +72,12 @@ class CommandTests(unittest.TestCase):
         with self.assertRaises(ValueError):cli.make_backend_factory(req,'fixture',effort='MAX')
         self.assertFalse(self.out.exists())
 
+    def test_job_wall_clock_limit_allows_900_seconds_only(self):
+        for seconds,ok in ((900,True),(901,False),(0,False)):
+            c=config();c['max_seconds']=seconds
+            if ok:cli._parse_config(c)
+            else:
+                with self.assertRaises(ValueError):cli._parse_config(c)
     def test_discovery_factory_uses_90_second_per_call_limit(self):
         req,_=cli._parse_config(config())
         with tempfile.TemporaryDirectory() as tmp:

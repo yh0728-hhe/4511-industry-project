@@ -51,7 +51,7 @@ def main(argv=None):
     ap.add_argument('--claude-executable', help='Claude CLI path (default: found automatically).')
     ap.add_argument('--max-model-calls', type=int, default=24)
     ap.add_argument('--max-search-reservations', type=int, default=12)
-    ap.add_argument('--max-seconds', type=int, default=480)
+    ap.add_argument('--max-seconds', type=int, default=900)
     args = ap.parse_args(argv)
 
     from .job_presets import load_company_catalog, DEFAULT_MANDATE

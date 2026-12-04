@@ -168,7 +168,7 @@ def _parse_config(config):
 
     max_model_calls = _bounded_int(config, 'max_model_calls', 1, 24)
     max_search_reservations = _bounded_int(config, 'max_search_reservations', 1, 12)
-    max_seconds = _bounded_int(config, 'max_seconds', 1, 480)
+    max_seconds = _bounded_int(config, 'max_seconds', 1, 900)
     max_research_passes = _bounded_int(config, 'max_research_passes', 1, 2)
     max_specialists = _bounded_int(config, 'max_specialists', 1, 2)
     max_sources = _bounded_int(config, 'max_sources', 1, 3)

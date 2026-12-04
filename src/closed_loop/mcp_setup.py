@@ -7,6 +7,7 @@ from .job_presets import load_company_catalog
 from .session_parent import _reject_links
 
 def configuration(*,python,claude,identity_csv,session_parent,company_refs,repository=None,max_model_calls=24,max_search_reservations=12,max_seconds=480):
+    if type(max_seconds) is not int or not 1<=max_seconds<=480:raise ValueError('MAX_SECONDS_1_TO_480_FOR_LEGACY_SETUP')
     repo=Path(repository or Path(__file__).resolve().parents[2]).resolve()
     paths={name:Path(value) for name,value in dict(python=python,claude=claude,identity_csv=identity_csv,session_parent=session_parent).items()}
     if any(not p.is_absolute() for p in paths.values()):raise ValueError('ABSOLUTE_PATHS_REQUIRED')
