@@ -1,0 +1,11 @@
+# Claude worker diagnostic and source-bound claim review
+
+A single read-only diagnostic used actual local Claude Code with safe-mode and effort low, one Read tool and a 60-second cap. It exited 0 in 6.204 seconds, with one Read invocation, one successful tool result and a terminal success. Only lifecycle counts were retained, not raw streamed contents. This verifies that configuration worked; it does not prove the cause of earlier timeouts.
+
+Using that configuration, a separate bounded 120-second coding task completed in 45.58 seconds, producing claim_review.py and test_claim_review.py. Claude is the primary implementer. Codex reviewed the actual diff and added citation-list binding, whitespace checks, duplicate-text handling across stages and exception-chain suppression. Eighteen focused tests pass. Full offline readiness claim-review-validation-001 passed 566 tests (563 pass, 3 skip), plus snapshot/synthetic/plan-only checks. No company rerun, new paid API, Y change or training.
+
+The validator binds a supplied review to the run fingerprint, exact UTF8 claim-text SHA256, claim identity and citation list. Stale text, changed citations, missing/extra/duplicate reviews and unavailable citation IDs are rejected. Supplied reviewer verdicts are not an automated entailment oracle and can be wrong. Even all-supported reviews remain explicitly uncertified. Runtime output now defaults to analysis_review_status NOT_REVIEWED and semantic_support_certified false.
+
+Applied to the actual Hatchet run: two verbatim generated argument excerpts were marked UNSUPPORTED by Codex's source review (execution/intent inference; immature/pre-traction inference). Two reviewer-authored source checks describe only the README heading and documentation URL and were marked SUPPORTED. Summary requires diligence. This is a deliberately selected four-claim audit packet, not exhaustive, not independent human gold, and not an accuracy rate. No original run was edited or replayed; no full raw trace was committed.
+
+Remaining: evaluate the revised prompt/system-role behavior against a frozen claim-level protocol and acquire broader historical evidence. Source syntax and execution tests cannot certify investment analysis. No worker remains running at this checkpoint.

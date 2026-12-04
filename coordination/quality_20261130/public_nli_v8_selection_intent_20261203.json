@@ -1,0 +1,11 @@
+{
+  "status": "FROZEN_BEFORE_NEW_SELECTION",
+  "selection": "Continue original seeded public QA selection excluding every previously selected source, including v7. First4 groups,2supported/2unsupported each, original response rank.",
+  "seed": "quality-nli-20261202-v1",
+  "source_count": 4,
+  "response_count": 16,
+  "max_calls": 4,
+  "no_old_prediction_replay": true,
+  "allocation": "Prospective reallocation of2unused reference calls and2unused typed-review calls. Global72/20 and evaluator28 ceiling unchanged. Public data only, no new company/private-report transfer.",
+  "quality_gate_passed": false
+}

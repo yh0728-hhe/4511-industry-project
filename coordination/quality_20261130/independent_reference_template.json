@@ -1,0 +1,260 @@
+{
+  "status": "TEMPLATE_NOT_REFERENCE_TRUTH",
+  "protocol_id": "QUALITY-ACCEPTANCE-20261130-001",
+  "reviewer_id": null,
+  "reviewed_at": null,
+  "independent_review_complete": false,
+  "instructions": [
+    "Use only source material available by 2024-04-04T23:59:59Z.",
+    "Do not use outcome labels or later funding/closure to fill answers.",
+    "Attribution matters: founder/publisher self-claims are not independent corroboration.",
+    "Do not treat this template or AI draft as an independently reviewed answer.",
+    "Keep held-out source/reference material separate from prompt tuning; do not share held-out answers with the model before frozen execution."
+  ],
+  "cases": [
+    {
+      "company_ref": "million-js",
+      "original_name": "Million.js",
+      "declared_domain": "million.dev",
+      "split": "development",
+      "source_records": [],
+      "questions": [
+        {
+          "question_id": "Q1",
+          "question": "What product/problem and intended user are explicitly described?",
+          "answerable": null,
+          "reference_answer": null,
+          "source_ids": [],
+          "exact_support_spans": [],
+          "attribution": null,
+          "review_status": "NOT_REVIEWED"
+        },
+        {
+          "question_id": "Q2",
+          "question": "What dated evidence supports the team or relevant capabilities?",
+          "answerable": null,
+          "reference_answer": null,
+          "source_ids": [],
+          "exact_support_spans": [],
+          "attribution": null,
+          "review_status": "NOT_REVIEWED"
+        },
+        {
+          "question_id": "Q3",
+          "question": "What dated evidence supports market need or alternatives?",
+          "answerable": null,
+          "reference_answer": null,
+          "source_ids": [],
+          "exact_support_spans": [],
+          "attribution": null,
+          "review_status": "NOT_REVIEWED"
+        },
+        {
+          "question_id": "Q4",
+          "question": "What is actually known about customers, usage, revenue or traction?",
+          "answerable": null,
+          "reference_answer": null,
+          "source_ids": [],
+          "exact_support_spans": [],
+          "attribution": null,
+          "review_status": "NOT_REVIEWED"
+        },
+        {
+          "question_id": "Q5",
+          "question": "Which material uncertainties and next checks could change the assessment?",
+          "answerable": null,
+          "reference_answer": null,
+          "source_ids": [],
+          "exact_support_spans": [],
+          "attribution": null,
+          "review_status": "NOT_REVIEWED"
+        }
+      ],
+      "identity_date_review": "NOT_REVIEWED",
+      "disagreements": []
+    },
+    {
+      "company_ref": "hatchet-2",
+      "original_name": "Hatchet",
+      "declared_domain": "hatchet.run",
+      "split": "development",
+      "source_records": [],
+      "questions": [
+        {
+          "question_id": "Q1",
+          "question": "What product/problem and intended user are explicitly described?",
+          "answerable": null,
+          "reference_answer": null,
+          "source_ids": [],
+          "exact_support_spans": [],
+          "attribution": null,
+          "review_status": "NOT_REVIEWED"
+        },
+        {
+          "question_id": "Q2",
+          "question": "What dated evidence supports the team or relevant capabilities?",
+          "answerable": null,
+          "reference_answer": null,
+          "source_ids": [],
+          "exact_support_spans": [],
+          "attribution": null,
+          "review_status": "NOT_REVIEWED"
+        },
+        {
+          "question_id": "Q3",
+          "question": "What dated evidence supports market need or alternatives?",
+          "answerable": null,
+          "reference_answer": null,
+          "source_ids": [],
+          "exact_support_spans": [],
+          "attribution": null,
+          "review_status": "NOT_REVIEWED"
+        },
+        {
+          "question_id": "Q4",
+          "question": "What is actually known about customers, usage, revenue or traction?",
+          "answerable": null,
+          "reference_answer": null,
+          "source_ids": [],
+          "exact_support_spans": [],
+          "attribution": null,
+          "review_status": "NOT_REVIEWED"
+        },
+        {
+          "question_id": "Q5",
+          "question": "Which material uncertainties and next checks could change the assessment?",
+          "answerable": null,
+          "reference_answer": null,
+          "source_ids": [],
+          "exact_support_spans": [],
+          "attribution": null,
+          "review_status": "NOT_REVIEWED"
+        }
+      ],
+      "identity_date_review": "NOT_REVIEWED",
+      "disagreements": []
+    },
+    {
+      "company_ref": "resonance",
+      "original_name": "Resonance",
+      "declared_domain": "www.useresonance.com",
+      "split": "held_out",
+      "source_records": [],
+      "questions": [
+        {
+          "question_id": "Q1",
+          "question": "What product/problem and intended user are explicitly described?",
+          "answerable": null,
+          "reference_answer": null,
+          "source_ids": [],
+          "exact_support_spans": [],
+          "attribution": null,
+          "review_status": "NOT_REVIEWED"
+        },
+        {
+          "question_id": "Q2",
+          "question": "What dated evidence supports the team or relevant capabilities?",
+          "answerable": null,
+          "reference_answer": null,
+          "source_ids": [],
+          "exact_support_spans": [],
+          "attribution": null,
+          "review_status": "NOT_REVIEWED"
+        },
+        {
+          "question_id": "Q3",
+          "question": "What dated evidence supports market need or alternatives?",
+          "answerable": null,
+          "reference_answer": null,
+          "source_ids": [],
+          "exact_support_spans": [],
+          "attribution": null,
+          "review_status": "NOT_REVIEWED"
+        },
+        {
+          "question_id": "Q4",
+          "question": "What is actually known about customers, usage, revenue or traction?",
+          "answerable": null,
+          "reference_answer": null,
+          "source_ids": [],
+          "exact_support_spans": [],
+          "attribution": null,
+          "review_status": "NOT_REVIEWED"
+        },
+        {
+          "question_id": "Q5",
+          "question": "Which material uncertainties and next checks could change the assessment?",
+          "answerable": null,
+          "reference_answer": null,
+          "source_ids": [],
+          "exact_support_spans": [],
+          "attribution": null,
+          "review_status": "NOT_REVIEWED"
+        }
+      ],
+      "identity_date_review": "NOT_REVIEWED",
+      "disagreements": []
+    },
+    {
+      "company_ref": "attunement",
+      "original_name": "Attunement",
+      "declared_domain": "attunement.ai",
+      "split": "held_out",
+      "source_records": [],
+      "questions": [
+        {
+          "question_id": "Q1",
+          "question": "What product/problem and intended user are explicitly described?",
+          "answerable": null,
+          "reference_answer": null,
+          "source_ids": [],
+          "exact_support_spans": [],
+          "attribution": null,
+          "review_status": "NOT_REVIEWED"
+        },
+        {
+          "question_id": "Q2",
+          "question": "What dated evidence supports the team or relevant capabilities?",
+          "answerable": null,
+          "reference_answer": null,
+          "source_ids": [],
+          "exact_support_spans": [],
+          "attribution": null,
+          "review_status": "NOT_REVIEWED"
+        },
+        {
+          "question_id": "Q3",
+          "question": "What dated evidence supports market need or alternatives?",
+          "answerable": null,
+          "reference_answer": null,
+          "source_ids": [],
+          "exact_support_spans": [],
+          "attribution": null,
+          "review_status": "NOT_REVIEWED"
+        },
+        {
+          "question_id": "Q4",
+          "question": "What is actually known about customers, usage, revenue or traction?",
+          "answerable": null,
+          "reference_answer": null,
+          "source_ids": [],
+          "exact_support_spans": [],
+          "attribution": null,
+          "review_status": "NOT_REVIEWED"
+        },
+        {
+          "question_id": "Q5",
+          "question": "Which material uncertainties and next checks could change the assessment?",
+          "answerable": null,
+          "reference_answer": null,
+          "source_ids": [],
+          "exact_support_spans": [],
+          "attribution": null,
+          "review_status": "NOT_REVIEWED"
+        }
+      ],
+      "identity_date_review": "NOT_REVIEWED",
+      "disagreements": []
+    }
+  ]
+}

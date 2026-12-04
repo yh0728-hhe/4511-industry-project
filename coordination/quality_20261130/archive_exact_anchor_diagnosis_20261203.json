@@ -1,0 +1,36 @@
+{
+  "status": "OFFLINE_DIAGNOSIS_COMPLETE_NO_EXTRA_SOURCE_REQUESTS",
+  "cases": [
+    {
+      "company_ref": "marr-labs",
+      "declared_anchor": "www.marrlabs.com",
+      "index_capture_original": "http://marrlabs.com/",
+      "index_capture_timestamp": "20211215031233",
+      "index_body_sha256": "d84cfc852f2028851ae9c6793743504d5710f1eb49c6fee883d16d473bfd66ff",
+      "status": "ARCHIVE_INDEX_LEAD_ONLY_EXACT_ANCHOR_MISMATCH",
+      "readable_replay_established": false,
+      "admitted": false,
+      "independent_bare_alias_binding": false
+    },
+    {
+      "company_ref": "drymerge",
+      "declared_anchor": "www.drymerge.com",
+      "index_capture_original": "https://drymerge.com/",
+      "index_capture_timestamp": "20240323200739",
+      "index_body_sha256": "0e056476998f4a615ec02563f41a9e19301b18526a684c373737b246847fc74c",
+      "status": "ARCHIVE_INDEX_LEAD_ONLY_EXACT_ANCHOR_MISMATCH",
+      "readable_replay_established": false,
+      "admitted": false,
+      "independent_bare_alias_binding": false
+    }
+  ],
+  "prior_fresh_results_unchanged": true,
+  "automatic_www_change": "Proposed only offline, rejected by existing exact-target regression, fully reverted before any network or inference",
+  "default_exact_target_policy_preserved": true,
+  "explicit_operator_anchor_regression_tests": 4,
+  "new_Claude_calls": 0,
+  "new_source_HTTP": 0,
+  "quality_gate_passed": false,
+  "negative_company_conclusions": false,
+  "next_step": "Recover independent historical binding for the bare host before separately acquiring a source; never infer alias ownership from a CDX URL or email domain alone."
+}

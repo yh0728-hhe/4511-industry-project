@@ -1,0 +1,15 @@
+{
+  "status": "REAL_WORKTREE_APPROVAL_PREFLIGHT_REFUSED_WITHOUT_MUTATION",
+  "reason": "EXPLICIT_FRESH_PHASE_APPROVAL_REQUIRED",
+  "authorization_file_exists": false,
+  "real_authorization_created": false,
+  "ledger_sha256_unchanged": "5fde2ae6ac5fbc274af27f9041bdca3aceb26e5ad3f7e1f3355f44b48b6d0333",
+  "source_or_report_bodies_read": false,
+  "new_model_calls": 0,
+  "new_source_HTTP": 0,
+  "current_caps_unchanged": {
+    "CLI": 48,
+    "source_HTTP": 8
+  },
+  "quality_gate_passed": false
+}

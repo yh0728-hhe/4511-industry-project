@@ -1,0 +1,35 @@
+{
+  "status": "SOURCE_PHASE_TERMINAL_NO_MODEL",
+  "rows": [
+    {
+      "company_ref": "quary",
+      "url": "https://www.quary.dev",
+      "status": "HISTORICAL_SOURCE_ADMITTED",
+      "actual_HTTP": 2,
+      "fact_id": "6570f7ae35a439c6aebb703e7e4467238bf234a3b9110b1c7c51a5c2aec02275",
+      "content_sha256": "e5fb191c206f8894428fb28e07136b165cc7ca2255ac7dee63b64f4a12e12f0b"
+    },
+    {
+      "company_ref": "fluently",
+      "url": "https://getfluently.app/",
+      "status": "HISTORICAL_SOURCE_ADMITTED",
+      "actual_HTTP": 2,
+      "fact_id": "c7c9e59c36db549ce20dd673662f35a55fab67306775b004309f7d7d19ded965",
+      "content_sha256": "fdd5c51404de0da5c560a7b615ab0a75e441bdafb5a5cfd9acd83b6e3796cbf3"
+    },
+    {
+      "company_ref": "quary",
+      "url": "https://www.ycombinator.com/companies/quary",
+      "status": "NO_ADMITTED_SOURCE",
+      "actual_HTTP": 2
+    }
+  ],
+  "new_HTTP": 6,
+  "cumulative_HTTP": 19,
+  "source_host_restricted": false,
+  "new_model_calls": 0,
+  "new_paid_requests": 0,
+  "quality_gate_passed": false,
+  "source_body_not_committed": true,
+  "model_phase_status": "Source-only references now running; no result claimed."
+}

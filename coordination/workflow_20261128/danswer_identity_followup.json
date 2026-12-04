@@ -1,0 +1,26 @@
+{
+  "status": "PRIOR_UNTRIED_URLS_NOW_CHECKED_DEFAULT_HOLDS_PRESERVED",
+  "as_of": "2024-04-04T23:59:59Z",
+  "company_id": "danswer",
+  "anchored_domain": "danswer.ai",
+  "observed_related_hosts": [
+    "docs.danswer.dev",
+    "danswer.dev"
+  ],
+  "admitted_official_context": "data/metadata/workflow_20261121/cloud_danswer_independent_review_20261128.json",
+  "observed_outbound_links": "data/metadata/workflow_20261121/danswer_official_outlinks_20261128.json",
+  "held_publisher_diagnostic": "data/metadata/workflow_20261121/danswer_binding_diagnostic_20261128.json",
+  "interpretation": "Official captured page visibly linked docs.danswer.dev; this is a dated outbound association, not legal ownership or target-content proof. Root danswer.dev must not be inferred from docs subdomain.",
+  "current_admission_policy_changed": false,
+  "held_sources_released": false,
+  "remaining_discovery_urls_not_checked": [],
+  "next_tasks": [
+    "Review whether an explicitly versioned, path-scoped historical domain-association policy is appropriate; preserve current strict-policy result.",
+    "For any future retrieval use production runner capture of headers/body hashes/dispatch intent; this packet does not allocate or reset a network/model budget.",
+    "Do not repeat earlier completed source acquisitions or the failed traction action."
+  ],
+  "new_network_allowance": 0,
+  "new_model_allowance": 0,
+  "Y_changed": false,
+  "completed_followup": "data/metadata/workflow_20261121/danswer_prior_untried_publishers_result_20261129.json"
+}

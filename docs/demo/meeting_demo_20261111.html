@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Closed-Loop Offline Runtime — Meeting Demo (2026-11-11)</title>
+<style>
+  body{font-family:-apple-system,Segoe UI,Arial,sans-serif;max-width:900px;margin:2rem auto;padding:0 1rem;color:#1a1a1a;line-height:1.5}
+  h1{font-size:1.5rem} h2{font-size:1.2rem;border-bottom:1px solid #ddd;padding-bottom:.25rem;margin-top:2rem}
+  code,pre{background:#f4f4f4;padding:.15rem .35rem;border-radius:3px;font-size:.9em}
+  pre{padding:.75rem;overflow-x:auto}
+  table{border-collapse:collapse;width:100%;font-size:.85em;margin:1rem 0}
+  th,td{border:1px solid #ccc;padding:.4rem .5rem;text-align:left;vertical-align:top}
+  th{background:#eee}
+  .real{background:#eaf7ea} .fixture{background:#fdf3e0}
+  .warn{background:#fdecea;border:1px solid #f5c6cb;padding:.75rem;border-radius:4px}
+  .note{color:#555;font-size:.9em}
+  footer{margin-top:3rem;color:#777;font-size:.8em}
+</style>
+</head>
+<body>
+
+<h1>Closed-Loop Offline Runtime — Meeting Demo</h1>
+<p class="note">Generated 2026-11-11. Fully offline, self-contained, no external assets. Companion files:
+<code>results/candidates/meeting_demo_20261111/results.csv</code>,
+<code>results/candidates/meeting_demo_20261111/manifest.json</code>,
+<code>docs/demo/meeting_demo_20261111_README.md</code>.</p>
+
+<div class="warn">
+<strong>What this demo is, in one sentence:</strong> a reproducible, offline aggregation of
+<em>already-executed, committed</em> run artifacts from <code>src/closed_loop</code> — one real
+guarded API pilot (company "Abel", decision <strong>MORE_DILIGENCE</strong>, not INVEST/PASS) and
+several clearly-labeled synthetic fixture runs that exercise the same control-flow graph with
+canned responses. No model or network call was made while building this demo.
+</div>
+
+<h2>1. What the pipeline actually does (as implemented)</h2>
+<p>Source: <code>src/closed_loop/README.md</code> and module code. This is a prototype
+"closed-loop" investment-diligence runtime, separate from the Y funding-disclosure tracking
+project. It is not a reinstallation of DIALECTIC and not a re-run of a prior Humane smoke test.</p>
+<ul>
+  <li><code>contracts.py</code> — strict typed input (company seed, mandate, cutoff, budget) and
+      typed outputs; semantic cache namespace keyed on company/domain, cutoff, mandate, versions,
+      specialist/question and peer subject.</li>
+  <li><code>guards.py</code> — content/identity/date binding to a trusted proof ledger; atomic
+      call/concurrency budget reservation; constrained workspace reader.</li>
+  <li><code>runtime.py</code> — the dynamic loop: lead → research → committee → review → more
+      research if needed; versioned facts, source supersession, stale-citation checks, an
+      essential-gap override, and a structured budget stop.</li>
+  <li><code>model_lead.py</code> — uses the model backend to pick specialist research questions
+      at runtime (not a fixed question list).</li>
+  <li><code>native_committee.py</code> — an <em>adapted</em> upstream dialectic committee
+      (generation → critique → score_and_select → refinement → final_aggregation →
+      evidence_review), executed through an injected backend. Original client
+      initializers/backoff decorators are intentionally omitted; this is an adapted module,
+      not an unchanged upstream application.</li>
+  <li><code>archive_transport.py</code> — queries the Wayback CDX API, reads raw replay bodies,
+      checks Memento timestamps against the requested capture, and records body hashes. Domain
+      identity is caller-supplied, <strong>not</strong> an independently verified past-ownership
+      proof.</li>
+  <li><code>openai_backend.py</code> — disabled unless an explicit per-pilot API-spend approval
+      flag is passed; budget reservations persist across restarts; an exclusive lease prevents
+      two budget owners from double-spending; pilot completion seals it against reuse.</li>
+</ul>
+<p class="note">Known, documented limits (not hidden): file access is an allowlist, not an OS
+sandbox; research execution is sequential, not parallel; archive failures are recorded as
+"unknown," never as a death/no-funding signal; a model-supplied date/verified flag is treated as
+insufficient on its own.</p>
+
+<h2>2. One real company trace — Abel (guarded API smoke test)</h2>
+<table>
+<tr><th>Field</th><th>Value</th></tr>
+<tr><td>Company</td><td>Abel (<code>w24:www.tryabel.com</code>)</td></tr>
+<tr><td>Model</td><td>gpt-4o-mini-2024-07-18</td></tr>
+<tr><td>Cutoff (date guard)</td><td>2024-04-04T23:59:59+00:00</td></tr>
+<tr><td>Archive source used</td><td>https://web.archive.org/web/20240403224116id_/https://www.tryabel.com/
+ — Memento 2024-04-03T22:41:16+00:00 (before cutoff, as required)</td></tr>
+<tr><td>Identity proof</td><td>CALLER_SUPPLIED_DOMAIN_ANCHOR_NOT_INDEPENDENT_OWNERSHIP_CHECK</td></tr>
+<tr><td>Run window</td><td>2026-11-09T05:53:30Z → 2026-11-09T05:54:15Z (45 seconds)</td></tr>
+<tr><td>API requests</td><td>13 attempts, all SUCCEEDED (LeadPlanOutput, ArgumentsOutput,
+ ArgumentCritique, SingleArgumentScore, IndividualRefinedArgumentOutput, EvidenceReviewOutput)</td></tr>
+<tr><td>Provider-usage estimate</td><td>USD 0.00472890 across these 13 requests (documented
+ estimate, <em>not</em> a verified invoice)</td></tr>
+<tr><td>Pilot budget</td><td>USD 0.20 approved cap; conservative reservation USD 0.04355850;
+ pilot is now sealed (<code>COMPLETED_SEALED_NO_MORE_PAID_CALLS</code>)</td></tr>
+<tr><td><strong>Decision</strong></td><td><strong>MORE_DILIGENCE</strong> (stop_reason:
+ NO_NEW_EVIDENCE)</td></tr>
+<tr><td>Essential gaps left open</td><td>Abel's specific technology/algorithms, pricing model,
+ founder/team background, legal-AI market sizing, user feedback/case studies, and named
+ competitors — none of these were resolved by the two allotted research rounds.</td></tr>
+</table>
+<p class="note"><strong>Honest reading:</strong> this is one limited-source smoke test of the
+control flow, not an accuracy result and not an investment recommendation. The real system
+correctly returned <em>MORE_DILIGENCE</em> because evidence was insufficient — it did not invent
+an INVEST or PASS call. Model factual correctness and historical domain ownership are not
+independently certified by this run.</p>
+<p>Source artifacts (hashes also in <code>manifest.json</code>):</p>
+<pre>results/candidates/closed_loop_offline/live_one_company_result.json
+results/candidates/closed_loop_offline/approved_api_pilot_closeout.json</pre>
+
+<h2>3. Offline regression examples — clearly distinct from the real run</h2>
+<p>These exercise the identical adapted-committee graph (<code>native_committee.py</code>) and
+the generic fixture runtime with <strong>synthetic, dependency-injected responses</strong>
+("SYNTHETIC_PRO argument 0", etc.) — zero model calls, zero network calls. They exist to check
+that the control flow (fact revision → committee regeneration → evidence-gap → re-research →
+decision) behaves correctly under INVEST, PASS, MORE_DILIGENCE and budget-cap-exhausted
+scenarios. They are <strong>not</strong> real companies and are labeled
+<code>SYNTHETIC_FIXTURE_*</code> everywhere, including in <code>results.csv</code>.</p>
+<table>
+<tr class="fixture"><th>Fixture case</th><th>Decision</th><th>Source</th></tr>
+<tr class="fixture"><td>invest</td><td>INVEST</td><td>native_graph_comparison.json / fixture_runs.json</td></tr>
+<tr class="fixture"><td>pass</td><td>PASS</td><td>native_graph_comparison.json / fixture_runs.json</td></tr>
+<tr class="fixture"><td>unknown / no_new_evidence</td><td>MORE_DILIGENCE</td><td>native_graph_comparison.json / fixture_runs.json</td></tr>
+<tr class="fixture"><td>nested_cap / budget_exhausted</td><td>MORE_DILIGENCE (CALL_CAP)</td><td>native_graph_comparison.json / fixture_runs.json</td></tr>
+</table>
+<p class="note"><code>native_graph_comparison.json</code> additionally confirms, for all four
+cases, that the stdlib fixture driver and the adapted-committee driver produce
+<strong>identical</strong> decision traces (<code>all_outputs_equal: true</code>) with
+<code>actual_model_calls: 0</code> and <code>actual_external_network_calls: 0</code> — i.e. the
+adapted committee module is wired correctly before any real spend is risked on it.</p>
+
+<h2>4. Separately: a 20-company local-seed observation pass (unrelated dataset)</h2>
+<p><code>experiments/pilot_20/pilot_20_local_seed_run_report.json</code> is a local spreadsheet
+build/validate pass over 20 companies — schema and row-equality checks only. Every row is
+<code>PENDING</code> with null evidence dates; <strong>no historical evidence, network call, or
+model call occurred</strong>. It is included here only to show the project has a second,
+unrelated batch-scale harness; it carries no funding (Y) status and is not conflated with the
+Abel result above.</p>
+
+<h2>5. Limitations (stated plainly)</h2>
+<ul>
+  <li>One real company, one smoke test. No accuracy, precision/recall, or backtest claim is made
+      or implied by this demo.</li>
+  <li>Archive identity proof is caller-supplied domain anchoring, not independent historical
+      ownership verification.</li>
+  <li>Provider-usage cost (USD 0.00472890) is a documented estimate from request/token counts,
+      not a reconciled provider invoice.</li>
+  <li>Research tool coverage for Abel was narrow (product/market/traction questions via two
+      rounds); broader news and peer-discovery routing is explicitly listed as not yet built.</li>
+  <li>Parallel specialist execution and a concurrent cache backend are not implemented; the
+      runtime is sequential.</li>
+  <li>No new API or archive calls were made to produce this demo or its artifacts — everything
+      here is read from already-committed JSON.</li>
+</ul>
+
+<h2>6. Concrete next experiment (not run tonight)</h2>
+<p>Run one additional, newly-authorized, budget-capped guarded smoke test on a second real,
+unrelated company (different sector) under the same sealed-pilot pattern, to see whether the
+MORE_DILIGENCE-on-insufficient-evidence behavior generalizes or whether a company with richer
+public web presence produces a cleaner INVEST/PASS call with fully cited facts. This requires a
+new explicit per-pilot USD approval before any call — it is a plan only, not executed here.</p>
+
+<footer>Closed-loop offline runtime prototype — branch <code>feat/closed-loop-offline</code>.
+This document was generated from committed repository artifacts; see
+<code>docs/demo/meeting_demo_20261111_README.md</code> for the exact reproduction command.</footer>
+</body>
+</html>

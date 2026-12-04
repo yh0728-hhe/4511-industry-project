@@ -1,0 +1,41 @@
+{
+  "defect_id": "HELDOUT-V2-FORMAT-001",
+  "frozen_candidate_commit": "c353239",
+  "detected_result_sha256": "29a4a47683956bc8b08930255f25b80c2eecca66d87b846079ab6c27b19ef687",
+  "fix": "Reject unquoted generic closing tags at the end of plain analysis text; no silent stripping.",
+  "source_file": "src/closed_loop/output_text.py",
+  "fixed_source_sha256": "dee3c553ef99b6a673a54bc0f10ede0d6d78a9fbc4969261010182d08b927174",
+  "validation": {
+    "targeted_output_text_tests": 8,
+    "paired_evaluation_tests": 22,
+    "heldout_binding_tests": 5,
+    "full_suite_run": 1339,
+    "full_suite_failures": 0,
+    "full_suite_errors": 0,
+    "full_suite_skipped": 2,
+    "full_suite_seconds": 47.102,
+    "read_only_original_text_recheck": {
+      "committee": "CONTROL_SUFFIX_REJECTED",
+      "single_analyst": "PLAIN_TEXT_ACCEPTED"
+    },
+    "old_candidate_current_code_binding": "CANDIDATE_CODE_CHANGED"
+  },
+  "new_model_calls_for_fix": 0,
+  "new_source_HTTP_for_fix": 0,
+  "original_model_outputs_overwritten": false,
+  "sealed_model_replay": false,
+  "new_candidate_independently_retested": false,
+  "semantic_truth_verified": false,
+  "quality_gate_passed": false,
+  "charged_usage_unchanged": {
+    "total_cli": 18,
+    "by_kind": {
+      "pair": 12,
+      "evaluator": 6,
+      "retrieval": 0
+    },
+    "http": 7,
+    "unfinished": [],
+    "violations": []
+  }
+}

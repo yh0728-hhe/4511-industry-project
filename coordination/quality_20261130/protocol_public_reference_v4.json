@@ -1,0 +1,77 @@
+{
+  "protocol_id": "QUALITY-PUBLIC-SOURCE-REFERENCE-20261202-004",
+  "schema": "public-source-reference-addendum-v1",
+  "frozen_utc": "2026-12-02T07:07:28.283827+00:00",
+  "status": "FROZEN_PUBLIC_FIELDS_ONLY_NO_REPORT_AUDIT",
+  "parent_protocol": {
+    "path": "coordination/quality_20261130/protocol_saved_report_v3.json",
+    "canonical_sha256": "1911a2faea16433cbb7d3f5a6e0161f6df6dadc16db4574b87d671e260c40d38",
+    "reason": "New captured public publisher fields were not present in the original unavailable-reference run. Prepare source-only reference; do not replay analysis or assess the rejected private reports."
+  },
+  "historical_cutoff": "2024-04-04T23:59:59+00:00",
+  "questions": [
+    "What product/problem and intended user are explicitly described?",
+    "What dated evidence supports the team or relevant capabilities?",
+    "What dated evidence supports market need or alternatives?",
+    "What is actually known about customers, usage, revenue or traction?",
+    "Which material uncertainties and next checks could change the assessment?"
+  ],
+  "resources": {
+    "authentication": "Existing local claude.ai subscription only; verify locally before dispatch. No direct paid API or new account.",
+    "max_evaluation_outer_cli_total": 48,
+    "allocation_ceiling": {
+      "held_out_fixed_evidence_pairs": 28,
+      "evaluator_items_batched": 20,
+      "managed_retrieval_discovery": 0
+    },
+    "per_pair_max_outer_cli": 20,
+    "per_pair_max_seconds": 480,
+    "per_cli_timeout_seconds": 60,
+    "max_new_source_http_total": 8,
+    "per_source_attempt_timeout_seconds": 10,
+    "global_concurrency": 1,
+    "retries": false,
+    "fallback_models": false,
+    "cap_reset_on_restart": false,
+    "zero_model_preparation_allowed": true,
+    "invoice_and_inner_inference": "UNKNOWN; outer CLI count is not a USD meter.",
+    "authorization": "Existing subscription only, no paid expansion. References can start only after source hashes, protocol and shared-ledger checkpoint are verified. Evaluated report arms additionally require frozen candidate and references. No automatic retry.",
+    "allocation_amendment": "Before public-source-only reference inference:28 pair +20 evaluator +0 discovery=48. Preserve charged18 CLI and7 source HTTP. Reserve2 reference calls without consuming the12-call maximum planned for the separately approval-blocked saved-report diagnostic; no aggregate paid/source cap expansion."
+  },
+  "shared_budget_checkpoint": {
+    "path": "coordination/quality_20261130/shared_budget_progress_20261202_heldout.json",
+    "canonical_sha256": "5612174bc74b5dbb75e5ba34bbe7d0afe8406b5220e834c5476f68893613c480",
+    "ledger_relative_path": "results/scratch/workflow_20261130/quality_campaign_001/budget.jsonl",
+    "charged_cli_floor": 18,
+    "charged_source_http_floor": 7
+  },
+  "model_binding": {
+    "requested_alias": "claude-sonnet-5",
+    "pre_dispatch": "Freeze requested alias and backend/prompt/config/source hashes. Observed model identifier is not known until a response and must not be fabricated.",
+    "post_dispatch": "Record observed identifiers from actual response envelopes; missing identity stays UNKNOWN. Same-provider separate processes do not establish independent model errors."
+  },
+  "case": {
+    "company_ref": "attunement",
+    "name": "Attunement",
+    "domain": "attunement.ai",
+    "original_url": "https://www.ycombinator.com/companies/attunement",
+    "source_rendering": "CAPTURED_PUBLISHER_FIELDS_NOT_VISIBLE_PROSE",
+    "scope": "POST_RUN_DEVELOPMENT_REFERENCE_NOT_FRESH_HOLDOUT"
+  },
+  "dispatch_scope": {
+    "public_archived_publisher_text": true,
+    "private_saved_reports": false,
+    "private_repository_source": false,
+    "Y_labels": false,
+    "contact_account_application_status_fields": false,
+    "source_HTTP": 0,
+    "max_outer_cli": 2,
+    "separate_no_session_drafting_and_audit": true
+  },
+  "acceptance_policy": "Inherit all original quality thresholds and failures by reference. This prepares AI reference only, not human gold, a quality pass or independent held-out retest. Preserve old unavailable reference, original analyses and all prior charges. Private saved-report diagnosis still requires its separately requested explicit approval.",
+  "source_options_path": "results/scratch/workflow_20261130/captured_payload_replay_20261202_001/workflow_options.json",
+  "source_metadata_path": "results/scratch/workflow_20261130/captured_payload_replay_20261202_001/result.json",
+  "output_dir": "results/scratch/workflow_20261130/public_source_reference_v4_20261202_001",
+  "Y_changed": false,
+  "quality_gate_passed": false
+}

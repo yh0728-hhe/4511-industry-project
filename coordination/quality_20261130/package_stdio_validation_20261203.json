@@ -1,0 +1,122 @@
+{
+  "status": "PACKAGED_STDIO_SEVEN_SCENARIOS_VERIFIED_ON_WINDOWS_AND_LINUX",
+  "source_commit": "036a7d20c608543afcac263317ec4f848d5a0a31",
+  "archive_sha256": "584b240c3d019002548232e41591331575158a6dbdc878e4f14d428fc0001b6b",
+  "matrix_sha256": "a6f2f14afe4b61892a6e42d7cbe1ac6b46a6199706b5201f26594734268bd65c",
+  "scenario_count": 7,
+  "scenarios": [
+    {
+      "scenario": "complete",
+      "status": "PACKAGE_INSTALLATION_AND_CONTROLLED_TASK_PASSED",
+      "job_status": "SUCCEEDED",
+      "transport": "Official SDK stdio client and independent packaged-runtime server process",
+      "workers_drained": true,
+      "owned_harmless_children": [],
+      "all_owned_children_exited": false,
+      "module_count": 65,
+      "all_runtime_modules_from_extracted_package": true
+    },
+    {
+      "scenario": "no_leads",
+      "status": "PACKAGE_INSTALLATION_AND_CONTROLLED_TASK_PASSED",
+      "job_status": "SUCCEEDED",
+      "transport": "Official SDK stdio client and independent packaged-runtime server process",
+      "workers_drained": true,
+      "owned_harmless_children": [],
+      "all_owned_children_exited": false,
+      "module_count": 65,
+      "all_runtime_modules_from_extracted_package": true
+    },
+    {
+      "scenario": "source403",
+      "status": "PACKAGE_INSTALLATION_AND_CONTROLLED_TASK_PASSED",
+      "job_status": "SUCCEEDED",
+      "transport": "Official SDK stdio client and independent packaged-runtime server process",
+      "workers_drained": true,
+      "owned_harmless_children": [],
+      "all_owned_children_exited": false,
+      "module_count": 65,
+      "all_runtime_modules_from_extracted_package": true
+    },
+    {
+      "scenario": "source429",
+      "status": "PACKAGE_INSTALLATION_AND_CONTROLLED_TASK_PASSED",
+      "job_status": "SUCCEEDED",
+      "transport": "Official SDK stdio client and independent packaged-runtime server process",
+      "workers_drained": true,
+      "owned_harmless_children": [],
+      "all_owned_children_exited": false,
+      "module_count": 65,
+      "all_runtime_modules_from_extracted_package": true
+    },
+    {
+      "scenario": "budget_cap",
+      "status": "PACKAGE_INSTALLATION_AND_CONTROLLED_TASK_PASSED",
+      "job_status": "SUCCEEDED",
+      "transport": "Official SDK stdio client and independent packaged-runtime server process",
+      "workers_drained": true,
+      "owned_harmless_children": [],
+      "all_owned_children_exited": false,
+      "module_count": 65,
+      "all_runtime_modules_from_extracted_package": true
+    },
+    {
+      "scenario": "cancel",
+      "status": "PACKAGE_INSTALLATION_AND_CONTROLLED_TASK_PASSED",
+      "job_status": "CANCELLED",
+      "transport": "Official SDK stdio client and independent packaged-runtime server process",
+      "workers_drained": true,
+      "owned_harmless_children": [],
+      "all_owned_children_exited": false,
+      "module_count": 65,
+      "all_runtime_modules_from_extracted_package": true
+    },
+    {
+      "scenario": "disconnect",
+      "status": "PACKAGE_INSTALLATION_AND_CONTROLLED_TASK_PASSED",
+      "job_status": "CANCELLED",
+      "transport": "Official SDK stdio client and independent packaged-runtime server process",
+      "workers_drained": true,
+      "owned_harmless_children": [
+        {
+          "pid": 37348,
+          "returncode": 1
+        }
+      ],
+      "all_owned_children_exited": true,
+      "module_count": 65,
+      "all_runtime_modules_from_extracted_package": true
+    }
+  ],
+  "new_model_CLI": 0,
+  "new_company_source_HTTP": 0,
+  "evaluation_runtime_candidate_unchanged": true,
+  "quality_gate_passed": false,
+  "actual_AI_host_model_task_verified": false,
+  "final_release_accepted": false,
+  "remote_ci": {
+    "source_commit": "ae30a08c05369b09972401cce1930908a348ed88",
+    "run_id": 47180322987,
+    "all_five_jobs": "success",
+    "archive_sha256": "fdb78b9a705e317134c96a6123bef8febb8dd5545eef1ae2f2687a9ae60ff257",
+    "both_platform_archive_hashes_equal": true,
+    "Windows": {
+      "job_id": 144517446438,
+      "scenario_count": 7,
+      "all_workers_drained": true,
+      "EOF_job_status": "CANCELLED",
+      "EOF_server_code": 0,
+      "owned_child_pid": 4664,
+      "owned_child_returncode": 1
+    },
+    "Linux": {
+      "job_id": 144517446590,
+      "scenario_count": 7,
+      "all_workers_drained": true,
+      "EOF_job_status": "CANCELLED",
+      "EOF_server_code": 0,
+      "owned_child_pid": 2175,
+      "owned_child_returncode": -9
+    }
+  }
+}

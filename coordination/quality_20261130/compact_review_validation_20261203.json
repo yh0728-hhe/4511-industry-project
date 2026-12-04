@@ -1,0 +1,72 @@
+{
+  "status": "OFFLINE_REGRESSION_VERIFIED_NOT_SEMANTIC_ACCEPTANCE",
+  "full_suite": {
+    "run": 1516,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 8,
+    "seconds": 26.163,
+    "log": "results/scratch/workflow_20261130/full_suite_20261203_compact_binding.log",
+    "sha256": "c905e5e4ce07f06a87cd1150a3a54654d3eadf2df3ca16cca4946f9a1006b144"
+  },
+  "optional_sdk": {
+    "run": 8,
+    "failures": 0,
+    "errors": 0,
+    "seconds": 5.004,
+    "log": "results/scratch/workflow_20261130/mcp_sdk_compact_20261203.log",
+    "sha256": "2927f758c5c64ecb33ff5cd629d2008b7586e02c7aca48765362f8f052e7e629",
+    "first_restricted_attempt": "3 errors: session and harmless child creation did not succeed. Same suite with authorized local filesystem/process permissions passed; no code change."
+  },
+  "new_model_calls": 0,
+  "new_source_HTTP": 0,
+  "quality_gate_passed": false,
+  "remote_ci": {
+    "source_commit": "0934b2ff5a925cf5e53083daa3254f00377d3cae",
+    "run_id": 47155717314,
+    "status": "completed",
+    "conclusion": "success",
+    "jobs": {
+      "readiness": 144429045405,
+      "Windows_MCP": 144429046479,
+      "Ubuntu_MCP": 144429046089
+    },
+    "scope": "Offline readiness with full runtime discovery and official SDK transport; not model semantics",
+    "quality_gate_passed": false
+  },
+  "previous_full_suite": {
+    "run": 1515,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 8,
+    "seconds": 25.127,
+    "log": "results/scratch/workflow_20261130/full_suite_20261203_compact_review.log",
+    "sha256": "da947488b9a90d9a179ccfe788df924a94b8708ccde9c011bb95b214c78375f5"
+  },
+  "reference_validator_binding_regression_passed": true,
+  "previous_remote_ci": {
+    "commit": "e220ba12d5d2e990627a5b579fc5593356c13b73",
+    "run_id": 47154508240,
+    "status": "completed",
+    "conclusion": "success",
+    "jobs": [
+      {
+        "id": 144424711288,
+        "name": "readiness",
+        "conclusion": "success"
+      },
+      {
+        "id": 144424711836,
+        "name": "MCP transport (windows-latest)",
+        "conclusion": "success"
+      },
+      {
+        "id": 144424711842,
+        "name": "MCP transport (ubuntu-latest)",
+        "conclusion": "success"
+      }
+    ],
+    "url": "https://github.com/YueYu-Rose/4511-industry-project/actions/runs/47154508240",
+    "scope": "Offline injected I/O and MCP transport; no model quality certification"
+  }
+}

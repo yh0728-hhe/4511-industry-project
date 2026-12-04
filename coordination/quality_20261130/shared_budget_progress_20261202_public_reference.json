@@ -1,0 +1,112 @@
+{
+  "protocol_id": "QUALITY-PUBLIC-SOURCE-REFERENCE-20261202-004",
+  "protocol_sha256": "cbc5a5967160d6bac64889ad4f642e3c8a2132d03d0556ad093dfc8e09f69e63",
+  "ledger_relative_path": "results/scratch/workflow_20261130/quality_campaign_001/budget.jsonl",
+  "ledger_prefix_bytes": 2168,
+  "ledger_prefix_sha256": "c3f60ae35f3dcfcfc83a443768f9364e102118adc900f254ae902f4a2233d840",
+  "events": [
+    {
+      "event": "START",
+      "kind": "retrieval",
+      "reserved_cli": 0,
+      "reserved_http": 4,
+      "unit": "retrieval|heldout-source-preparation|QUALITY-ACCEPTANCE-20261130-001"
+    },
+    {
+      "actual_cli": 0,
+      "actual_http": 4,
+      "event": "END",
+      "status": "COMPLETED",
+      "unit": "retrieval|heldout-source-preparation|QUALITY-ACCEPTANCE-20261130-001"
+    },
+    {
+      "event": "START",
+      "kind": "retrieval",
+      "reserved_cli": 0,
+      "reserved_http": 4,
+      "unit": "retrieval|heldout-official-site-preparation|QUALITY-ACCEPTANCE-20261130-001"
+    },
+    {
+      "actual_cli": 0,
+      "actual_http": 3,
+      "event": "END",
+      "status": "COMPLETED",
+      "unit": "retrieval|heldout-official-site-preparation|QUALITY-ACCEPTANCE-20261130-001"
+    },
+    {
+      "event": "START",
+      "kind": "evaluator",
+      "reserved_cli": 2,
+      "reserved_http": 0,
+      "unit": "evaluator|million-js|QUALITY-AUTOMATED-REVIEW-20261202-002"
+    },
+    {
+      "actual_cli": 0,
+      "actual_http": 0,
+      "event": "END",
+      "status": "FAILED",
+      "unit": "evaluator|million-js|QUALITY-AUTOMATED-REVIEW-20261202-002"
+    },
+    {
+      "event": "START",
+      "kind": "evaluator",
+      "reserved_cli": 2,
+      "reserved_http": 0,
+      "unit": "evaluator|hatchet-2|QUALITY-AUTOMATED-REVIEW-20261202-002"
+    },
+    {
+      "actual_cli": 2,
+      "actual_http": 0,
+      "event": "END",
+      "status": "COMPLETED",
+      "unit": "evaluator|hatchet-2|QUALITY-AUTOMATED-REVIEW-20261202-002"
+    },
+    {
+      "event": "START",
+      "kind": "evaluator",
+      "reserved_cli": 2,
+      "reserved_http": 0,
+      "unit": "evaluator|resonance|QUALITY-AUTOMATED-REVIEW-20261202-002"
+    },
+    {
+      "actual_cli": 2,
+      "actual_http": 0,
+      "event": "END",
+      "status": "COMPLETED",
+      "unit": "evaluator|resonance|QUALITY-AUTOMATED-REVIEW-20261202-002"
+    },
+    {
+      "event": "START",
+      "kind": "pair",
+      "reserved_cli": 20,
+      "reserved_http": 0,
+      "unit": "pair|resonance|QUALITY-AUTOMATED-REVIEW-20261202-002"
+    },
+    {
+      "actual_cli": 12,
+      "actual_http": 0,
+      "event": "END",
+      "status": "COMPLETED",
+      "unit": "pair|resonance|QUALITY-AUTOMATED-REVIEW-20261202-002"
+    },
+    {
+      "event": "START",
+      "kind": "evaluator",
+      "reserved_cli": 2,
+      "reserved_http": 0,
+      "unit": "evaluator|attunement-public-payload-reference|QUALITY-PUBLIC-SOURCE-REFERENCE-20261202-004"
+    },
+    {
+      "actual_cli": 2,
+      "actual_http": 0,
+      "event": "END",
+      "status": "COMPLETED",
+      "unit": "evaluator|attunement-public-payload-reference|QUALITY-PUBLIC-SOURCE-REFERENCE-20261202-004"
+    }
+  ],
+  "charged_cli_floor": 20,
+  "charged_source_http_floor": 7,
+  "actual_evaluation_cli": 18,
+  "failed_zero_dispatch_reserved_cli": 2,
+  "no_reset": true
+}

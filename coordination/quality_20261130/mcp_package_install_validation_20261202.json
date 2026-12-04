@@ -1,0 +1,17 @@
+{
+  "status": "SAME_MACHINE_FRESH_VENV_PACKAGE_STDIO_VERIFIED",
+  "tool_count": 5,
+  "allowlist": [
+    "abel"
+  ],
+  "no_confirmed_start_dispatched": true,
+  "no_job_status_files": true,
+  "packaged_module_origin_verified": true,
+  "server_exit_code": 0,
+  "actual_research_model_calls": 0,
+  "company_source_HTTP": 0,
+  "CLI_executable_used": "Python placeholder; no confirmed submit/auth invocation",
+  "real_provider_auth_verified": false,
+  "second_machine_verified": false,
+  "quality_gate_passed": false
+}

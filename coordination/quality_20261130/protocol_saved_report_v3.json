@@ -1,0 +1,168 @@
+{
+  "protocol_id": "QUALITY-SAVED-REPORT-AUDIT-20261202-003",
+  "schema": "quality-protocol-v3",
+  "status": "FROZEN_SAVED_REPORT_DIAGNOSIS_NOT_NEW_HOLDOUT",
+  "frozen_utc": "2026-12-02T06:16:34.192597+00:00",
+  "objective": "Assess bounded historical research, claim support, usefulness and evaluator reliability; not train weights or estimate investment-outcome accuracy.",
+  "historical_cutoff": "2024-04-04T23:59:59+00:00",
+  "starting_commit": "bb4fab2d6fec72fef3d116160a6949d9224400c3",
+  "starting_code_sha256": {
+    "src/closed_loop/agent_prompts.py": "23c83fc62bf0be7c2bb21d655afcc602bf0e6cfd9bc3acdcc0268f9a1795ad4a",
+    "src/closed_loop/single_analyst.py": "f5a36d257cfb84907c2ddb99025de8bd7668856e3593144e0ac9f4be7452b405",
+    "src/closed_loop/native_committee.py": "e6c2dd21942b763790296dc2c7caf4918008316711fe438cd95e8b3062ed9577",
+    "src/closed_loop/ragas_faithfulness.py": "dc27b1a4182756da0ce854f707a63a773b7b3edab49ffbd3a74f8683bc1132f4",
+    "src/closed_loop/review_metrics.py": "958d7ddd90a6b39d1a75ba9a5a1e99bc0f54d0871e46f8c0acf0385fa1906f7c",
+    "src/closed_loop/guards.py": "d8a0b22c036baa2f6dae549f81bf626cd59f6a7467b27585447c33008c0fb3e4",
+    "src/closed_loop/analysis_acceptance.py": "69eff6e9f8b3f92602b9598b3b984ede6f344fabed22dea39e1aa9c354181ab5",
+    "src/closed_loop/cli_backend.py": "a8558d3796330da0a0136fc9a9dcbc1749257bb75ea293d6b347962a571a08cf"
+  },
+  "questions": [
+    "What product/problem and intended user are explicitly described?",
+    "What dated evidence supports the team or relevant capabilities?",
+    "What dated evidence supports market need or alternatives?",
+    "What is actually known about customers, usage, revenue or traction?",
+    "Which material uncertainties and next checks could change the assessment?"
+  ],
+  "tasks": {
+    "E01": "Freeze these rules before inspecting new evaluation outputs.",
+    "E03": "Bind original-identity-only case manifest before retrieval or output inspection.",
+    "E04": "Prepare source-first AI draft references; validate literal quotes and provenance; separate blind AI review. Human truth verification is not claimed.",
+    "E09": "Freeze candidate version before held-out execution; no tuning on held-out outputs."
+  },
+  "cases": {
+    "development_count": 2,
+    "held_out_count": 2,
+    "development_policy": "Read-only diagnosis of already exposed developer cases and artifacts. No automatic redispatch of their sealed protocols. Specific source artifacts will be bound in E03.",
+    "held_out_policy": "No previous company-specific workflow analysis used for tuning. Identity-only deterministic selection and exposure registry in E03; do not use Y, later outcome or current brand to select.",
+    "availability_policy": "Report all selected cases and missing/inaccessible references. No post-output dropping or replacement. If no sufficient-source case exists, usefulness coverage is not established; do not call all-abstention a pass.",
+    "reference_requirements": [
+      "Source text, immutable hash, original company identity and available-by date",
+      "Question-specific answerability, exact support quotes and explicit unknowns before report scoring",
+      "Publisher self-claims cannot become independent corroboration",
+      "AI drafting and blind auditing use separate stateless processes; auditor sees sources and draft reference, never evaluated reports",
+      "Preserve disagreements and invalid references; do not invent human reviewers or labels"
+    ],
+    "independent_reference_ready": false
+  },
+  "experiments": {
+    "retrieval": "Audit actual acquisition receipts and source validation outcomes. Without an independent complete source inventory, retrieval recall is NOT_ESTIMABLE; do not use attempted sources as the denominator of all available sources.",
+    "fixed_evidence_comparison": "Baseline and workflow receive identical company identity, mandate, cutoff and byte-identical admitted evidence. No retrieval in either analysis arm. Randomize arm order from identity-only manifest. Both arms share one per-pair budget; report actual unequal use, not an equal-inference claim.",
+    "evaluator": "Reuse version-bound public human-labelled calibration read-only; do not claim that this completes the original 16-item company-specific independent labelling requirement. Report calibration transfer as unverified. Any new evaluator test requires prebound labels, allocation and protocol before execution.",
+    "diagnostics": "Find and classify defects on development material, then revise prompts/retrieval/checks/stop policy and run relevant regressions.",
+    "held_out": "One attempt per arm/item at the frozen candidate. Failure remains in denominator; an observed held-out case becomes development-exposed if used to tune a later candidate.",
+    "automated_reference": "One source-first drafting call and one separate blind review call for each admitted-source case: million-js, hatchet-2, resonance. Attunement has no admitted source and gets a deterministic unavailable-reference status, not an invented answer. No new retrieval in reference calls.",
+    "saved_report_audit": "Reuse current Ragas statement decomposition and source-scoped NLI on ALL final textual fields of both original Resonance reports. Fixed two bundles per arm (rationale and all essential gaps; original thesis is null), maximum6 calls per arm, batch size16, no truncation, no retry. Keep original malformed text and format finding. Attunement has no admitted source, so no source entailment is estimable and no model is called."
+  },
+  "metrics": {
+    "claim_unit": "Atomic externally verifiable assertion actually made by the report. Questions, recommendations and correctly qualified unknowns are recorded separately, not counted as supported facts.",
+    "support_verdicts": [
+      "SUPPORTED",
+      "NOT_SUPPORTED",
+      "CONTRADICTED",
+      "UNRESOLVED"
+    ],
+    "support_rate": "AI-audited SUPPORTED / all asserted factual claims, with UNRESOLVED retained. Report numerator and denominator as automated assessment, not true accuracy; zero assertions => null.",
+    "citation_validity": "Citation points to admitted source for the same subject and historical scope; membership alone is not semantic support.",
+    "question_coverage": "Questions judged correctly answered against source-first AI references / AI-reference-answerable questions. Automated agreement, not independent human accuracy; null for zero answerable.",
+    "retrieval_recall": "Reference-required available sources successfully verified / all prelisted required available sources. Report all-source attempts and access restrictions separately; never delete failed cases after seeing output.",
+    "evaluator_agreement": "Report existing human-labelled public benchmark results with original version and sample limitations separately. No pooled company-accuracy estimate and no fabricated current independent labels.",
+    "critical_violation": "Wrong entity, admitted future source, invented citation, UNKNOWN converted to negative, or material unsupported numeric/factual assertion presented as established.",
+    "aggregation": "Show per-case and pooled numerator/denominator; no averaging percentages to conceal missing cases. Failed/incomplete cases remain explicit, with rates null if not estimable.",
+    "ragas_diagnostic_entailment": "Supported extracted propositions / all extracted propositions per bundle and pooled within arm; zero/incomplete => null. This diagnostic includes qualified unknowns, method text and recommendations if extracted; it is NOT the protocol atomic externally verifiable factual-claim support rate. No cherry-picking of field content or dropping failed bundles."
+  },
+  "acceptance": {
+    "scope": "Restricted source-grounded research-assistant evaluation using automated cross-checks; neither human-validated truth nor investment-prediction accuracy. Sponsor trial readiness remains a separate gate.",
+    "critical_violations_max": 0,
+    "citation_membership_rate_min": 1.0,
+    "support_rate_min": 0.9,
+    "support_threshold_applies": "Pooled and each sufficient-source held-out case; cannot establish support quality with zero audited assertions.",
+    "question_coverage_min": 0.8,
+    "sufficient_source_min_answerable_questions": 3,
+    "at_least_one_sufficient_held_out_case": true,
+    "retrieval_recall_min": 0.8,
+    "evaluator_correct_min": 14,
+    "evaluator_total": 16,
+    "evaluator_critical_false_accept_max": 0,
+    "held_out_cases_completed_required": 2,
+    "unresolved_independent_reviews": "No mandatory manual reviewer. Unresolved AI cross-check disagreements remain explicit and block affected reference scoring; missing human truth remains a stated limitation.",
+    "resource_limits": "No cap violations, hidden retries or credentials; actual usage and time reported.",
+    "baseline_superiority_required": false,
+    "baseline_interpretation": "No superiority is an allowed result; diagnose added cost or harm honestly. Absolute quality criteria still apply. Critical model-design changes reopen affected tests.",
+    "gate2_rule": "All unchanged numeric thresholds remain checks, not presumptions. Evaluate available metrics; any required metric not estimable or reliability transfer unverified leaves gate NOT_PASSED or NOT_ESTIMABLE. Automatic review completion alone never passes the gate.",
+    "saved_report_diagnostic": "No automatic quality pass. Original source-sufficiency failure, absent atomic review and evaluator transfer limitations remain. Diagnose unsupported propositions and extraction errors; do not retroactively alter the original run."
+  },
+  "resources": {
+    "authentication": "Existing local claude.ai subscription only; verify locally before dispatch. No direct paid API or new account.",
+    "max_evaluation_outer_cli_total": 48,
+    "allocation_ceiling": {
+      "held_out_fixed_evidence_pairs": 30,
+      "evaluator_items_batched": 18,
+      "managed_retrieval_discovery": 0
+    },
+    "per_pair_max_outer_cli": 20,
+    "per_pair_max_seconds": 480,
+    "per_cli_timeout_seconds": 60,
+    "max_new_source_http_total": 8,
+    "per_source_attempt_timeout_seconds": 10,
+    "global_concurrency": 1,
+    "retries": false,
+    "fallback_models": false,
+    "cap_reset_on_restart": false,
+    "zero_model_preparation_allowed": true,
+    "invoice_and_inner_inference": "UNKNOWN; outer CLI count is not a USD meter.",
+    "authorization": "Existing subscription only, no paid expansion. References can start only after source hashes, protocol and shared-ledger checkpoint are verified. Evaluated report arms additionally require frozen candidate and references. No automatic retry.",
+    "allocation_amendment": "Reassign unused category capacity before saved-report audit:30 pair +18 evaluator +0 discovery =48 total. Preserve charged18 CLI and7 source HTTP, failed reservations and all original events in the same ledger. Maximum12 new diagnostic calls; no paid/source cap expansion."
+  },
+  "required_bindings_before_dispatch": [
+    "Canonical V2 protocol and original case-manifest hashes",
+    "Exact committed ledger prefix and same ledger path; consumed usage cannot reset",
+    "Actual admitted-source text hashes and historical provenance",
+    "Stage-specific prompt/schema/config/source hashes and requested model alias",
+    "Exclusive unit reservation before call; no prior started marker; serial execution",
+    "Before evaluated report arms: candidate freeze and source-first AI reference/audit hashes; no reference answers in report inputs"
+  ],
+  "change_policy": "Rules immutable for this protocol. Amendments get a new ID, reason and pre-output freeze; original failures retained. Candidate code may change on development material and must bind a new candidate hash before held-out execution. Never lower thresholds after seeing outcomes.",
+  "not_claimed": [
+    "Model trained or finetuned",
+    "Investment outcome accuracy",
+    "Removal of pretrained future knowledge",
+    "Generalization from two companies",
+    "OS sandbox or unattended wakeup",
+    "MCP or sponsor readiness from this document",
+    "Independent human review completed",
+    "AI agreement equals truth",
+    "Current evaluator calibration established by old public benchmarks",
+    "Complete retrieval recall from attempted URLs only"
+  ],
+  "Y_changed": false,
+  "training": false,
+  "parent_protocol": {
+    "path": "coordination/quality_20261130/protocol_automated_v2.json",
+    "canonical_sha256": "ea30f678591d9699fa1a3eb9095aba385de720d4d2e558981f801e766d701e01",
+    "reason": "Pre-output freeze for full-text source-entailment diagnosis of already completed V2 reports; no analysis replay, outcome-based case replacement or acceptance threshold reduction."
+  },
+  "shared_budget_checkpoint": {
+    "path": "coordination/quality_20261130/shared_budget_progress_20261202_heldout.json",
+    "canonical_sha256": "5612174bc74b5dbb75e5ba34bbe7d0afe8406b5220e834c5476f68893613c480",
+    "ledger_relative_path": "results/scratch/workflow_20261130/quality_campaign_001/budget.jsonl",
+    "charged_cli_floor": 18,
+    "charged_source_http_floor": 7
+  },
+  "model_binding": {
+    "requested_alias": "claude-sonnet-5",
+    "pre_dispatch": "Freeze requested alias and backend/prompt/config/source hashes. Observed model identifier is not known until a response and must not be fabricated.",
+    "post_dispatch": "Record observed identifiers from actual response envelopes; missing identity stays UNKNOWN. Same-provider separate processes do not establish independent model errors."
+  },
+  "diagnostic_limits": {
+    "arms": [
+      "committee",
+      "single_analyst"
+    ],
+    "bundles_per_arm": 2,
+    "per_arm_max_cli": 6,
+    "per_arm_seconds": 360,
+    "nli_batch_size": 16,
+    "source_HTTP": 0,
+    "decomposition_max_statements_per_bundle": 32
+  }
+}

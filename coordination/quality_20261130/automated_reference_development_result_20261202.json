@@ -1,0 +1,191 @@
+{
+  "protocol_id": "QUALITY-AUTOMATED-REVIEW-20261202-002",
+  "protocol_sha256": "ea30f678591d9699fa1a3eb9095aba385de720d4d2e558981f801e766d701e01",
+  "stage": "DEVELOPMENT_REFERENCE_NOT_REPORT_EVALUATION",
+  "cases": {
+    "million-js": {
+      "receipt": {
+        "case": "million-js",
+        "protocol_sha256": "ea30f678591d9699fa1a3eb9095aba385de720d4d2e558981f801e766d701e01",
+        "stage_bindings_sha256": "181a9506a35d1a8b5258ee9e0f13dada53105ea6afd75a3d050da44ec5b5eceb",
+        "source_text_sha256": "b022b3614c7ab13e0cbe3eeb2f63878e74b2729736d1eed3c8e5f9eb6038c447",
+        "source_hash_semantics": "UTF8_LF_NORMALIZED_TEXT",
+        "source_http": 0,
+        "model_alias": "claude-sonnet-5",
+        "human_review_complete": false,
+        "semantic_truth_verified": false,
+        "quality_gate_passed": false,
+        "Y_changed": false,
+        "training": false,
+        "heldout_accessed": false,
+        "same_provider_correlated_errors_possible": true,
+        "status": "FAILED_SEALED_NO_RETRY",
+        "error_type": "ValueError",
+        "actual_outer_cli": 0,
+        "ledger_end_status": "FAILED",
+        "elapsed_seconds": 0.005,
+        "ledger_usage": {
+          "total_cli": 2,
+          "by_kind": {
+            "pair": 0,
+            "evaluator": 2,
+            "retrieval": 0
+          },
+          "http": 7,
+          "unfinished": [],
+          "violations": []
+        }
+      },
+      "local_artifact_hashes": {
+        "receipt.json": {
+          "path": "results/scratch/workflow_20261130/automated_reference_v2_20261202_001/million-js/receipt.json",
+          "sha256": "7d164d73bd945d2503d252db7d3195e65dabf0e5bb622a40c3e5987fafe71789"
+        },
+        "started.json": {
+          "path": "results/scratch/workflow_20261130/automated_reference_v2_20261202_001/million-js/started.json",
+          "sha256": "69ef23b09e9b5ea2bb6e9b3f277b877f84df6d956a32e468b090683fbcd5cd1c"
+        }
+      },
+      "response_model_observations": {}
+    },
+    "hatchet-2": {
+      "receipt": {
+        "case": "hatchet-2",
+        "protocol_sha256": "ea30f678591d9699fa1a3eb9095aba385de720d4d2e558981f801e766d701e01",
+        "stage_bindings_sha256": "3bbfe76df7869ea30e869bb1420e7c4354bb1ac65d3cd7dec764a3b8a32ca7b4",
+        "source_text_sha256": "77e2242be635d9ae339ca5539997aad7445a27bae574c04ba3c81374ecafa14e",
+        "source_hash_semantics": "UTF8_LF_NORMALIZED_TEXT",
+        "source_http": 0,
+        "model_alias": "claude-sonnet-5",
+        "human_review_complete": false,
+        "semantic_truth_verified": false,
+        "quality_gate_passed": false,
+        "Y_changed": false,
+        "training": false,
+        "heldout_accessed": false,
+        "same_provider_correlated_errors_possible": true,
+        "status": "AI_REFERENCE_CROSSCHECKED",
+        "answerability_counts": {
+          "ANSWERABLE": 2,
+          "PARTIAL": 2,
+          "UNANSWERABLE": 1
+        },
+        "audit_verdict_counts": {
+          "ACCEPT": 5,
+          "REJECT": 0,
+          "UNRESOLVED": 0
+        },
+        "all_audit_items_accepted": true,
+        "observed_model_ids": "UNKNOWN_PENDING_WIRE_EXTRACTION",
+        "actual_outer_cli": 2,
+        "ledger_end_status": "COMPLETED",
+        "elapsed_seconds": 41.603,
+        "ledger_usage": {
+          "total_cli": 4,
+          "by_kind": {
+            "pair": 0,
+            "evaluator": 4,
+            "retrieval": 0
+          },
+          "http": 7,
+          "unfinished": [],
+          "violations": []
+        }
+      },
+      "local_artifact_hashes": {
+        "audit_raw.json": {
+          "path": "results/scratch/workflow_20261130/automated_reference_v2_20261202_001/hatchet-2/audit_raw.json",
+          "sha256": "f7a4808f91f49f3fff46b4f8abd86f0f0b95c14cee8372f04afe1bfe2bdd5d4b"
+        },
+        "blind_audit_check.json": {
+          "path": "results/scratch/workflow_20261130/automated_reference_v2_20261202_001/hatchet-2/blind_audit_check.json",
+          "sha256": "ef1322a9f294ae283a7c455da4f91b77abb16f863e6e202ca1a8a0c0c7a89162"
+        },
+        "draft_mechanical_check.json": {
+          "path": "results/scratch/workflow_20261130/automated_reference_v2_20261202_001/hatchet-2/draft_mechanical_check.json",
+          "sha256": "251bb5c3896c9051c4ea5b6bc7ea5f2cc1f878351650f155966d89a226a77c02"
+        },
+        "draft_raw.json": {
+          "path": "results/scratch/workflow_20261130/automated_reference_v2_20261202_001/hatchet-2/draft_raw.json",
+          "sha256": "d4a1e8aaf3bcc5230587a7344c166a5871513e5b363aa913356033714c7d56d1"
+        },
+        "receipt.json": {
+          "path": "results/scratch/workflow_20261130/automated_reference_v2_20261202_001/hatchet-2/receipt.json",
+          "sha256": "1efc87886906fb612918c1b20d6099660fe3d4741d7a9dc6cd8bbb87c3fff55b"
+        },
+        "started.json": {
+          "path": "results/scratch/workflow_20261130/automated_reference_v2_20261202_001/hatchet-2/started.json",
+          "sha256": "626ffd1c8b4c1116f88f419346f6e52323b8b100a75ac0a8f3c396b614ab2cc4"
+        }
+      },
+      "response_model_observations": {
+        "audit": [
+          {
+            "field": "message.model",
+            "value": "claude-sonnet-5"
+          },
+          {
+            "field": "modelUsage.key",
+            "value": "claude-haiku-4-5-20251001"
+          },
+          {
+            "field": "modelUsage.key",
+            "value": "claude-sonnet-5"
+          },
+          {
+            "field": "system.model",
+            "value": "claude-sonnet-5"
+          }
+        ],
+        "draft": [
+          {
+            "field": "message.model",
+            "value": "claude-sonnet-5"
+          },
+          {
+            "field": "modelUsage.key",
+            "value": "claude-haiku-4-5-20251001"
+          },
+          {
+            "field": "modelUsage.key",
+            "value": "claude-sonnet-5"
+          },
+          {
+            "field": "system.model",
+            "value": "claude-sonnet-5"
+          }
+        ]
+      }
+    }
+  },
+  "actual_reference_model_calls": 2,
+  "charged_campaign_usage": {
+    "total_cli": 4,
+    "by_kind": {
+      "pair": 0,
+      "evaluator": 4,
+      "retrieval": 0
+    },
+    "http": 7,
+    "unfinished": [],
+    "violations": []
+  },
+  "source_http_added_this_stage": 0,
+  "code_generation_outer_cli_separate_from_evaluation": 1,
+  "tooling_tests": {
+    "ai_reference_validation": 8,
+    "automated_reference": 6,
+    "automated_review_gate": 6,
+    "existing_quality_dispatch_gate": 21,
+    "total_targeted": 41,
+    "failures": 0,
+    "full_suite_not_rerun": true
+  },
+  "observed_identity_limitation": "Record each field as observed. A usage entry naming Haiku is not proof which model authored the reference or a client fallback. Inner routing and weights remain unverified.",
+  "reference_truth_independently_verified": false,
+  "E04_complete": false,
+  "formal_report_evaluation_dispatched": false,
+  "quality_gate_passed": false,
+  "Y_changed": false,
+  "next": "Freeze candidate before held-out reference/model exposure; then fixed-evidence baseline comparison with no reference answers in arm inputs. Keep unavailable Attunement and failed Million explicitly."
+}

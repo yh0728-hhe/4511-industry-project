@@ -1,0 +1,15 @@
+# Historical identity presentation and sparse-source command
+
+The guarded single-command Adagy run completed normally with exit 0 in 35.134 seconds: two actual CLI processes (one lead, one managed search), two direct archive requests, zero admitted facts, and MORE_DILIGENCE / NO_ADMITTED_FACTS. It retained one concrete product/capability question. No source passed verification; this does not establish absence of a company, financing, or closure. The original raw run remains sealed.
+
+An input limitation was found: canonical company_id `tuesday-labs` exposed a later rebrand despite the historical seed naming Adagy Robotics. The run admitted no facts and changed no labels, but it must not be described as free of future identity hints. No rerun was conducted. The repaired presentation uses deterministic neutral metadata identifiers in native model context, JSON supplied messages, upstream committee QA state, and managed discovery prompts. Known peer tokens are decoded for private source routing. Generated QA questions no longer interpolate semantic bookkeeping IDs. Historical names, domains, answers, fact/source IDs and URLs remain unchanged; these are not globally redacted. Neutral tokens do not eliminate pretrained knowledge.
+
+The controller now skips model debate on empty evidence while retaining further authorized research passes. A regression confirms an empty first pass can admit a new source on pass two and reach the committee. Correction to earlier wording: NativeDialecticCommittee already protected empty QA inputs; the new controller behavior centralizes the guard for other adapters rather than fixing a demonstrated native citation-fabrication bug.
+
+The real Claude worker drafted the helper, native binding/state edits and 16 tests before its 180.557-second timeout. No retry was issued. Codex completed integrations and corrected two worker-test errors, added routing/search/multi-pass checks, and ran fixed offline readiness. All stages passed: 904 tests, 901 passed, 3 skipped. Failed local test attempts remain in scratch. No new live model experiment, training, outcome-label changes, or public/team-repository changes occurred.
+
+Receipts: `data/metadata/workflow_20261121/model_identity_validation_20261125.json` and `guarded_command_live_result_20261125.json`. Offline checks validate engineering behavior, not model accuracy or investment performance.
+
+## Independent local Claude follow-up
+
+One read-only Claude CLI review completed in 66.533 seconds, exit 0, no retry. Codex accepted defensive rejection of unresolved opaque tokens in ModelLead before source dispatch; the old gateway already required independently verified matching identities, so this is not evidence of an actual wrong-peer admission. Globally stable token hashes are intentional display identifiers, not a per-company privacy boundary. The reviewer found no concrete budget/pass evasion or citation-attribution defect and did not trace all vendor nodes. Full readiness after hardening: 905 tests, 902 passed, 3 skipped. Raw review remains private scratch; curated dispositions are in identity_review_dispositions_20261125.json.

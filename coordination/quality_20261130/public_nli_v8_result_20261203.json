@@ -1,0 +1,52 @@
+{
+  "status": "COMPLETE",
+  "expected": 16,
+  "graded": 16,
+  "missing_case_ids": [],
+  "correct": 12,
+  "accuracy": 0.75,
+  "correct_over_all_expected": 0.75,
+  "confusion": {
+    "true_supported": 6,
+    "false_supported": 2,
+    "true_not_supported": 6,
+    "false_not_supported": 2
+  },
+  "by_source": {
+    "12236": {
+      "expected": 4,
+      "graded": 4,
+      "correct": 3
+    },
+    "15539": {
+      "expected": 4,
+      "graded": 4,
+      "correct": 1
+    },
+    "15373": {
+      "expected": 4,
+      "graded": 4,
+      "correct": 4
+    },
+    "15498": {
+      "expected": 4,
+      "graded": 4,
+      "correct": 4
+    }
+  },
+  "quality_gate_passed": false,
+  "scope": "Balanced public binary whole-response NLI only; not startup analysis accuracy",
+  "source_protocol": "QUALITY-PUBLIC-NLI-CAUSAL-20261203-008",
+  "source_count": 4,
+  "balance": "8supported/8not-supported human labels",
+  "version_bound": true,
+  "causal_scope_overlay": true,
+  "old_samples_not_replayed": true,
+  "company_analysis_accuracy": null,
+  "atomic_decomposition_accuracy": null,
+  "four_class_reliability": null,
+  "company_quality_gate_passed": false,
+  "new_actual_model_calls": 4,
+  "new_HTTP": 0,
+  "not_pooled_with_old_versions": true
+}

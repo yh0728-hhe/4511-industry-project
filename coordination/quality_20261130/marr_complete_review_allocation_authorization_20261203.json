@@ -1,0 +1,16 @@
+{
+  "status": "EXPLICIT_USER_APPROVAL",
+  "proposal_sha256": "3a6b56baff19126e199a9d0a1c067061ab74d3fe870371f6d8e062e364b4bd2d",
+  "destination": "EXISTING_CLAUDE_SUBSCRIPTION",
+  "caps": {
+    "outer_CLI": 72,
+    "source_HTTP": 20
+  },
+  "allocation": {
+    "pair": 38,
+    "evaluator": 34,
+    "retrieval": 0
+  },
+  "user_approval_quote": "同意调配6次，继续",
+  "source_user_message_id": "Current chat, 2026-12-03 explicit user reply at approximately19:05UTC; platform message ID not exposed"
+}

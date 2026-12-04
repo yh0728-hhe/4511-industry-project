@@ -1,0 +1,27 @@
+{
+  "status": "QUESTION_COVERAGE_CORE_CANDIDATE_OFFLINE_VERIFIED_NOT_RELEASE_ACCEPTED",
+  "baseline_new_profile": "source-specific-question-coverage-v2",
+  "legacy_baseline_profiles_unchanged": true,
+  "committee_final_rationale_question_guidance_added": true,
+  "quality_questions_unchanged": true,
+  "unknown_date_attribution_rules_unchanged": true,
+  "full_suite": {
+    "run": 1572,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 9,
+    "seconds": 29.378
+  },
+  "actual_SDK_tests": {
+    "run": 9,
+    "failures": 0
+  },
+  "new_wait_tool_argument": {
+    "name": "wait_seconds",
+    "default": 0,
+    "maximum": 10,
+    "strict_integer": true,
+    "starts_or_retries_jobs": false
+  },
+  "quality_gate_passed": false
+}

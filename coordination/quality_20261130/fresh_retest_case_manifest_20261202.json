@@ -1,0 +1,41 @@
+{
+  "status": "FROZEN_IDENTITY_ONLY_FRESH_RETEST_ROSTER_SOURCE_AND_CANDIDATE_PENDING",
+  "parent_case_manifest_sha256": "1745d215e1481c7644c01a657d03aad06df6e86f61d3636da622b3ac9fa9f844",
+  "parent_original_cases_unchanged": true,
+  "intent_sha256": "b4d3c637d2c68d01a294f0eebd605e274409b5b69645ecaa75e4cf4396829338",
+  "nominee_manifest_sha256": "35ce3b83c261cddca3d139ecc360296bef1cf61b43aad382bcd69decfbe99940",
+  "exposure_audit_sha256": "1a19bc89928a466885eca7910df31787c0c6aec5346faf8e431c6962f6ee153d",
+  "recorded_inputs_checked": 542,
+  "cases": [
+    {
+      "company_ref": "marr-labs",
+      "name": "Marr Labs",
+      "domain": "www.marrlabs.com",
+      "yc_url": "https://www.ycombinator.com/companies/marr-labs",
+      "original_declared_url": "https://www.marrlabs.com/",
+      "arm_order": [
+        "single_analyst",
+        "workflow"
+      ]
+    },
+    {
+      "company_ref": "drymerge",
+      "name": "DryMerge",
+      "domain": "www.drymerge.com",
+      "yc_url": "https://www.ycombinator.com/companies/drymerge",
+      "original_declared_url": "https://www.drymerge.com",
+      "arm_order": [
+        "workflow",
+        "single_analyst"
+      ]
+    }
+  ],
+  "no_selection_by_Y_or_source_success": true,
+  "no_post_source_replacement": true,
+  "references_ready": false,
+  "candidate_frozen": false,
+  "dispatch_authorized": false,
+  "new_model_calls": 0,
+  "new_HTTP": 0,
+  "quality_gate_passed": false
+}

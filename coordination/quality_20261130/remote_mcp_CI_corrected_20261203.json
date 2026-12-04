@@ -1,0 +1,13 @@
+{
+  "source_commit": "4dad41d6de46634295623ed7adf2198bd4e49b2a",
+  "run_id": 47054377188,
+  "conclusion": "success",
+  "jobs": {
+    "ubuntu_MCP": 144073986855,
+    "readiness": 144073987380,
+    "windows_MCP": 144073987459
+  },
+  "earlier_failed_run_preserved": 47054126518,
+  "scope": "Offline readiness, actual SDK transport8 tests, session parent3 tests and configuration2 tests per OS; no model quality inference.",
+  "quality_gate_passed": false
+}

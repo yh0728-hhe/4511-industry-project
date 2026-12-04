@@ -1,0 +1,7 @@
+# Full discovery-backed live run and bounded NLI correction
+
+Precommitted26be4b4 run:18CLI attempts (16backend,2managed),425.953s,2directarchiveHTTP200. Dynamicquestions/search independently located and verified official homepage snapshot2024-03-29. One source-content fact admitted; debate generation/critique/scoring/refinement and first argument support review executed. Second argument NLI process failed. MORE_DILIGENCE,CLI_PROCESS_FAILED, no retry, no Y/training changes. Original journal does not record exception class; timeout is plausible from timing, not conclusively instrumented. No overall quality success.
+
+First argument had18automatic judgments (10supported/8unsupported); second decomposition17statements survived in private raw capture. These are model diagnostics, not accuracy labels. Several unsupported entries describe the author's recommendation or investment opinion, which should not become literal public-source research questions. Factual/material gap triage is a remaining task.
+
+Claude completed batched NLI module and6tests in114.295s. Default8statements per NLI call, original upstream instructions preserved, exact per-batch matching/order, shared budget, no score on partial failure. Codex reviewed, fixed test import, retained failed checker trace in wrapper, saved committee_trace/model_calls even when runtime evaluation stops, and logged sanitized process exception classes for future runs. Runner fingerprint now covers11relevant components. Full809tests806pass3skip. No new live batching run yet.

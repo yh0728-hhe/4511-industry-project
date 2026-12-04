@@ -1,0 +1,3269 @@
+{
+  "status": "RECORD_EXPOSURE_AUDIT_CLEAR",
+  "nominee_manifest_sha256": "35ce3b83c261cddca3d139ecc360296bef1cf61b43aad382bcd69decfbe99940",
+  "nominees": [
+    "marr-labs",
+    "drymerge"
+  ],
+  "scanned_count": 542,
+  "scanned_metadata": [
+    {
+      "root": "current",
+      "path": "data/metadata/workflow_20261121/aether_cc_index_protocol_20261129.json",
+      "sha256": "ff5377d30de6a2985558039ea428d0dd04a6a3b9dd1a901897917a1b618f7a9e",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "current",
+      "path": "data/metadata/workflow_20261121/amber_full_profile_live_protocol_20261130.json",
+      "sha256": "1ff09e7e49a6fc2d53e801cc5c8ca0a480d21a344d7f1d7589dcfbb13308b286",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "current",
+      "path": "data/metadata/workflow_20261121/amber_profile_lead_protocol_20261130.json",
+      "sha256": "24b54bbcfcae84ea531f0e135ef345e7716b7dcf685cbce5415946fbdd4f1d11",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "current",
+      "path": "data/metadata/workflow_20261121/amber_sealed_profile_command_protocol_20261130.json",
+      "sha256": "6d6d19efde7562395c95ccf387a7366c06af10adb203394f70a766cc9c1f0253",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "current",
+      "path": "data/metadata/workflow_20261121/amber_traction_followup_protocol_20261130.json",
+      "sha256": "04b8ff72c046ddb1417db5063564a25a93632be6096b5fb95ec0d574e9e22a0e",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "current",
+      "path": "data/metadata/workflow_20261121/archived_publisher_protocol_20261125.json",
+      "sha256": "c2df8d46394452fb7335a7f90dd1d0c414a72671f738cca11882b6a5aa7cf89a",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "current",
+      "path": "data/metadata/workflow_20261121/archive_deadline_claude_review_protocol_20261128.json",
+      "sha256": "88e929c5ebda376af63f94c3e1e1a19eb0393b45aef2d9256d50599692478048",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "current",
+      "path": "data/metadata/workflow_20261121/budgeted_archive_probe_protocol_20261128.json",
+      "sha256": "9a33072246391c95cd22ee91dbe87716feb4b220363a609f607104e661140e29",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "current",
+      "path": "data/metadata/workflow_20261121/cached_decomposition_batch_protocol_20261125.json",
+      "sha256": "3558e7ccb57fe448e24f90fc846abc894d893bdf2ebb52b02ad639e3e521aad3",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "current",
+      "path": "data/metadata/workflow_20261121/cached_triage_lead_bounds_protocol_20261125.json",
+      "sha256": "f971e2cde55dd9fbb975759f4bd3e6a78be324f1d02b6fb7fc42af185ebed754",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "current",
+      "path": "data/metadata/workflow_20261121/captured_discovery_archive_protocol_20261124.json",
+      "sha256": "8cd3bf7121bbc21d1b19803dc75ce8a92c97e069193d57744ec20c45f24a5066",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "current",
+      "path": "data/metadata/workflow_20261121/claude_bootstrap_hints_protocol_20261129.json",
+      "sha256": "214b1189b552c6995f446602b995cab9d8ce265f5da21f684db42084e7f2e600",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "current",
+      "path": "data/metadata/workflow_20261121/claude_cc_request_policy_protocol_20261129.json",
+      "sha256": "c129efc4507668cb6628815d16b3a1e5afc88e6562bb4a5d0e0d9bac891b8dcf",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "current",
+      "path": "data/metadata/workflow_20261121/claude_cc_verifier_protocol_20261129.json",
+      "sha256": "f79d4aa1be978ad7ec4acbd6a368fe60012d804b8b8787a41b0713630d05a9af",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "current",
+      "path": "data/metadata/workflow_20261121/claude_cc_verifier_repair_protocol_20261129.json",
+      "sha256": "d7670350514f1ddf97533e5351a260a15e27b552292ea9e4440b9040cbcce40b",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "current",
+      "path": "data/metadata/workflow_20261121/claude_cc_worker_protocol_20261129.json",
+      "sha256": "9c1f542448ab5e167b78ca76714a0115b09e5ec3a124817d110867aab0949e8b",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "current",
+      "path": "data/metadata/workflow_20261121/claude_checkpoint_draft_protocol_20261128.json",
+      "sha256": "224d0929da7b6c4891f98bf84267cbaa19ec75bc5a63c3d19fc03b6eace931c1",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "current",
+      "path": "data/metadata/workflow_20261121/claude_deferred_source_recorder_protocol_20261129.json",
+      "sha256": "f9fc4b3b8b40af8fc561a9e870e74a70ff712ac363fe332b490a4154866d405d",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "current",
+      "path": "data/metadata/workflow_20261121/claude_linked_repository_protocol_20261129.json",
+      "sha256": "a084ee34048936baec2ad919c5d6d0d898f27ffc7de67614650ef634a8c1d69b",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "current",
+      "path": "data/metadata/workflow_20261121/claude_plain_index_builder_protocol_20261129.json",
+      "sha256": "4ce2e5a0547b4ae5ef818c1bd2c664559fcb886df8ff2a712b14bf481f35468e",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "current",
+      "path": "data/metadata/workflow_20261121/claude_profile_bootstrap_config_result_20261130.json",
+      "sha256": "6b4f7cee6d381e6a51c421a407ceeebcd90f967f182a76b72c55dc8660b5443f",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "current",
+      "path": "data/metadata/workflow_20261121/claude_readiness_protocol_20261128.json",
+      "sha256": "964c3ac1c6c28386bc1cb4c9b9fe6c6d99bb5fdd8aeed5ccff7f81132f3a699d",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "current",
+      "path": "data/metadata/workflow_20261121/claude_stream_parser_protocol_20261128.json",
+      "sha256": "43aa188967d72f56ae1ae5873b42018c5ed6beb5172d18f7642b5156dc7f5993",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "current",
+      "path": "data/metadata/workflow_20261121/claude_structured_diagnostic_protocol_20261128.json",
+      "sha256": "5c17830b1c8a9dfe2f448606ff70e3dc053ab2aa870315ba5c3c600f81aa7d16",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "current",
+      "path": "data/metadata/workflow_20261121/claude_warc_loader_protocol_20261129.json",
+      "sha256": "eedc4c1fd6903e275b7ab0d7ae5a41568489f9afb80deb25b0754e72c394de75",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "current",
+      "path": "data/metadata/workflow_20261121/commoncrawl_probe_protocol_20261127.json",
+      "sha256": "30986ca907fff71b3f0ab4d8521ca2a20dc06014dd6ad620c3d568b420089b3d",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "current",
+      "path": "data/metadata/workflow_20261121/commoncrawl_record_protocol_20261127.json",
+      "sha256": "6912307496fbf9b688e49c0691b00d635b5688551f7272d82307d3e22148180a",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "current",
+      "path": "data/metadata/workflow_20261121/commoncrawl_transport_live_protocol_20261129.json",
+      "sha256": "70c2356331763ef7bd767910ecadcc35b4a3276a847f50c1907c8351f601b83c",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "current",
+      "path": "data/metadata/workflow_20261121/danswer_adoption_discovery_protocol_20261128.json",
+      "sha256": "a2e3d92a7ecd61fc3db65008b53e4ff12d95cde75b885b3a15dc14a6a623fa28",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "current",
+      "path": "data/metadata/workflow_20261121/danswer_archive_protocol_20261128.json",
+      "sha256": "523182feeedaa066f22ea4f7da6d6ab13d1905e6eea9fcc933bce0b2a8647387",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "current",
+      "path": "data/metadata/workflow_20261121/danswer_bootstrap_live_protocol_20261129.json",
+      "sha256": "f46c0123e347859a43a4f6005ecc413090470f4875d64630adf3c5b2febae610",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "current",
+      "path": "data/metadata/workflow_20261121/danswer_bootstrap_offline_protocol_20261129.json",
+      "sha256": "eed6a2f4e03ce718140fe55b1c1e9325140816b5a4c239d4315bddf557ed5824",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "current",
+      "path": "data/metadata/workflow_20261121/danswer_competition_saved_protocol_20261128.json",
+      "sha256": "af58d08e36c09b0278bfafdf6133554ea9d0eafe6b3425e190a1552b7cf7cf9e",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "current",
+      "path": "data/metadata/workflow_20261121/danswer_equal_allowance_protocol_20261128.json",
+      "sha256": "421c1b23e26843ebb0bc549d03d1ab8eabfbe8c1c90ce62e4f361a4c0ea5fa3c",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "current",
+      "path": "data/metadata/workflow_20261121/danswer_lead_verify_protocol_20261128.json",
+      "sha256": "663f662b3bd8bf04bc6886d8844d4f1bd6cb57fa79b5c17522ecc1cbc2f6c446",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "current",
+      "path": "data/metadata/workflow_20261121/danswer_linked_docs_protocol_20261128.json",
+      "sha256": "c47566012065f3fddf49fe17c8d96d17ebddfc4ab8be3e966553636935951f76",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "current",
+      "path": "data/metadata/workflow_20261121/danswer_linked_repository_replay_protocol_20261129.json",
+      "sha256": "9413edc4976cba9638e9b941db01bf50d06e8f304cfbeee6b37bd461a7f5567c",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "current",
+      "path": "data/metadata/workflow_20261121/danswer_observed_repository_lead_protocol_20261129.json",
+      "sha256": "414bcc2f2ed5ec1554f75dd55de027e13c7b9301fbeea49f5b4bd5c71430ead6",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "current",
+      "path": "data/metadata/workflow_20261121/danswer_opsway_metadata_protocol_20261129.json",
+      "sha256": "adb9e0beaa1ab807438dca60fd2de29006d92aef0566fedb0d8e2ec29d036dd2",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "current",
+      "path": "data/metadata/workflow_20261121/danswer_prior_untried_publishers_protocol_20261129.json",
+      "sha256": "12159a402d03777e42a4cbab10cbc34a59bbafb5f75019915fa2d975e7274c5a",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "current",
+      "path": "data/metadata/workflow_20261121/danswer_remaining_publishers_protocol_20261129.json",
+      "sha256": "58072ffa78bc75d43c6531ec3486c83d651cf64fa5f33b3bdf8538c50e641937",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "current",
+      "path": "data/metadata/workflow_20261121/danswer_specialist_replay_protocol_20261128.json",
+      "sha256": "6dd9a2651d89e116e05333070d1c4e56ba6e7369f643eac4dff9e4a43a11782f",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "current",
+      "path": "data/metadata/workflow_20261121/danswer_two_source_analysis_protocol_20261129.json",
+      "sha256": "ec268b4ab5065c6bf72233334b66216b1f2c45a054310feaa4b464cca645a9f1",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "current",
+      "path": "data/metadata/workflow_20261121/danswer_warc_lead_protocol_20261128.json",
+      "sha256": "6639f677d13aae57c10e61e63b9e5960211fbc8c15ef1eeb317441bdd0f3766f",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "current",
+      "path": "data/metadata/workflow_20261121/danswer_warc_screen_protocol_20261128.json",
+      "sha256": "6e4a70f08e22d78a85d1fe31ee183923b3c3a20fcdf2eb5d7f135ebdaa2306a1",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "current",
+      "path": "data/metadata/workflow_20261121/danswer_x_source_protocol_20261129.json",
+      "sha256": "151b42d7f57a050f0dceafb21944a51735c068ccf6edffec575bb6510f44c246",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "current",
+      "path": "data/metadata/workflow_20261121/declared_identity_homepages_protocol_20261129.json",
+      "sha256": "4e4c4cc052a050e28fe554edd1b721556da3fdf7658784f140797659e354fd66",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "current",
+      "path": "data/metadata/workflow_20261121/discovery_runtime_bounds_protocol_20261124.json",
+      "sha256": "84b852ae079dc13c33bba9502596981a6cd83b8da7589d6ed293f8fe7d2318ec",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "current",
+      "path": "data/metadata/workflow_20261121/external_nli_expansion_protocol_20261126.json",
+      "sha256": "fb524d9444ef5aa29c30a0fd302043018b49411be7f0eb505fea3988a44e4827",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "current",
+      "path": "data/metadata/workflow_20261121/external_nli_protocol_20261124.json",
+      "sha256": "97cf1890555af402d8f61f1d8a7da8786edbfe1ae6bf97b5378d0387559aef71",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "current",
+      "path": "data/metadata/workflow_20261121/followup_reference_protocol_20261126.json",
+      "sha256": "e3dd3249b409605b48f728d39951f3ffa8755f89c01538600f8cf37299822a7c",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "current",
+      "path": "data/metadata/workflow_20261121/full_discovery_workflow_protocol_20261124.json",
+      "sha256": "57c4a7c995753f0529a9d696a6a66c8f623b1d116111dd2943545cfd7dea5dd0",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "current",
+      "path": "data/metadata/workflow_20261121/full_discovery_workflow_regression_protocol_20261125.json",
+      "sha256": "fa596fe65c6e860948137cc47174b2d3c6988a734b8d69f78fe4dc902ca798ba",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "current",
+      "path": "data/metadata/workflow_20261121/full_evidence_feedback_protocol_20261124.json",
+      "sha256": "ff73fdf97aaf0c3aae385f45f66308b46624dc6749a2be952fd423eb1c91b6ac",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "current",
+      "path": "data/metadata/workflow_20261121/grounding_generation_protocol_20261123.json",
+      "sha256": "a53d8599e4f64432c55af160a027e337540f09c2997ef7d3af585f3e28b80ab4",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "current",
+      "path": "data/metadata/workflow_20261121/grounding_protocol_validation_20261123.json",
+      "sha256": "ac5bec0229449dfd2c4e295076831305182c9df59452388260524aa82a00fdfd",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "current",
+      "path": "data/metadata/workflow_20261121/guarded_command_adagy_config_20261125.json",
+      "sha256": "c5aad7dfc25b3f25679a2e021d0220b696f8eb2cd7e7dc4e56ebae08f584e780",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "current",
+      "path": "data/metadata/workflow_20261121/guarded_command_aether_config_20261126.json",
+      "sha256": "8f9989182bb95a42a6ca77345552b284a8d191c18ab4963c6ec62e95b22c4bd8",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "current",
+      "path": "data/metadata/workflow_20261121/guarded_command_aether_protocol_20261126.json",
+      "sha256": "e5e534219e761eed935b9f40d421c50c5d757533e72d950258e236a9dacb6f2e",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "current",
+      "path": "data/metadata/workflow_20261121/guarded_command_protocol_20261125.json",
+      "sha256": "d6c9c9a60a1ff2ee4d8b5dc29f6446cb46972661781b248a7827b459efa92eb6",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "current",
+      "path": "data/metadata/workflow_20261121/guarded_package_discovery_config_20261126.json",
+      "sha256": "f0a968c85f3a31fbb2bf48653fbff11506c5747469af9fa19b5ee326aa5b3fad",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "current",
+      "path": "data/metadata/workflow_20261121/guarded_package_discovery_protocol_20261126.json",
+      "sha256": "e8ed0b84fcadc62c20ebbb36bb197509a1bacd9616dfd366e23b7d20c7eb991b",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "current",
+      "path": "data/metadata/workflow_20261121/identity_package_probe_protocol_20261127.json",
+      "sha256": "f93c5d55017dc210f8c3f4fc3e7fead234e45056a476732037f3af409ed8ade0",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "current",
+      "path": "data/metadata/workflow_20261121/live_acquisition_analyst_protocol_20261124.json",
+      "sha256": "c8c82a06f96d621f343d6910ec9eb4470b608c9414fb1e4b4fd0ac59f22567be",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "current",
+      "path": "data/metadata/workflow_20261121/managed_web_discovery_protocol_20261124.json",
+      "sha256": "409bbe37c5a0e9598a02056fd63325f96128aec4ef256b954ef052944ab6f028",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "current",
+      "path": "data/metadata/workflow_20261121/nested_schema_constant_protocol_20261128.json",
+      "sha256": "731de53a02da9757142aecf0873eb0e982f0870bc71fe934a27bdf54fac0944f",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "current",
+      "path": "data/metadata/workflow_20261121/new_identity_homepages_protocol_20261130.json",
+      "sha256": "988c52f45d05055d2874c23c6a5e5a68f95ad7cda008a942fd927a9d7944f65b",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "current",
+      "path": "data/metadata/workflow_20261121/new_yc_profile_cases_protocol_20261130.json",
+      "sha256": "fb0cac1ec7221574fc748a1923243dfec2f2b6d3da3bbf5e66ce110ea0a06c43",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "current",
+      "path": "data/metadata/workflow_20261121/original_yc_profiles_protocol_20261130.json",
+      "sha256": "5956a1747b0acff674187e8f1713ce2c2bdea0d0e3998f40d0eda097ac984a39",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "current",
+      "path": "data/metadata/workflow_20261121/paired_evaluation_protocol_20261124.json",
+      "sha256": "6c9284ba0c632960d5fd2243a0aa92be88938bb7bf6e5aad6da3988db9cd7904",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "current",
+      "path": "data/metadata/workflow_20261121/posthoc_argument_support_protocol_20261126.json",
+      "sha256": "30b3a1bc112998eaca37674fe1b54f5193d767bebefe98744fc5471a15265af9",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "current",
+      "path": "data/metadata/workflow_20261121/profile_acquisition_saved_bytes_protocol_20261130.json",
+      "sha256": "9eca11904d89494bd32e39c84e6ecd7bb6ad6e9e91edae4bff3e5d779bef4bf1",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "current",
+      "path": "data/metadata/workflow_20261121/protocol_dependency_validation_20261128.json",
+      "sha256": "a383690b189f7d41a8853ea5453a137141892d0c5719c72cf78d4d2be5d6534c",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "current",
+      "path": "data/metadata/workflow_20261121/public_action_review_protocol_20261128.json",
+      "sha256": "c0e92904b003f67d318472b8ce29c87542e10abac531eb2dacc37cf7fa20d924",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "current",
+      "path": "data/metadata/workflow_20261121/public_audit_review_protocol_20261129.json",
+      "sha256": "3727ed2193b05a1e68bddcd4ae4b7321d452577435e329b641e4d1459212b660",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "current",
+      "path": "data/metadata/workflow_20261121/public_decision_gate_review_protocol_20261129.json",
+      "sha256": "cb2a6eca1c6615bb2ade64e11cbccfe3d1c7ff44f74c1560625f7034c426ca6e",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "current",
+      "path": "data/metadata/workflow_20261121/public_specialist_wiring_protocol_20261128.json",
+      "sha256": "a293f59f5fae674ae51c80a7328beac0ffaefb6833c0c9d76143b7508ee64433",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "current",
+      "path": "data/metadata/workflow_20261121/publisher_body_bound_protocol_20261125.json",
+      "sha256": "85de62a8e3d9d26f77c252d94f936ce139bca493fdb8232281261e11576f0863",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "current",
+      "path": "data/metadata/workflow_20261121/ragas_mixed_claim_protocol_20261124.json",
+      "sha256": "ff4834e8ab007b48220c90c736f798c10dce3c032dada409bf83a7d495eb6dc5",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "current",
+      "path": "data/metadata/workflow_20261121/ragas_stage_separation_protocol_20261124.json",
+      "sha256": "2ac07fd305a007cb5b31f29c98d1ed7950123214659f94402c5e7f071068f2d8",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "current",
+      "path": "data/metadata/workflow_20261121/ragtruth_reference_protocol_20261126.json",
+      "sha256": "9e48fe650c57fda29bb67a860559cc6105a30b51dd1f8e1938229d32811e8651",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "current",
+      "path": "data/metadata/workflow_20261121/report_claim_support_protocol_20261128.json",
+      "sha256": "98adc7aaff8d27f1266dc75b81ae885ec5d3edf4fc0bc3aadd23acc891f2a10b",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "current",
+      "path": "data/metadata/workflow_20261121/saved_ragas_protocol_20261124.json",
+      "sha256": "23a0018314a6836998db340a16cf9896dc21aa35878ea311afdf1cf1a027da1b",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "current",
+      "path": "data/metadata/workflow_20261121/scoped_registry_probe_protocol_20261126.json",
+      "sha256": "d0a281ede748d5283ef994aae2518bffd7c410f531550cb5310192fcd2f626f2",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "current",
+      "path": "data/metadata/workflow_20261121/sealed_real_archive_replay_protocol_20261128.json",
+      "sha256": "60932d1ced2f405ebe1578aefcaa9b736bcf6e601c5505f6f550b2a2d417ca6e",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "current",
+      "path": "data/metadata/workflow_20261121/source_recorder_child_protocol_20261130.json",
+      "sha256": "9a123fe66bfb42884c280729d52e70a8db6f1a59be30b0f51c368dd1d86f914b",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "current",
+      "path": "data/metadata/workflow_20261121/source_tls_protocol_20261128.json",
+      "sha256": "4fce817a8a1f911e51f1296880bb8a65c81ce607459dceb80770f7ee0c60dfce",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "current",
+      "path": "data/metadata/workflow_20261121/triage_lead_feedback_limit_protocol_20261125.json",
+      "sha256": "3597e626a131a12c0600e4302c9542b9c91f81de2e1dafb5c4e99547f77591eb",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "current",
+      "path": "data/metadata/workflow_20261121/triage_lead_feedback_protocol_20261125.json",
+      "sha256": "b64d5d274150e0cd85f30d7b0f55a912d5b7a78ad86c58a7198c992b3ece9ef3",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "current",
+      "path": "data/metadata/workflow_20261121/verified_publisher_pair_protocol_20261126.json",
+      "sha256": "6d8a4dfb59e8b73de8c886303af0f96cdf2c292e0d865c3d3175f86601461554",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "current",
+      "path": "data/metadata/workflow_20261121/whole_response_protocol_20261126.json",
+      "sha256": "866a6cb6723963b26f9a147c6d8baef441ae6c49b20c4a3b42d5b449cc80e1fd",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "current",
+      "path": "data/metadata/workflow_20261121/yc_profile_adapter_replay_protocol_20261130.json",
+      "sha256": "70c4553b91f1837ac9da66761ad9b5aaf8ade5ca49e5aa7a3fbca2f24d065416",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "current",
+      "path": "coordination/quality_20261130/protocol.json",
+      "sha256": "40b6f154e5ded2a85e9029a6b40896e9393ee313f599330295a6cabc73a7667f",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "current",
+      "path": "coordination/quality_20261130/protocol_automated_v2.json",
+      "sha256": "81d34a2a4a852e322d81e0844eef1d01e58069eb1e8c404e3273d4f04488aee4",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "current",
+      "path": "coordination/quality_20261130/protocol_automated_v2_freeze.json",
+      "sha256": "eac519163453406969d3fc39c80874c2516bc8e23da0d10ffebbee0749cdcfdf",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "current",
+      "path": "coordination/quality_20261130/protocol_freeze.json",
+      "sha256": "c1c51a2e0cba5dfc0fefc3f118156413d8dc8eaf35deb707db029d862f491571",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "current",
+      "path": "coordination/quality_20261130/protocol_public_nli_v5.json",
+      "sha256": "ae20bda0925e38bdd94758253d94d4d64ad61bf61d31513313183b7bdb46c897",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "current",
+      "path": "coordination/quality_20261130/protocol_public_nli_v5_freeze.json",
+      "sha256": "8b9aa9715e803798ae1c0af70a5578a23e3e1000279357fca87d0e5d45322800",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "current",
+      "path": "coordination/quality_20261130/protocol_public_reference_v4.json",
+      "sha256": "78d9a7f48a399f27fc9a8c09351a91178a745a04cc9fc38c55967e380dee7918",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "current",
+      "path": "coordination/quality_20261130/protocol_public_reference_v4_freeze.json",
+      "sha256": "2d62a4d7bd789116601387d438afb539826afd19a3be0f20e215a0e227460d3f",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "current",
+      "path": "coordination/quality_20261130/protocol_saved_report_v3.json",
+      "sha256": "cac892749fbf9270698996d4801efa6b628a9b6d0cb685a3857a439a1b0de72d",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "current",
+      "path": "coordination/quality_20261130/protocol_saved_report_v3_freeze.json",
+      "sha256": "25ce28701a11aa9bfea9c53dd302d8a6c4ea5960080abff9eb96974051229bf7",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "current",
+      "path": "coordination/quality_20261130/candidate/candidate_config_20261201.json",
+      "sha256": "c23b497dbf416acf99dffeed47b029b587a3c6b5f1ef872aea8b4e5b97c5c3b8",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "current",
+      "path": "results/scratch/workflow_20261130/claude_blind_reference_validator_20261202_001/config.json",
+      "sha256": "44cc691c1c50fc090323d597c53a651777fa0c681eead13d4efe7e8be0284a7e",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "current",
+      "path": "results/scratch/workflow_20261130/claude_typed_sections_20261202_001/config.json",
+      "sha256": "c7e9292a5d3c8075b7da0a79f5c39624133fbd953668281d6e1d0a1c5457ce32",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "current",
+      "path": "results/scratch/workflow_20261130/quality_campaign_001/protocol_binding.json",
+      "sha256": "0484f9c55d6bd226aa9882598aceb1d9510145d5b8ff53d93b1137fc37e322e8",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "current",
+      "path": "results/scratch/workflow_20261130/public_source_reference_v4_20261202_001/draft/backend_wire/call_001.stdin",
+      "sha256": "e2254ae9fd39f3b57e4f4ff5d0cf3f13dc83c45eb1711912634bab3145b49451",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "current",
+      "path": "results/scratch/workflow_20261130/public_source_reference_v4_20261202_001/audit/backend_wire/call_001.stdin",
+      "sha256": "5fa432cefbfac50020176cf42954a1eb25870a6d1b53b804557d7db199743954",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "current",
+      "path": "results/scratch/workflow_20261130/public_nli_predictions_v5_20261202_001/15533/backend_wire/call_001.stdin",
+      "sha256": "2df298fe46fca37abf631aa7aa6a3c06b41c2da5d9c2d2154d398657befd1bbe",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "current",
+      "path": "results/scratch/workflow_20261130/public_nli_predictions_v5_20261202_001/15397/backend_wire/call_001.stdin",
+      "sha256": "14c9d772db8735637376b2d892e76ae80dc13d4056bb9632d8b968077852970f",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "current",
+      "path": "results/scratch/workflow_20261130/public_nli_predictions_v5_20261202_001/12342/backend_wire/call_001.stdin",
+      "sha256": "709763d95d5b0a12efd098b4f561c9c8f86f0afbb5ca8f7bf3b41a9a965bec60",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "current",
+      "path": "results/scratch/workflow_20261130/public_nli_predictions_v5_20261202_001/12218/backend_wire/call_001.stdin",
+      "sha256": "e3008b4721d75a0ab2bbe01c40841bf13cffb396833f682c346e6e899955c68e",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "current",
+      "path": "results/scratch/workflow_20261130/heldout_yc_reference_20261202_001/attunement/acquisition_protocol.json",
+      "sha256": "9bf89d2288cdd1fea053e1c68d15623e1ffd0935b654d3b74e36851b149f007f",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "current",
+      "path": "results/scratch/workflow_20261130/heldout_yc_reference_20261202_001/resonance/acquisition_protocol.json",
+      "sha256": "93e5650ab950329426915ea69c626cf5a098b386997f03ac033315d5163be72a",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "current",
+      "path": "results/scratch/workflow_20261130/heldout_yc_reference_20261202_001/resonance/archive_wire/call_001.stdin",
+      "sha256": "18a168a008083c1f0edfed6770e9c68eb6eca121488468833579c480b71e8a88",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "current",
+      "path": "results/scratch/workflow_20261130/heldout_yc_reference_20261202_001/resonance/archive_wire/call_002.stdin",
+      "sha256": "05405dd2a353dfdd1e1de285f79e191144ea636ee5ceb7f1c325b7d87c2fa823",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "current",
+      "path": "results/scratch/workflow_20261130/heldout_yc_reference_20261202_001/attunement/archive_wire/call_001.stdin",
+      "sha256": "9d910f5e04185ceafc70355829c7133c72d111e696658155c4a561f6b7a23239",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "current",
+      "path": "results/scratch/workflow_20261130/heldout_yc_reference_20261202_001/attunement/archive_wire/call_002.stdin",
+      "sha256": "a8f4d60a42483367e7ddebabcd08640547035b6d8bf5830e6227c496ff3e8894",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "current",
+      "path": "results/scratch/workflow_20261130/heldout_v2_20261202_001/resonance/reference/draft/backend_wire/call_001.stdin",
+      "sha256": "e565f3c0d717fedc6e10eecedf8001c5055f16787740e099c02cc810bcdb3591",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "current",
+      "path": "results/scratch/workflow_20261130/heldout_v2_20261202_001/resonance/reference/audit/backend_wire/call_001.stdin",
+      "sha256": "6c21f0f7d25ff30ff591340345f1eb7471e98fc7be6e04ab93a59f6949c930a3",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "current",
+      "path": "results/scratch/workflow_20261130/heldout_v2_20261202_001/resonance/compare/backend_wire/call_001.stdin",
+      "sha256": "9aad97e9a864cf284a98f9e2151af57b2387ae3b036474ec753358aa6c119227",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "current",
+      "path": "results/scratch/workflow_20261130/heldout_v2_20261202_001/resonance/compare/backend_wire/call_002.stdin",
+      "sha256": "c16e77bd574c9e7ba445db0b8b2c647e21c877b6e94077a72909970fd987efe9",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "current",
+      "path": "results/scratch/workflow_20261130/heldout_v2_20261202_001/resonance/compare/backend_wire/call_003.stdin",
+      "sha256": "a2e391a56709db37591e93645ef59cd6524b6adf5bcd48ad03a924ac97f45105",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "current",
+      "path": "results/scratch/workflow_20261130/heldout_v2_20261202_001/resonance/compare/backend_wire/call_004.stdin",
+      "sha256": "e7643d24697cea9c0b13c82c7ff68aec10218f711bf8677d646031d67fd2c751",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "current",
+      "path": "results/scratch/workflow_20261130/heldout_v2_20261202_001/resonance/compare/backend_wire/call_005.stdin",
+      "sha256": "bef95b18068adddb672f91106cf67164f9c97b80a249472fc900cfc285b3ee77",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "current",
+      "path": "results/scratch/workflow_20261130/heldout_v2_20261202_001/resonance/compare/backend_wire/call_006.stdin",
+      "sha256": "8b4a00e40f9a88ccf31c0e921a92d8a1d25ebcabed862eb96629450e9f2726b5",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "current",
+      "path": "results/scratch/workflow_20261130/heldout_v2_20261202_001/resonance/compare/backend_wire/call_007.stdin",
+      "sha256": "8566123d4fcac793ef7a0bc3073cab4c08d6bc50a66f4eec583cd78b36a4107e",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "current",
+      "path": "results/scratch/workflow_20261130/heldout_v2_20261202_001/resonance/compare/backend_wire/call_008.stdin",
+      "sha256": "f19717d797b10d3acae726fbb6239fc670e1d6e92f55a91c23db1f92bfb92338",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "current",
+      "path": "results/scratch/workflow_20261130/heldout_v2_20261202_001/resonance/compare/backend_wire/call_009.stdin",
+      "sha256": "bfa8ea7b8bd64b78adb0aa6dbe7667247858ed83eb1fbc7c0c00dd677122bc48",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "current",
+      "path": "results/scratch/workflow_20261130/heldout_v2_20261202_001/resonance/compare/backend_wire/call_010.stdin",
+      "sha256": "6d78588f87a4dfb71644f4035ca7b32521d6e4923b6550239cbddd505ecc566f",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "current",
+      "path": "results/scratch/workflow_20261130/heldout_v2_20261202_001/resonance/compare/backend_wire/call_011.stdin",
+      "sha256": "4d8face3ff8f8b7505eb34d83664d3459aaa01607f7729213fc042b8f4b84a5a",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "current",
+      "path": "results/scratch/workflow_20261130/heldout_v2_20261202_001/resonance/compare/backend_wire/call_012.stdin",
+      "sha256": "b3fd5f52774202b003b0e6185ce32c051d888722734b455c07ce94cb6646e99b",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "current",
+      "path": "results/scratch/workflow_20261130/heldout_site_reference_20261202_001/resonance/archive_wire/call_001.stdin",
+      "sha256": "96d78f5333aa3ae0c9cd22106093b1faef046eb473582faf16c1e3348f7821f5",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "current",
+      "path": "results/scratch/workflow_20261130/heldout_site_reference_20261202_001/resonance/archive_wire/call_002.stdin",
+      "sha256": "00949027c71e89bc99e3416b376a7ae7020699b348a8c462b9fff2e25f899dff",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "current",
+      "path": "results/scratch/workflow_20261130/heldout_site_reference_20261202_001/attunement/archive_wire/call_001.stdin",
+      "sha256": "2e4c0a5a18fa7f0af2e3934d6c8c0872c3cd094b4834944755bd3f18f5d0f053",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "current",
+      "path": "results/scratch/workflow_20261130/claude_typed_sections_20261202_001/backend_wire/call_001.stdin",
+      "sha256": "a8ede1bed2e84177ef1ef3353bd70427a02e9f51c656401ad027d1e4ee27217b",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "current",
+      "path": "results/scratch/workflow_20261130/claude_blind_reference_validator_20261202_001/backend_wire/call_001.stdin",
+      "sha256": "5e8806e9d82a8743ddb8415203647be68256181f6addd84362306c05d30154fd",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "current",
+      "path": "results/scratch/workflow_20261130/automated_reference_v2_20261202_001/hatchet-2/draft/backend_wire/call_001.stdin",
+      "sha256": "8d9941907bc9345c22c407b2225e0f221cd5a139ea81fe2f909dcaa12cdfe4dc",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "current",
+      "path": "results/scratch/workflow_20261130/automated_reference_v2_20261202_001/hatchet-2/audit/backend_wire/call_001.stdin",
+      "sha256": "2d67f8cd069812de5c76d5ae322fe4d34f8aa32653232af358f6a1bcf833cf8a",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "data/metadata/workflow_20261121/aether_cc_index_protocol_20261129.json",
+      "sha256": "ff5377d30de6a2985558039ea428d0dd04a6a3b9dd1a901897917a1b618f7a9e",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "data/metadata/workflow_20261121/amber_full_profile_live_protocol_20261130.json",
+      "sha256": "1ff09e7e49a6fc2d53e801cc5c8ca0a480d21a344d7f1d7589dcfbb13308b286",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "data/metadata/workflow_20261121/amber_profile_lead_protocol_20261130.json",
+      "sha256": "24b54bbcfcae84ea531f0e135ef345e7716b7dcf685cbce5415946fbdd4f1d11",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "data/metadata/workflow_20261121/amber_sealed_profile_command_protocol_20261130.json",
+      "sha256": "6d6d19efde7562395c95ccf387a7366c06af10adb203394f70a766cc9c1f0253",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "data/metadata/workflow_20261121/amber_traction_followup_protocol_20261130.json",
+      "sha256": "04b8ff72c046ddb1417db5063564a25a93632be6096b5fb95ec0d574e9e22a0e",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "data/metadata/workflow_20261121/archived_publisher_protocol_20261125.json",
+      "sha256": "c2df8d46394452fb7335a7f90dd1d0c414a72671f738cca11882b6a5aa7cf89a",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "data/metadata/workflow_20261121/archive_deadline_claude_review_protocol_20261128.json",
+      "sha256": "88e929c5ebda376af63f94c3e1e1a19eb0393b45aef2d9256d50599692478048",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "data/metadata/workflow_20261121/budgeted_archive_probe_protocol_20261128.json",
+      "sha256": "7ad94fb71e4f8bbdc6317a46dff36676e3e74248d5bc7bb3bc3061bac507733e",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "data/metadata/workflow_20261121/cached_decomposition_batch_protocol_20261125.json",
+      "sha256": "3558e7ccb57fe448e24f90fc846abc894d893bdf2ebb52b02ad639e3e521aad3",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "data/metadata/workflow_20261121/cached_triage_lead_bounds_protocol_20261125.json",
+      "sha256": "f971e2cde55dd9fbb975759f4bd3e6a78be324f1d02b6fb7fc42af185ebed754",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "data/metadata/workflow_20261121/captured_discovery_archive_protocol_20261124.json",
+      "sha256": "8cd3bf7121bbc21d1b19803dc75ce8a92c97e069193d57744ec20c45f24a5066",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "data/metadata/workflow_20261121/claude_bootstrap_hints_protocol_20261129.json",
+      "sha256": "214b1189b552c6995f446602b995cab9d8ce265f5da21f684db42084e7f2e600",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "data/metadata/workflow_20261121/claude_cc_request_policy_protocol_20261129.json",
+      "sha256": "c129efc4507668cb6628815d16b3a1e5afc88e6562bb4a5d0e0d9bac891b8dcf",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "data/metadata/workflow_20261121/claude_cc_verifier_protocol_20261129.json",
+      "sha256": "f79d4aa1be978ad7ec4acbd6a368fe60012d804b8b8787a41b0713630d05a9af",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "data/metadata/workflow_20261121/claude_cc_verifier_repair_protocol_20261129.json",
+      "sha256": "d7670350514f1ddf97533e5351a260a15e27b552292ea9e4440b9040cbcce40b",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "data/metadata/workflow_20261121/claude_cc_worker_protocol_20261129.json",
+      "sha256": "9c1f542448ab5e167b78ca76714a0115b09e5ec3a124817d110867aab0949e8b",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "data/metadata/workflow_20261121/claude_checkpoint_draft_protocol_20261128.json",
+      "sha256": "224d0929da7b6c4891f98bf84267cbaa19ec75bc5a63c3d19fc03b6eace931c1",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "data/metadata/workflow_20261121/claude_deferred_source_recorder_protocol_20261129.json",
+      "sha256": "f9fc4b3b8b40af8fc561a9e870e74a70ff712ac363fe332b490a4154866d405d",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "data/metadata/workflow_20261121/claude_linked_repository_protocol_20261129.json",
+      "sha256": "a084ee34048936baec2ad919c5d6d0d898f27ffc7de67614650ef634a8c1d69b",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "data/metadata/workflow_20261121/claude_plain_index_builder_protocol_20261129.json",
+      "sha256": "4ce2e5a0547b4ae5ef818c1bd2c664559fcb886df8ff2a712b14bf481f35468e",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "data/metadata/workflow_20261121/claude_profile_bootstrap_config_result_20261130.json",
+      "sha256": "6b4f7cee6d381e6a51c421a407ceeebcd90f967f182a76b72c55dc8660b5443f",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "data/metadata/workflow_20261121/claude_readiness_protocol_20261128.json",
+      "sha256": "964c3ac1c6c28386bc1cb4c9b9fe6c6d99bb5fdd8aeed5ccff7f81132f3a699d",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "data/metadata/workflow_20261121/claude_stream_parser_protocol_20261128.json",
+      "sha256": "fa9067ac3dc8a49fd8d34230a926f6b92a4c281e3c907be1e9fbb10f212c3b50",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "data/metadata/workflow_20261121/claude_structured_diagnostic_protocol_20261128.json",
+      "sha256": "bcaea4bdac808f76e08719e447c778010396964ee73792e76acca3cebc8154e8",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "data/metadata/workflow_20261121/claude_warc_loader_protocol_20261129.json",
+      "sha256": "eedc4c1fd6903e275b7ab0d7ae5a41568489f9afb80deb25b0754e72c394de75",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "data/metadata/workflow_20261121/commoncrawl_probe_protocol_20261127.json",
+      "sha256": "30986ca907fff71b3f0ab4d8521ca2a20dc06014dd6ad620c3d568b420089b3d",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "data/metadata/workflow_20261121/commoncrawl_record_protocol_20261127.json",
+      "sha256": "6912307496fbf9b688e49c0691b00d635b5688551f7272d82307d3e22148180a",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "data/metadata/workflow_20261121/commoncrawl_transport_live_protocol_20261129.json",
+      "sha256": "70c2356331763ef7bd767910ecadcc35b4a3276a847f50c1907c8351f601b83c",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "data/metadata/workflow_20261121/danswer_adoption_discovery_protocol_20261128.json",
+      "sha256": "a2e3d92a7ecd61fc3db65008b53e4ff12d95cde75b885b3a15dc14a6a623fa28",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "data/metadata/workflow_20261121/danswer_archive_protocol_20261128.json",
+      "sha256": "523182feeedaa066f22ea4f7da6d6ab13d1905e6eea9fcc933bce0b2a8647387",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "data/metadata/workflow_20261121/danswer_bootstrap_live_protocol_20261129.json",
+      "sha256": "f46c0123e347859a43a4f6005ecc413090470f4875d64630adf3c5b2febae610",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "data/metadata/workflow_20261121/danswer_bootstrap_offline_protocol_20261129.json",
+      "sha256": "eed6a2f4e03ce718140fe55b1c1e9325140816b5a4c239d4315bddf557ed5824",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "data/metadata/workflow_20261121/danswer_competition_saved_protocol_20261128.json",
+      "sha256": "af58d08e36c09b0278bfafdf6133554ea9d0eafe6b3425e190a1552b7cf7cf9e",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "data/metadata/workflow_20261121/danswer_equal_allowance_protocol_20261128.json",
+      "sha256": "421c1b23e26843ebb0bc549d03d1ab8eabfbe8c1c90ce62e4f361a4c0ea5fa3c",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "data/metadata/workflow_20261121/danswer_lead_verify_protocol_20261128.json",
+      "sha256": "663f662b3bd8bf04bc6886d8844d4f1bd6cb57fa79b5c17522ecc1cbc2f6c446",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "data/metadata/workflow_20261121/danswer_linked_docs_protocol_20261128.json",
+      "sha256": "c47566012065f3fddf49fe17c8d96d17ebddfc4ab8be3e966553636935951f76",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "data/metadata/workflow_20261121/danswer_linked_repository_replay_protocol_20261129.json",
+      "sha256": "9413edc4976cba9638e9b941db01bf50d06e8f304cfbeee6b37bd461a7f5567c",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "data/metadata/workflow_20261121/danswer_observed_repository_lead_protocol_20261129.json",
+      "sha256": "414bcc2f2ed5ec1554f75dd55de027e13c7b9301fbeea49f5b4bd5c71430ead6",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "data/metadata/workflow_20261121/danswer_opsway_metadata_protocol_20261129.json",
+      "sha256": "adb9e0beaa1ab807438dca60fd2de29006d92aef0566fedb0d8e2ec29d036dd2",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "data/metadata/workflow_20261121/danswer_prior_untried_publishers_protocol_20261129.json",
+      "sha256": "12159a402d03777e42a4cbab10cbc34a59bbafb5f75019915fa2d975e7274c5a",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "data/metadata/workflow_20261121/danswer_remaining_publishers_protocol_20261129.json",
+      "sha256": "58072ffa78bc75d43c6531ec3486c83d651cf64fa5f33b3bdf8538c50e641937",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "data/metadata/workflow_20261121/danswer_specialist_replay_protocol_20261128.json",
+      "sha256": "6dd9a2651d89e116e05333070d1c4e56ba6e7369f643eac4dff9e4a43a11782f",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "data/metadata/workflow_20261121/danswer_two_source_analysis_protocol_20261129.json",
+      "sha256": "ec268b4ab5065c6bf72233334b66216b1f2c45a054310feaa4b464cca645a9f1",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "data/metadata/workflow_20261121/danswer_warc_lead_protocol_20261128.json",
+      "sha256": "8cf1243f51b57038c101b02293ffff94e75570fbc1369b8c89347ba7188d5189",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "data/metadata/workflow_20261121/danswer_warc_screen_protocol_20261128.json",
+      "sha256": "e5c45d2b11b41832a759292b10b8d4db2fb3fc62b3c7f1ff9bd689c9770aba08",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "data/metadata/workflow_20261121/danswer_x_source_protocol_20261129.json",
+      "sha256": "151b42d7f57a050f0dceafb21944a51735c068ccf6edffec575bb6510f44c246",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "data/metadata/workflow_20261121/declared_identity_homepages_protocol_20261129.json",
+      "sha256": "4e4c4cc052a050e28fe554edd1b721556da3fdf7658784f140797659e354fd66",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "data/metadata/workflow_20261121/discovery_runtime_bounds_protocol_20261124.json",
+      "sha256": "84b852ae079dc13c33bba9502596981a6cd83b8da7589d6ed293f8fe7d2318ec",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "data/metadata/workflow_20261121/external_nli_expansion_protocol_20261126.json",
+      "sha256": "fb524d9444ef5aa29c30a0fd302043018b49411be7f0eb505fea3988a44e4827",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "data/metadata/workflow_20261121/external_nli_protocol_20261124.json",
+      "sha256": "97cf1890555af402d8f61f1d8a7da8786edbfe1ae6bf97b5378d0387559aef71",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "data/metadata/workflow_20261121/followup_reference_protocol_20261126.json",
+      "sha256": "e3dd3249b409605b48f728d39951f3ffa8755f89c01538600f8cf37299822a7c",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "data/metadata/workflow_20261121/full_discovery_workflow_protocol_20261124.json",
+      "sha256": "57c4a7c995753f0529a9d696a6a66c8f623b1d116111dd2943545cfd7dea5dd0",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "data/metadata/workflow_20261121/full_discovery_workflow_regression_protocol_20261125.json",
+      "sha256": "fa596fe65c6e860948137cc47174b2d3c6988a734b8d69f78fe4dc902ca798ba",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "data/metadata/workflow_20261121/full_evidence_feedback_protocol_20261124.json",
+      "sha256": "ff73fdf97aaf0c3aae385f45f66308b46624dc6749a2be952fd423eb1c91b6ac",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "data/metadata/workflow_20261121/grounding_generation_protocol_20261123.json",
+      "sha256": "a53d8599e4f64432c55af160a027e337540f09c2997ef7d3af585f3e28b80ab4",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "data/metadata/workflow_20261121/grounding_protocol_validation_20261123.json",
+      "sha256": "ac5bec0229449dfd2c4e295076831305182c9df59452388260524aa82a00fdfd",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "data/metadata/workflow_20261121/guarded_command_adagy_config_20261125.json",
+      "sha256": "c5aad7dfc25b3f25679a2e021d0220b696f8eb2cd7e7dc4e56ebae08f584e780",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "data/metadata/workflow_20261121/guarded_command_aether_config_20261126.json",
+      "sha256": "db2f1cf00401faaac58c88c42efa687afdffa54dd366974b928553bdf7de5658",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "data/metadata/workflow_20261121/guarded_command_aether_protocol_20261126.json",
+      "sha256": "e5e534219e761eed935b9f40d421c50c5d757533e72d950258e236a9dacb6f2e",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "data/metadata/workflow_20261121/guarded_command_protocol_20261125.json",
+      "sha256": "d6c9c9a60a1ff2ee4d8b5dc29f6446cb46972661781b248a7827b459efa92eb6",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "data/metadata/workflow_20261121/guarded_package_discovery_config_20261126.json",
+      "sha256": "f0a968c85f3a31fbb2bf48653fbff11506c5747469af9fa19b5ee326aa5b3fad",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "data/metadata/workflow_20261121/guarded_package_discovery_protocol_20261126.json",
+      "sha256": "e8ed0b84fcadc62c20ebbb36bb197509a1bacd9616dfd366e23b7d20c7eb991b",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "data/metadata/workflow_20261121/identity_package_probe_protocol_20261127.json",
+      "sha256": "f93c5d55017dc210f8c3f4fc3e7fead234e45056a476732037f3af409ed8ade0",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "data/metadata/workflow_20261121/live_acquisition_analyst_protocol_20261124.json",
+      "sha256": "c8c82a06f96d621f343d6910ec9eb4470b608c9414fb1e4b4fd0ac59f22567be",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "data/metadata/workflow_20261121/managed_web_discovery_protocol_20261124.json",
+      "sha256": "409bbe37c5a0e9598a02056fd63325f96128aec4ef256b954ef052944ab6f028",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "data/metadata/workflow_20261121/nested_schema_constant_protocol_20261128.json",
+      "sha256": "731de53a02da9757142aecf0873eb0e982f0870bc71fe934a27bdf54fac0944f",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "data/metadata/workflow_20261121/new_identity_homepages_protocol_20261130.json",
+      "sha256": "988c52f45d05055d2874c23c6a5e5a68f95ad7cda008a942fd927a9d7944f65b",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "data/metadata/workflow_20261121/new_yc_profile_cases_protocol_20261130.json",
+      "sha256": "fb0cac1ec7221574fc748a1923243dfec2f2b6d3da3bbf5e66ce110ea0a06c43",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "data/metadata/workflow_20261121/original_yc_profiles_protocol_20261130.json",
+      "sha256": "5956a1747b0acff674187e8f1713ce2c2bdea0d0e3998f40d0eda097ac984a39",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "data/metadata/workflow_20261121/paired_evaluation_protocol_20261124.json",
+      "sha256": "6c9284ba0c632960d5fd2243a0aa92be88938bb7bf6e5aad6da3988db9cd7904",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "data/metadata/workflow_20261121/posthoc_argument_support_protocol_20261126.json",
+      "sha256": "30b3a1bc112998eaca37674fe1b54f5193d767bebefe98744fc5471a15265af9",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "data/metadata/workflow_20261121/profile_acquisition_saved_bytes_protocol_20261130.json",
+      "sha256": "9eca11904d89494bd32e39c84e6ecd7bb6ad6e9e91edae4bff3e5d779bef4bf1",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "data/metadata/workflow_20261121/protocol_dependency_validation_20261128.json",
+      "sha256": "a383690b189f7d41a8853ea5453a137141892d0c5719c72cf78d4d2be5d6534c",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "data/metadata/workflow_20261121/public_action_review_protocol_20261128.json",
+      "sha256": "c0e92904b003f67d318472b8ce29c87542e10abac531eb2dacc37cf7fa20d924",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "data/metadata/workflow_20261121/public_audit_review_protocol_20261129.json",
+      "sha256": "3727ed2193b05a1e68bddcd4ae4b7321d452577435e329b641e4d1459212b660",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "data/metadata/workflow_20261121/public_decision_gate_review_protocol_20261129.json",
+      "sha256": "cb2a6eca1c6615bb2ade64e11cbccfe3d1c7ff44f74c1560625f7034c426ca6e",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "data/metadata/workflow_20261121/public_specialist_wiring_protocol_20261128.json",
+      "sha256": "a293f59f5fae674ae51c80a7328beac0ffaefb6833c0c9d76143b7508ee64433",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "data/metadata/workflow_20261121/publisher_body_bound_protocol_20261125.json",
+      "sha256": "85de62a8e3d9d26f77c252d94f936ce139bca493fdb8232281261e11576f0863",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "data/metadata/workflow_20261121/ragas_mixed_claim_protocol_20261124.json",
+      "sha256": "ff4834e8ab007b48220c90c736f798c10dce3c032dada409bf83a7d495eb6dc5",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "data/metadata/workflow_20261121/ragas_stage_separation_protocol_20261124.json",
+      "sha256": "2ac07fd305a007cb5b31f29c98d1ed7950123214659f94402c5e7f071068f2d8",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "data/metadata/workflow_20261121/ragtruth_reference_protocol_20261126.json",
+      "sha256": "9e48fe650c57fda29bb67a860559cc6105a30b51dd1f8e1938229d32811e8651",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "data/metadata/workflow_20261121/report_claim_support_protocol_20261128.json",
+      "sha256": "98adc7aaff8d27f1266dc75b81ae885ec5d3edf4fc0bc3aadd23acc891f2a10b",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "data/metadata/workflow_20261121/saved_ragas_protocol_20261124.json",
+      "sha256": "23a0018314a6836998db340a16cf9896dc21aa35878ea311afdf1cf1a027da1b",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "data/metadata/workflow_20261121/scoped_registry_probe_protocol_20261126.json",
+      "sha256": "d0a281ede748d5283ef994aae2518bffd7c410f531550cb5310192fcd2f626f2",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "data/metadata/workflow_20261121/sealed_real_archive_replay_protocol_20261128.json",
+      "sha256": "60932d1ced2f405ebe1578aefcaa9b736bcf6e601c5505f6f550b2a2d417ca6e",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "data/metadata/workflow_20261121/source_recorder_child_protocol_20261130.json",
+      "sha256": "9a123fe66bfb42884c280729d52e70a8db6f1a59be30b0f51c368dd1d86f914b",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "data/metadata/workflow_20261121/source_tls_protocol_20261128.json",
+      "sha256": "4fce817a8a1f911e51f1296880bb8a65c81ce607459dceb80770f7ee0c60dfce",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "data/metadata/workflow_20261121/triage_lead_feedback_limit_protocol_20261125.json",
+      "sha256": "3597e626a131a12c0600e4302c9542b9c91f81de2e1dafb5c4e99547f77591eb",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "data/metadata/workflow_20261121/triage_lead_feedback_protocol_20261125.json",
+      "sha256": "b64d5d274150e0cd85f30d7b0f55a912d5b7a78ad86c58a7198c992b3ece9ef3",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "data/metadata/workflow_20261121/verified_publisher_pair_protocol_20261126.json",
+      "sha256": "6d8a4dfb59e8b73de8c886303af0f96cdf2c292e0d865c3d3175f86601461554",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "data/metadata/workflow_20261121/whole_response_protocol_20261126.json",
+      "sha256": "866a6cb6723963b26f9a147c6d8baef441ae6c49b20c4a3b42d5b449cc80e1fd",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "data/metadata/workflow_20261121/yc_profile_adapter_replay_protocol_20261130.json",
+      "sha256": "70c4553b91f1837ac9da66761ad9b5aaf8ade5ca49e5aa7a3fbca2f24d065416",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "coordination/quality_20261130/protocol.json",
+      "sha256": "40b6f154e5ded2a85e9029a6b40896e9393ee313f599330295a6cabc73a7667f",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "coordination/quality_20261130/protocol_freeze.json",
+      "sha256": "c1c51a2e0cba5dfc0fefc3f118156413d8dc8eaf35deb707db029d862f491571",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261130/alai_profile_adapter_replay_001/protocol.json",
+      "sha256": "70c4553b91f1837ac9da66761ad9b5aaf8ade5ca49e5aa7a3fbca2f24d065416",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261130/amber_full_profile_workflow_live_001/config.json",
+      "sha256": "ef5329a5a4464c99587032d081fd1734e5af00a19fbd1609ab7d4eef37c87b33",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261130/amber_full_profile_workflow_live_001/protocol.json",
+      "sha256": "1ff09e7e49a6fc2d53e801cc5c8ca0a480d21a344d7f1d7589dcfbb13308b286",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261130/amber_profile_lead_live_001/config.json",
+      "sha256": "5292dc3395a7b040b23abfb423c667c913ce81aa7786a02e521bd81075cde2dd",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261130/amber_profile_lead_live_001/protocol.json",
+      "sha256": "24b54bbcfcae84ea531f0e135ef345e7716b7dcf685cbce5415946fbdd4f1d11",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261130/amber_sealed_profile_command_replay_001/config.json",
+      "sha256": "be6669996467f067525478c69fa4f83dc8fd89dbbee9a5fafd08604b6036bcf1",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261130/amber_sealed_profile_command_replay_001/protocol.json",
+      "sha256": "6d6d19efde7562395c95ccf387a7366c06af10adb203394f70a766cc9c1f0253",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261130/amber_traction_followup_live_001/config.json",
+      "sha256": "323ba4b98033a2326cba49de03cccc1c0ab767cd4887246efd8bb2fdafeeccde",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261130/amber_traction_followup_live_001/protocol.json",
+      "sha256": "8e5441b26d83780be0c7566494212c394027142eebab5b655a3a8ce20ea9ce49",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261130/amber_traction_followup_live_002/config.json",
+      "sha256": "323ba4b98033a2326cba49de03cccc1c0ab767cd4887246efd8bb2fdafeeccde",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261130/amber_traction_followup_live_002/protocol.json",
+      "sha256": "04b8ff72c046ddb1417db5063564a25a93632be6096b5fb95ec0d574e9e22a0e",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261130/claude_cancellable_executor_001/config.json",
+      "sha256": "44cc691c1c50fc090323d597c53a651777fa0c681eead13d4efe7e8be0284a7e",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261130/claude_context_diagnostics_001/protocol.json",
+      "sha256": "a9b5ffb56047d5b031a3c5e641435a654285e4673beb80625ae1475fb3e8979f",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261130/claude_historical_identity_parser_001/config.json",
+      "sha256": "44cc691c1c50fc090323d597c53a651777fa0c681eead13d4efe7e8be0284a7e",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261130/claude_job_registry_001/config.json",
+      "sha256": "44cc691c1c50fc090323d597c53a651777fa0c681eead13d4efe7e8be0284a7e",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261130/claude_mcp_adapter_001/config.json",
+      "sha256": "44cc691c1c50fc090323d597c53a651777fa0c681eead13d4efe7e8be0284a7e",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261130/claude_profile_bootstrap_config_001/config.json",
+      "sha256": "2ad925d4d7a6a080edaa2922cc124cf3d9d84343993ad288eed1bd768e7cef06",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261130/claude_profile_bootstrap_config_001/protocol.json",
+      "sha256": "004b495a3f2c4d294646a43fc4cfcbfac76ea46a9098d660be6dc6558783e26a",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261130/claude_profile_parser_001/protocol.json",
+      "sha256": "e2bbd29be59dbedd69bd45388290d7b64fb3092693031dec5077e60deabca26a",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261130/claude_profile_response_recorder_001/config.json",
+      "sha256": "acbefd73d2fa87b45c10334da4c8efcb768353087dce1c6de38627e1da19b43a",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261130/claude_profile_response_recorder_001/protocol.json",
+      "sha256": "26c029737cc71987c248f2558ddf996c44b0bf99709711eaf1629f34788b569c",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261130/claude_profile_response_recorder_refinement_001/config.json",
+      "sha256": "acbefd73d2fa87b45c10334da4c8efcb768353087dce1c6de38627e1da19b43a",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261130/claude_profile_response_recorder_refinement_001/protocol.json",
+      "sha256": "bcb1f239971a71c2fbb86b33403d2536e92462c87ee285c3cd3e5b593b723709",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261130/claude_research_report_renderer_001/config.json",
+      "sha256": "44cc691c1c50fc090323d597c53a651777fa0c681eead13d4efe7e8be0284a7e",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261130/claude_research_report_renderer_001/protocol.json",
+      "sha256": "edd729cc630ffcfaa5ebbf33bf07c7380577c7e835289454f9cd34b89d34770f",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261130/claude_review_metrics_001/config.json",
+      "sha256": "44cc691c1c50fc090323d597c53a651777fa0c681eead13d4efe7e8be0284a7e",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261130/new_identity_homepages_001/protocol.json",
+      "sha256": "988c52f45d05055d2874c23c6a5e5a68f95ad7cda008a942fd927a9d7944f65b",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261130/new_yc_profile_cases_001/protocol.json",
+      "sha256": "fb0cac1ec7221574fc748a1923243dfec2f2b6d3da3bbf5e66ce110ea0a06c43",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261130/original_yc_profiles_001/protocol.json",
+      "sha256": "5956a1747b0acff674187e8f1713ce2c2bdea0d0e3998f40d0eda097ac984a39",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261130/profile_acquisition_saved_bytes_001/config.json",
+      "sha256": "149ec8f1d982d7ef221fbc891ddeb43a52e7fc1b6ef6918d399fc7941298b7ab",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261130/profile_acquisition_saved_bytes_001/protocol.json",
+      "sha256": "9eca11904d89494bd32e39c84e6ecd7bb6ad6e9e91edae4bff3e5d779bef4bf1",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261130/source_recorder_child_001/protocol.json",
+      "sha256": "9a123fe66bfb42884c280729d52e70a8db6f1a59be30b0f51c368dd1d86f914b",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261130/source_recorder_child_001/archive_wire/call_001.stdin",
+      "sha256": "85abdb1254c2b339c9c7cac1cd00fdbb2a0a463f1a4944e8d02203dc740ad8a8",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261130/profile_acquisition_saved_bytes_001/acquired/acquisition_protocol.json",
+      "sha256": "a05a02ae361269d8f6b65fb77817d98fbaf833194bd56922044045381bd642b2",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261130/original_yc_profiles_001/archive_wire/call_001.stdin",
+      "sha256": "2aca9842f5e283cffe62dc30b6dc43faafe12cb9408ec3c190ea38c27e06b18f",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261130/original_yc_profiles_001/archive_wire/call_002.stdin",
+      "sha256": "64ad0ec1a7311d7b326930934ffee0df3fb6ae0f7d9f25dc1f09620f9ed91332",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261130/original_yc_profiles_001/archive_wire/call_003.stdin",
+      "sha256": "14ae7231888ab9014699d13b95e092fd75d4da5552928347d018334898bc155b",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261130/new_yc_profile_cases_001/archive_wire/call_001.stdin",
+      "sha256": "2d1b4b9d7a912ce1b7ad3dfa68536fdbf726d2de89518ee72162b6facff73159",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261130/new_yc_profile_cases_001/archive_wire/call_002.stdin",
+      "sha256": "142995271864f0d2a10691782d00ed63a9927d8043481e5c498e8823a6af938e",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261130/new_yc_profile_cases_001/archive_wire/call_003.stdin",
+      "sha256": "4ec1ed5d653856ea914c6be901b76f245685e9d38be2dcd082476778475e49e5",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261130/new_yc_profile_cases_001/archive_wire/call_004.stdin",
+      "sha256": "f2ad3b727e7036c5760ef179695eec5ffeddced6ff3fca1211ea3fc96f0ab00e",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261130/new_identity_homepages_001/archive_wire/call_001.stdin",
+      "sha256": "23f7856d65ced59ef0518748e41cc20bf009fbfc600ce598b841dc543d0542bd",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261130/new_identity_homepages_001/archive_wire/call_002.stdin",
+      "sha256": "51524f5773fb7239f1fc1ee10469ec2e0b8bb0aab36059cdf5a8229d34961288",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261130/claude_review_metrics_001/backend_wire/call_001.stdin",
+      "sha256": "f94afa4098a5fab5e6f76bc7d5fe26186a526772864fd2d3e4b723b756ea365a",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261130/claude_research_report_renderer_001/backend_wire/call_001.stdin",
+      "sha256": "07231fcbc876342e690986e012c9c413f0f455f63c459e00c4060d9e04eafad7",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261130/claude_profile_response_recorder_refinement_001/backend_wire/call_001.stdin",
+      "sha256": "261420e406576e894b0e0ebb32c32da0da187b67b5a62149990a327427ad5eeb",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261130/claude_profile_response_recorder_001/backend_wire/call_001.stdin",
+      "sha256": "01f1c938da4931c0e328b8b6f867e19c04b08583463bc4fd4efddad8f91dc35e",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261130/claude_profile_bootstrap_config_001/backend_wire/call_001.stdin",
+      "sha256": "9e210296f72f25f7b6af3fa19860afcdf6cf163f6ad0fc7d9c449338ea0898b2",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261130/claude_mcp_adapter_001/backend_wire/call_001.stdin",
+      "sha256": "9ab44a83d1749f75c90575b430881bef22e3b5c62e820b022dae269726636ecf",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261130/claude_job_registry_001/backend_wire/call_001.stdin",
+      "sha256": "d1fb20cd39cd2a34fad9f59b83e8e930e14894435fd5004f14580643b05f350e",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261130/claude_historical_identity_parser_001/backend_wire/call_001.stdin",
+      "sha256": "787bca9d6da3691f5a163684ab4f496cada7b5f347ff4466de39d0cbf7822019",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261130/claude_cancellable_executor_001/backend_wire/call_001.stdin",
+      "sha256": "ed11784a1a3ad0ca5b3020b45a491ec25ca9fee238f566f9cd1ae5f86664eb21",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261130/amber_traction_followup_live_002/archive_wire/call_001.stdin",
+      "sha256": "84ac1baaa8b3b74c4f906de39b13fea7e95b4e73ade2985153c74116acde584d",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261130/amber_traction_followup_live_002/archive_wire/call_002.stdin",
+      "sha256": "45a144ce99dbd24522a28111dea5339b56893a06cbd5b7e54db7bb8fc5708a7e",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261130/amber_traction_followup_live_002/discovery_001_wire/call_001.stdin",
+      "sha256": "2e74925f446c5ae66945a09bb2f85206b8efd13c337caf74daa91b69f3c960ce",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261130/amber_sealed_profile_command_replay_001/run/config_snapshot.json",
+      "sha256": "f66d6de28d2a765cb283550f069493689334d0127b04c0f8327709c307cdfd26",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261130/amber_profile_lead_live_001/backend_wire/call_001.stdin",
+      "sha256": "922286fde956767e26c332c9a77d2767414c08b56f30e256ce826fad56540413",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261130/amber_full_profile_workflow_live_001/archive_wire/call_001.stdin",
+      "sha256": "4170aa0cd65f3b4cacd2f99bc5199f41f7faf7802902663a2cfa649ade6bda60",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261130/amber_full_profile_workflow_live_001/archive_wire/call_002.stdin",
+      "sha256": "5460cad1f6051b41e9cf651c4dc36a931d0a94a9b79f2b71c1197290cc3ff9ba",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261130/amber_full_profile_workflow_live_001/archive_wire/call_003.stdin",
+      "sha256": "9963ebe77d1d5ff98474c2ea411e811adaa4dc28936933e30f9a8438dbf55188",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261130/amber_full_profile_workflow_live_001/run/backend_wire/call_001.stdin",
+      "sha256": "453974d0ad29ae83564faea4ee8090798d76436c5e444283e66a7420c31d16a8",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261130/amber_full_profile_workflow_live_001/run/backend_wire/call_002.stdin",
+      "sha256": "4f266631e1f5821933ccc1f9b48fdb72853cb680d43fdcf066416c5cbde18691",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261130/amber_full_profile_workflow_live_001/run/backend_wire/call_003.stdin",
+      "sha256": "b9369ebae871afc504e63a3ea149c9ac7cd4f04308ea43de8b48ad0281d29ff1",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261130/amber_full_profile_workflow_live_001/run/backend_wire/call_004.stdin",
+      "sha256": "ab890fec2995750c31766534ee66c185fd4d584067c22de5be19a6fcdf78280e",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261130/amber_full_profile_workflow_live_001/run/backend_wire/call_005.stdin",
+      "sha256": "6261824eeb46fe779cea1acab268dc813e8789dbb5e9c7921dcea564ae2cb898",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261130/amber_full_profile_workflow_live_001/run/backend_wire/call_006.stdin",
+      "sha256": "564f349c93361ad2c8fbad7cf60445028ab73fac74e0ac9725bd4f0f339c3b04",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261130/amber_full_profile_workflow_live_001/run/backend_wire/call_007.stdin",
+      "sha256": "a05acfe3a7850b0b3dc776d051c4ba65b54c2069bcbf6834db5a7fa14b3e27f4",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261130/amber_full_profile_workflow_live_001/run/backend_wire/call_008.stdin",
+      "sha256": "2756820d96ff650d0a5aca27483992ca9568772292c840208879805f028924f6",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261130/amber_full_profile_workflow_live_001/run/backend_wire/call_009.stdin",
+      "sha256": "161556a8d0a828edea236a07529ff38d1bc57cf6630887c7cc29c932737f801f",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261130/amber_full_profile_workflow_live_001/run/backend_wire/call_010.stdin",
+      "sha256": "5a558720966e258d878c22934989447bb06fd77baf7aa232e6d588a01b8dc3ae",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261130/amber_full_profile_workflow_live_001/run/backend_wire/call_011.stdin",
+      "sha256": "a79f8e6cce853420ebbaafced68dbdabe6e0c2b6223a017caff4d802a9fbdd93",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261130/amber_full_profile_workflow_live_001/run/backend_wire/call_012.stdin",
+      "sha256": "548a549ed53ca1102dfcf97eaeb5dacafe47df17f4fe53e2a6f997a09b590383",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261130/amber_full_profile_workflow_live_001/run/backend_wire/call_013.stdin",
+      "sha256": "302923f7e0d68b772d6c5e422270ca9cbeb3adf8a86421be7808f4c08cadfff6",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261130/amber_full_profile_workflow_live_001/run/backend_wire/call_014.stdin",
+      "sha256": "fedcf06dd0230a82aad5266ebb48dd72e14ecfa21ccfdbe71782df64e1e64fe2",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261130/amber_full_profile_workflow_live_001/run/backend_wire/call_015.stdin",
+      "sha256": "c0dc3741a48839b7e340f221650b22446a8baa345be8cb2cbbf873f27a755f47",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261130/amber_full_profile_workflow_live_001/run/backend_wire/call_016.stdin",
+      "sha256": "5536357633a4d8a47ee44e55b32228f7a6c0d321f2e6496feb6030995fa75d2e",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261130/amber_full_profile_workflow_live_001/run/backend_wire/call_017.stdin",
+      "sha256": "ed78fb2414ed623df4fcb434ea93501b059c73d208a1c5538f0051889aa00f39",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261130/amber_full_profile_workflow_live_001/run/backend_wire/call_018.stdin",
+      "sha256": "fa4ef556e5d11c2532dbdd862f1052594ced2724777c66f18c5faedf3bf63c22",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261130/amber_full_profile_workflow_live_001/run/backend_wire/call_019.stdin",
+      "sha256": "9c28874d66cac93f3746784bf13876ac0d8f3734c30186c58b6f68f47c787b6b",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261130/amber_full_profile_workflow_live_001/run/discovery_001_wire/call_001.stdin",
+      "sha256": "28675ba3d2dcc5ebd4c421f02ba5abdc1c1212cf053563394843f959024ba943",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261130/amber_full_profile_workflow_live_001/run/discovery_002_wire/call_001.stdin",
+      "sha256": "c6bf8fd4a076b7fc7653bdbf09ec2bfc0db1ffef71a1e908539e98e59c526035",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261129/claude_bootstrap_hints_001/protocol.json",
+      "sha256": "214b1189b552c6995f446602b995cab9d8ce265f5da21f684db42084e7f2e600",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261129/claude_deferred_source_recorder_001/protocol.json",
+      "sha256": "f9fc4b3b8b40af8fc561a9e870e74a70ff712ac363fe332b490a4154866d405d",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261129/claude_linked_repository_001/protocol.json",
+      "sha256": "a084ee34048936baec2ad919c5d6d0d898f27ffc7de67614650ef634a8c1d69b",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261129/commoncrawl_transport_live_001/protocol.json",
+      "sha256": "70c2356331763ef7bd767910ecadcc35b4a3276a847f50c1907c8351f601b83c",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261129/danswer_bootstrap_live_001/config.json",
+      "sha256": "80ef2a767e0addbc72e16f05e8f8aa73ff72c4a462b68f0b3910e4f5fa283b4b",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261129/danswer_linked_repository_replay_001/config.json",
+      "sha256": "dda02ed5bc96f0db9c1d09cba36b889d04561af0c0efd56e0153d43df794e3a4",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261129/danswer_linked_repository_replay_001/protocol.json",
+      "sha256": "9413edc4976cba9638e9b941db01bf50d06e8f304cfbeee6b37bd461a7f5567c",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261129/danswer_observed_repository_lead_live_001/config.json",
+      "sha256": "f7e7847be1eee430b8e5dad64ecdc14a587117b601840bfcfdd4fdd0eb3e8ce6",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261129/danswer_observed_repository_lead_live_001/protocol.json",
+      "sha256": "d3761f418c343d40773f50e2618ecf0b162331f10d474446bd91827097dae91c",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261129/danswer_prior_untried_publishers_001/protocol.json",
+      "sha256": "12159a402d03777e42a4cbab10cbc34a59bbafb5f75019915fa2d975e7274c5a",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261129/danswer_remaining_publishers_001/protocol.json",
+      "sha256": "58072ffa78bc75d43c6531ec3486c83d651cf64fa5f33b3bdf8538c50e641937",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261129/danswer_two_source_analysis_live_001/config.json",
+      "sha256": "f7e7847be1eee430b8e5dad64ecdc14a587117b601840bfcfdd4fdd0eb3e8ce6",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261129/danswer_two_source_analysis_live_001/protocol.json",
+      "sha256": "84a50fb31908bf63cd3872b27b1a0f2b9feea8f181c83fdf8b18440454500ecc",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261129/danswer_x_source_001/protocol.json",
+      "sha256": "8699a42c1bdc98298af7b6af0d037c346d4a48c76c3a4f54e2bc2114ba6513aa",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261129/declared_identity_homepages_001/protocol.json",
+      "sha256": "4e4c4cc052a050e28fe554edd1b721556da3fdf7658784f140797659e354fd66",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261129/public_decision_gate_review_001/wire/call_001.stdin",
+      "sha256": "b05c3f7d9a9c626a1ac7d655a00c1d6a698d87321f8d200a25c0092b38a2a289",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261129/public_audit_review_001/wire/call_001.stdin",
+      "sha256": "9a28f20d5506e7e1d619fe6397c3c7d64e9e608374ad0d0a34f4e11ceff0efec",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261129/danswer_two_source_analysis_live_001/backend_wire/call_001.stdin",
+      "sha256": "836b3bd0aa707f192c00e32b279a8adf56a532fef62aa6239f889518c9c9bc03",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261129/danswer_observed_repository_lead_live_001/backend_wire/call_001.stdin",
+      "sha256": "912a19435080e23f9af8ab024e261dbfc46e4442afc9b586370cd0eeb191824a",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261129/danswer_bootstrap_live_001/run/config_snapshot.json",
+      "sha256": "bb6a1680d91de2148436a22ca82a60f0745cef02b5c24ae2950ae2730945883d",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261129/danswer_bootstrap_live_001/run/backend_wire/call_001.stdin",
+      "sha256": "76e11aae7a61c132b53c2793c9974884019fb4aaee4826690a1a383949dfa76c",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261129/danswer_bootstrap_live_001/run/backend_wire/call_002.stdin",
+      "sha256": "c9486eced6dbbf1b7892c0bebdfcdd1237ad3af6ddbf69ea00eb73e037d4621c",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261129/danswer_bootstrap_live_001/run/backend_wire/call_003.stdin",
+      "sha256": "96d322fb901854e8017ec5ba24ae4f137fc50152a4041c269c1c5002a0f93755",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261129/danswer_bootstrap_live_001/run/backend_wire/call_004.stdin",
+      "sha256": "38c82ea2e82085e457f4b2b315e34457adf57f0a02234e11ae6539f6693cfb50",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261129/danswer_bootstrap_live_001/run/backend_wire/call_005.stdin",
+      "sha256": "ebb11b953bff7b734740b83d80e6b0e4ad0f333b5b7ccbb31d6851b25dcea589",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261129/danswer_bootstrap_live_001/run/backend_wire/call_006.stdin",
+      "sha256": "596cb15ba8ccecf8b1d1421cddf08098cb35036982284233bbdcaa469a4c9bc6",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261129/danswer_bootstrap_live_001/run/backend_wire/call_007.stdin",
+      "sha256": "91d7422e159777ab0a05f49fb7bee313b7436e3398f97fadab76cf391137c94b",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261129/danswer_bootstrap_live_001/run/backend_wire/call_008.stdin",
+      "sha256": "e7ddd08dbc73e32e86ea1507b95980c330e759c3d37024b2edc362f22012f823",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261129/danswer_bootstrap_live_001/run/backend_wire/call_009.stdin",
+      "sha256": "04bfd64dc969513a371c3d7155b8e75773b3e928d9c33e5bc9e78e1978b2979b",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261129/danswer_bootstrap_live_001/run/backend_wire/call_010.stdin",
+      "sha256": "a539e0c8bbea62b03f21119be323e65f7b591cf5e6a4166764c8ccd78f9707b5",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261129/danswer_bootstrap_live_001/run/backend_wire/call_011.stdin",
+      "sha256": "667c2916860882f7a01e211a5047c10d9c435cbc474862505625c6e908fbf95a",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261129/danswer_bootstrap_live_001/run/backend_wire/call_012.stdin",
+      "sha256": "811b008307b69f2fc938f37effaba77e649e8ec83ea0f42f1223ed87a5baf7dd",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261129/danswer_bootstrap_live_001/run/backend_wire/call_013.stdin",
+      "sha256": "d9d0df11c436a02d74673c13ca177ceff0cd2e8b006eae327bc568b3dc9399ac",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261129/danswer_bootstrap_live_001/run/backend_wire/call_014.stdin",
+      "sha256": "2cd84b64fc76bc860ce07a7847e20634cb84dd1604011ec88b4036f06684b9d7",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261129/danswer_bootstrap_live_001/run/backend_wire/call_015.stdin",
+      "sha256": "92b0558763233125d7b80bdbb79d504be1e688caf2df370b9994171435171b66",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261129/danswer_bootstrap_live_001/run/backend_wire/call_016.stdin",
+      "sha256": "a17a150cad48d5834b7aa60bbf4b3f7a7d316fa36f7e92ec5f19392b50a951c0",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261129/danswer_bootstrap_live_001/run/backend_wire/call_017.stdin",
+      "sha256": "b9160433a9f4c18af7341dc5e297343ae85275e45a132998a2464f8096ff46ea",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261129/danswer_bootstrap_live_001/run/backend_wire/call_018.stdin",
+      "sha256": "10255bc69056f3db01da5a706e570d437dceda12c91b1e1037db49b47d5aaa29",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261129/danswer_bootstrap_live_001/run/backend_wire/call_019.stdin",
+      "sha256": "006757f457cc75be1bff18f640e79f402bed81fee8e263ac7ef0ed1026c9a86a",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261129/danswer_bootstrap_live_001/run/discovery_001_wire/call_001.stdin",
+      "sha256": "0fa6c04f75972b092e2db2fb023f8f7e362b7727999aeed879d738208ea293ef",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261129/commoncrawl_transport_live_001/wire/call_001.stdin",
+      "sha256": "bce737011513e73be80caca4f2dd82d9cb5f12df2bf89af4ae3056818d9cf365",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261129/claude_warc_bundle_loader_001/wire/call_001.stdin",
+      "sha256": "5268d622491a18fcb358ca5c52da7c932d04131d11bd1950cefd4eae8279da04",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261129/claude_plain_index_builder_001/wire/call_001.stdin",
+      "sha256": "f6c24a2a670bc924d24261f4b061c1ad408f934fbd1ef334b3b7b2649c344f60",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261129/claude_linked_repository_001/wire/call_001.stdin",
+      "sha256": "0af8cedfe6c217e53e98b380437e7f5bde59dd3b40a9df990c1899fe32f56d05",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261129/claude_deferred_source_recorder_001/wire/call_001.stdin",
+      "sha256": "c092cab384c10047c6e2fbf9f41c874a085694af020d7a0f62ae10e4d6e698ef",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261129/claude_cc_worker_001/wire/call_001.stdin",
+      "sha256": "76c170f546583e34d7376f16a6c2fb74726a6bae7fadd6ded09bb2eb424dc420",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261129/claude_cc_verifier_repair_001/wire/call_001.stdin",
+      "sha256": "3f4e6aa8b3e36f0c9ab573388a185b6c246b43df9d0b336ac8beea587c31de36",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261129/claude_cc_verifier_001/wire/call_001.stdin",
+      "sha256": "60be1a9abba9fa5d345a5845b64d2718737e26e1870669b5b470630049508454",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261129/claude_cc_request_policy_001/wire/call_001.stdin",
+      "sha256": "e5a86c8d10296b9c55d97e09c485ac8389813f35fb4e99bac0d75b84391aee85",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261129/claude_bootstrap_hints_001/wire/call_001.stdin",
+      "sha256": "bbb97c2866e72ff3581f734952714b0a8aff6142451bb9510f765bf53eab3d67",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261128/archive_deadline_claude_review_001/prompt.stdin",
+      "sha256": "47934dbd3b2eb4754b06fea22e8327da4120b646ac35502e841213ac7fe4ccdc",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261128/archive_deadline_claude_review_001/protocol.json",
+      "sha256": "88e929c5ebda376af63f94c3e1e1a19eb0393b45aef2d9256d50599692478048",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261128/budgeted_archive_probe_001/protocol.json",
+      "sha256": "7ad94fb71e4f8bbdc6317a46dff36676e3e74248d5bc7bb3bc3061bac507733e",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261128/claude_checkpoint_draft_001/protocol.json",
+      "sha256": "224d0929da7b6c4891f98bf84267cbaa19ec75bc5a63c3d19fc03b6eace931c1",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261128/claude_readiness_001/prompt.stdin",
+      "sha256": "1c7fee4735a0d6d98d40ef2f455e607d469cfe706f8102b59ea43c749ae4c540",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261128/claude_readiness_001/protocol.json",
+      "sha256": "964c3ac1c6c28386bc1cb4c9b9fe6c6d99bb5fdd8aeed5ccff7f81132f3a699d",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261128/claude_stream_parser_implementation_001/prompt.stdin",
+      "sha256": "38099bd93f9b548033129a295f138eb449994ed77e0c8e184a4e07408115acec",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261128/claude_stream_parser_implementation_001/protocol.json",
+      "sha256": "fa9067ac3dc8a49fd8d34230a926f6b92a4c281e3c907be1e9fbb10f212c3b50",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261128/claude_structured_diagnostic_001/prompt.stdin",
+      "sha256": "2fab6ac42269c1cae3c57fa79c3170d461cce7a36924a882a5a78cfc8a22ae8e",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261128/claude_structured_diagnostic_001/protocol.json",
+      "sha256": "bcaea4bdac808f76e08719e447c778010396964ee73792e76acca3cebc8154e8",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261128/danswer_adoption_discovery_001/protocol.json",
+      "sha256": "a2e3d92a7ecd61fc3db65008b53e4ff12d95cde75b885b3a15dc14a6a623fa28",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261128/danswer_archive_001/protocol.json",
+      "sha256": "523182feeedaa066f22ea4f7da6d6ab13d1905e6eea9fcc933bce0b2a8647387",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261128/danswer_competition_saved_001/protocol.json",
+      "sha256": "af58d08e36c09b0278bfafdf6133554ea9d0eafe6b3425e190a1552b7cf7cf9e",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261128/danswer_equal_allowance_real_001/protocol.json",
+      "sha256": "421c1b23e26843ebb0bc549d03d1ab8eabfbe8c1c90ce62e4f361a4c0ea5fa3c",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261128/danswer_lead_verify_001/protocol.json",
+      "sha256": "663f662b3bd8bf04bc6886d8844d4f1bd6cb57fa79b5c17522ecc1cbc2f6c446",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261128/danswer_linked_docs_001/protocol.json",
+      "sha256": "c47566012065f3fddf49fe17c8d96d17ebddfc4ab8be3e966553636935951f76",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261128/danswer_specialist_replay_001/protocol.json",
+      "sha256": "6dd9a2651d89e116e05333070d1c4e56ba6e7369f643eac4dff9e4a43a11782f",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261128/danswer_warc_lead_001/protocol.json",
+      "sha256": "8cf1243f51b57038c101b02293ffff94e75570fbc1369b8c89347ba7188d5189",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261128/danswer_warc_screen_001/protocol.json",
+      "sha256": "e5c45d2b11b41832a759292b10b8d4db2fb3fc62b3c7f1ff9bd689c9770aba08",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261128/dns_diagnostic_001/protocol.json",
+      "sha256": "ba2ab22f5914dc9a64931c2ea1783c581524c3388c2a4efdf05daecf18c7419b",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261128/nested_schema_constant_001/protocol.json",
+      "sha256": "731de53a02da9757142aecf0873eb0e982f0870bc71fe934a27bdf54fac0944f",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261128/public_action_review_001/protocol.json",
+      "sha256": "c0e92904b003f67d318472b8ce29c87542e10abac531eb2dacc37cf7fa20d924",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261128/public_specialist_wiring_proposal_001/protocol.json",
+      "sha256": "a293f59f5fae674ae51c80a7328beac0ffaefb6833c0c9d76143b7508ee64433",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261128/sealed_real_archive_replay_001/protocol.json",
+      "sha256": "60932d1ced2f405ebe1578aefcaa9b736bcf6e601c5505f6f550b2a2d417ca6e",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261128/tls_diagnostic_001/protocol.json",
+      "sha256": "4fce817a8a1f911e51f1296880bb8a65c81ce607459dceb80770f7ee0c60dfce",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261128/report_claim_support_001/wire/call_001.stdin",
+      "sha256": "50477e1e8580a7d041a4b54b09ca10e714600df2f7b8ce5d4d808c8e715eca0e",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261128/public_specialist_wiring_proposal_001/wire/call_001.stdin",
+      "sha256": "251210e015a185ff822d4b3a90bf31b86d4327373e360baba32ae1b06b2a102f",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261128/public_action_review_001/wire/call_001.stdin",
+      "sha256": "d891fcaa500aaef0bed1bb3e08793a34c445a2553c8ccec55a29ad581a35aa57",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261128/nested_schema_constant_001/wire/call_001.stdin",
+      "sha256": "32da5f67ac873d5aa0c6585135fe6975653d587ae06662db5cf83e4878e0d46c",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261128/danswer_warc_screen_001/backend_wire/call_001.stdin",
+      "sha256": "cdd611b6f28e45f2ccb2230600e537c085875328fdfc2f2ded130f8495676a82",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261128/danswer_warc_lead_001/backend_wire/call_001.stdin",
+      "sha256": "6cdd9a65050f972b2f9aceac156ce3d717eda5dc3884c362747b1f74d388801f",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261128/danswer_specialist_replay_001/backend_wire/call_001.stdin",
+      "sha256": "26cd2129a97f4682ae7df07294e7ae9e685e7ae99181a91b4abb20526769055f",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261128/danswer_equal_allowance_real_001/pair/single_analyst/wire/call_001.stdin",
+      "sha256": "971137a3c870182928f9c9fe2179b65ad70018d18832f265e735ad68d4b72c1f",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261128/danswer_equal_allowance_real_001/pair/committee/wire/call_001.stdin",
+      "sha256": "ceb3c288315ceed94c5bfa6ec5f36b10c35b666e8b5fbab5c7372956e2d4b1b5",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261128/danswer_equal_allowance_real_001/pair/committee/wire/call_002.stdin",
+      "sha256": "8d3f89f10762075585990370df673b2f8c1aa1ecd614ac53fd7cdede95498e5e",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261128/danswer_equal_allowance_real_001/pair/committee/wire/call_003.stdin",
+      "sha256": "3e76d30ce1d16d696a7b3726cc662f5b859a8ee1ac736b41f31a54f3997bb3d0",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261128/danswer_equal_allowance_real_001/pair/committee/wire/call_004.stdin",
+      "sha256": "a345e6774b67bca9d7949565fb85b0405342c50516d20acf3f209f941418ed2e",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261128/danswer_equal_allowance_real_001/pair/committee/wire/call_005.stdin",
+      "sha256": "d8115bb117b08ba3eab7787c7d667e5f91067113ad703127741d8d570a2fb4c9",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261128/danswer_equal_allowance_real_001/pair/committee/wire/call_006.stdin",
+      "sha256": "8ce34312c99018a987fa86a13e7c2a81b4dce3988f348e50a2fb8a70b1dbf656",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261128/danswer_equal_allowance_real_001/pair/committee/wire/call_007.stdin",
+      "sha256": "b5c30da5a500f51ce1c6e74a45dfeaaa1fee34ee35edada802fca5e035cda592",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261128/danswer_equal_allowance_real_001/pair/committee/wire/call_008.stdin",
+      "sha256": "6914fb6f37897cc9a084c070d8730f1425ce506a8255dbf3e7991c407d21cf8f",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261128/danswer_equal_allowance_real_001/pair/committee/wire/call_009.stdin",
+      "sha256": "ea6bc8f504bbc297990792b3813ea19fbe318583f9f8dd495335bd13aba44ecf",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261128/danswer_equal_allowance_real_001/pair/committee/wire/call_010.stdin",
+      "sha256": "6a4f3f123d64d41beff4305014c4ee30db9b4201a15ee2f51a1b7bd1fda85a96",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261128/danswer_equal_allowance_real_001/pair/committee/wire/call_011.stdin",
+      "sha256": "e57fb4478279abd11185140af40a832173b7beffe6ea09091d34c2ad98c88d66",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261128/danswer_competition_saved_001/backend_wire/call_001.stdin",
+      "sha256": "48a5e8a5809e79590aa589d4c3d17b2be085704c0013c96447d1495717ab908f",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261128/danswer_adoption_discovery_001/wire/call_001.stdin",
+      "sha256": "b9d6be509ba9a8ad5464925ed4ba816c70a376de5348f35bd0e77b5b68dbacb9",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261128/cloud_archive_download_002/bundle/protocol.json",
+      "sha256": "6f45d5c93d178072b3e5c4f8237a659f52b1ef3e637257a89a1bc5d1fdbcc0f5",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261128/cloud_archive_download_001/bundle/protocol.json",
+      "sha256": "51ff6795c978c390e0cd993bbfb4e9452a84623846332b33c06cabe9721a7be3",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261128/claude_checkpoint_draft_001/wire/call_001.stdin",
+      "sha256": "4e22eb2abaa1db5b10854c6cbc4cda9fbada6582f60becc34be1838bbdadd264",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261126/guarded_command_live_aether_001/config_snapshot.json",
+      "sha256": "8f9989182bb95a42a6ca77345552b284a8d191c18ab4963c6ec62e95b22c4bd8",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261126/guarded_package_discovery_live_001/config_snapshot.json",
+      "sha256": "f0a968c85f3a31fbb2bf48653fbff11506c5747469af9fa19b5ee326aa5b3fad",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261126/whole_response_reference_live_001/backend_wire/call_001.stdin",
+      "sha256": "8d25b21b142cce944603a87a24e5b34ed582973de57cb038fe626e6fd436df2d",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261126/whole_response_reference_live_001/backend_wire/call_002.stdin",
+      "sha256": "1e817072b57ea02b2b4b82ab1e65ef3aedf63b927f5ed0f753683055fdb9413e",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261126/whole_response_reference_live_001/backend_wire/call_003.stdin",
+      "sha256": "79d007f2b7af4ea6b79a7f0270d7183f654276a2cde50dbb99e5fc3107802293",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261126/whole_response_reference_live_001/backend_wire/call_004.stdin",
+      "sha256": "0e9c87e3489dfc05a73631f71a9837ca2e0532233ec80fde70021a7278520e91",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261126/whole_response_reference_live_001/backend_wire/call_005.stdin",
+      "sha256": "15eb17b966e5dd26cf1c8a0badd49ef807ad5964ade7711758fc0bf5b444a5e9",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261126/whole_response_reference_live_001/backend_wire/call_006.stdin",
+      "sha256": "2f87221164e1827a48708b8e5c3f05e939c42d64e49ca1bab4efb4d9c5369405",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261126/verified_publisher_pair_live_001/backend_wire/call_001.stdin",
+      "sha256": "c5e34c4cb0233ad2f9f2bb0a64a7340a3d0a7871357c5849667897476624d10f",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261126/verified_publisher_pair_live_001/backend_wire/call_002.stdin",
+      "sha256": "d0a178394b599a74d7fad6aa5eb425fcc38860beaab617cd9cf0a2f8c34dd67f",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261126/verified_publisher_pair_live_001/backend_wire/call_003.stdin",
+      "sha256": "d768765b81f0c8104dce8cacdd80874848a3d88396a194bfd516ee401ac1f0fb",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261126/verified_publisher_pair_live_001/backend_wire/call_004.stdin",
+      "sha256": "1cc53ac5303a4b69ef5418c6510d85a624b710c6dda226d96930641d3ac25781",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261126/verified_publisher_pair_live_001/backend_wire/call_005.stdin",
+      "sha256": "a60055431c797be97982a0646c3312f9af0c0006dac44b06e48efd9fa84901b1",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261126/verified_publisher_pair_live_001/backend_wire/call_006.stdin",
+      "sha256": "64e89801f7a9ebde3b566fcd8f563bbca92671798edc79c3504c6f65aca0a5f4",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261126/verified_publisher_pair_live_001/backend_wire/call_007.stdin",
+      "sha256": "3317b82cbb25223e3a6f4f14a9d5ac81b190d713d607516bfdc9b0182aa7cd99",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261126/verified_publisher_pair_live_001/backend_wire/call_008.stdin",
+      "sha256": "adedd0b930b65ceaab4a45d3ca59f10f6627219729fc4d9b37e62eea319a5da6",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261126/verified_publisher_pair_live_001/backend_wire/call_009.stdin",
+      "sha256": "18ccc20bd92aabdc2129202234f44551aee61d37e0a6a4ba0095bfe85f281d83",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261126/verified_publisher_pair_live_001/backend_wire/call_010.stdin",
+      "sha256": "4bfef9c1aa62de7f5caf1bc87ed94b2d4880e94a3112b350a9fdcb6783afacbf",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261126/verified_publisher_pair_live_001/backend_wire/call_011.stdin",
+      "sha256": "a0a10692f1431fc36b9233dd21bcc0ef79ab15d6e73365e10ae44cc5a2ef7266",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261126/verified_publisher_pair_live_001/backend_wire/call_012.stdin",
+      "sha256": "a48314bba7e6aec6a5bb92e2aa351a8ca42d950b544e469765f9f596553ee554",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261126/ragtruth_reference_live_001/backend_wire/call_001.stdin",
+      "sha256": "97412d494c611767fff28a4f39e5baacc77d2b1892af2172ff1e6f7557cae99b",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261126/ragtruth_reference_live_001/backend_wire/call_002.stdin",
+      "sha256": "b83f5f636601113b2ef369555cb65ee1002a2d20c7ff1b9014fc69cfeb89c10f",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261126/ragtruth_reference_live_001/backend_wire/call_003.stdin",
+      "sha256": "327c65eccca6f66932fc86c85b9ecdb3a3a3e7e740c6a44ef193c331264513dd",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261126/ragtruth_reference_live_001/backend_wire/call_004.stdin",
+      "sha256": "c7a87e9ff8aa60d1cee38acd757b2ccc9d1011f2d050b49d05d9bb42ba31f8f7",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261126/ragtruth_reference_live_001/backend_wire/call_005.stdin",
+      "sha256": "90eac289c6f19e92ede48dc8b1d974f797d77ec3e79eda1a701675186ac1ae9e",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261126/ragtruth_reference_live_001/backend_wire/call_006.stdin",
+      "sha256": "23b5d0d6df894880e4c18ec511ad5fda515f69ceafea93bc5ba8cad1244080c0",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261126/ragtruth_reference_live_001/backend_wire/call_007.stdin",
+      "sha256": "6dad96ff16e5caca7afd0184651c3ada9dff8b26e9982ed204f1be0acc500071",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261126/ragtruth_reference_live_001/backend_wire/call_008.stdin",
+      "sha256": "75a5248f4d9c9060227e402fb3047e82a1fd05cff5efe81382faa035cfec5335",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261126/ragtruth_reference_live_001/backend_wire/call_009.stdin",
+      "sha256": "083ef9d51a5ca0e844083cf26362a2b5a83deb88a4cf7797fce6ba379d698888",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261126/ragtruth_reference_live_001/backend_wire/call_010.stdin",
+      "sha256": "7d61f3cc9ea0f97eb7124724eeb09bcf845e7fa624695d00bd7b2caef262d1f8",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261126/ragtruth_reference_live_001/backend_wire/call_011.stdin",
+      "sha256": "eb917c730d99b3f5b17289e659dfdfd5e766d35681788ff7dd25dd2d669fe593",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261126/ragtruth_reference_live_001/backend_wire/call_012.stdin",
+      "sha256": "0a45e4f06f83fce8565732eff4d24061c85b061cb61e78963d1ef1b73059d187",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261126/ragtruth_reference_live_001/backend_wire/call_013.stdin",
+      "sha256": "c221fb8f869b99e7e415056209e0c7a1723863ec7b6f541d4d82c6806667b911",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261126/ragtruth_reference_live_001/backend_wire/call_014.stdin",
+      "sha256": "ba3537bd62ab717295902c6178aa340ec4858cb48c4b1e6a3b2bbf7b0461e47e",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261126/ragtruth_reference_live_001/backend_wire/call_015.stdin",
+      "sha256": "69734a1561f5e9da7e5408721375fc965415299c21542962cf6da0135ff638de",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261126/ragtruth_reference_live_001/backend_wire/call_016.stdin",
+      "sha256": "7025a0492445e90340c6261de9b1634f748ffbd4e668ab29f4dc096b6d1094a6",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261126/ragtruth_reference_live_001/backend_wire/call_017.stdin",
+      "sha256": "1a0cb86b43531afae57977f34fe02fce6637e811caafe437df61259aa374982d",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261126/ragtruth_reference_live_001/backend_wire/call_018.stdin",
+      "sha256": "56d7d0637a937691c3998288001bdade20da2d74da52704ffc68eebef2d836f3",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261126/posthoc_argument_support_live_001/backend_wire/call_001.stdin",
+      "sha256": "17280116735204d8e729a6c5e7fc6265509c5af26c7d7b3d22da3fa3978cd3ed",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261126/posthoc_argument_support_live_001/backend_wire/call_002.stdin",
+      "sha256": "676d834d4994bbbd9b7916b722d822f90d022800738a83c58510347e233ce844",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261126/posthoc_argument_support_live_001/backend_wire/call_003.stdin",
+      "sha256": "a298262016205d295225c3790367e3ea09775f25e86e5874f1fed81790c7a638",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261126/posthoc_argument_support_live_001/backend_wire/call_004.stdin",
+      "sha256": "efe458946763025757e8078c7dc312edf4845f39a46918658bc8b573be3180c7",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261126/posthoc_argument_support_live_001/backend_wire/call_005.stdin",
+      "sha256": "1770b0277865d516b1f7d80116200f79306b274d6a6b192570d75a5064c2c07c",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261126/posthoc_argument_support_live_001/backend_wire/call_006.stdin",
+      "sha256": "19d98e4235e4160bdb1ef715930ce4cd85e3703496078cce5e82d2a4e023ed38",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261126/guarded_package_discovery_live_001/backend_wire/call_001.stdin",
+      "sha256": "99fa5e4e15ec2d54abf98eaeeae58ab80d8736e8330a008ef355fec92cca9f93",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261126/guarded_package_discovery_live_001/backend_wire/call_002.stdin",
+      "sha256": "e94662354b2e16ee3cfacb22e1ca2d7120904118d90cc68de7060b9b04d027ac",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261126/guarded_package_discovery_live_001/backend_wire/call_003.stdin",
+      "sha256": "f260202eb1b077aef1ff2899d615da28a739f88f752ad9c9f28ce8543ebe1ea8",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261126/guarded_package_discovery_live_001/discovery_001_wire/call_001.stdin",
+      "sha256": "e1c420e28f37d674255d0902a0075c46ab469d1db9665a957f212da2e4e7fbb6",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261126/guarded_package_discovery_live_001/discovery_002_wire/call_001.stdin",
+      "sha256": "0da97b0bda8d135b9664b9e55a9695be355ffdb9b58a1b22e5e52a17cdecfb36",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261126/guarded_command_live_aether_001/backend_wire/call_001.stdin",
+      "sha256": "73768639ed0d1b91d5b935378e7f2bc61d258f76b3198d64b7bee851ebf62366",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261126/guarded_command_live_aether_001/backend_wire/call_002.stdin",
+      "sha256": "a10e2aa2a28373becc7ac572873992919a0661142ad50bcdb2c919f4e628e2ed",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261126/guarded_command_live_aether_001/discovery_001_wire/call_001.stdin",
+      "sha256": "eb7035e9201785931cb21857f1bf077c63187551eac11f6aba576cf1ce2de7a4",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261126/guarded_command_live_aether_001/discovery_002_wire/call_001.stdin",
+      "sha256": "cbffa7eba009fdef4487a05da6ea92b47005df51e3e66089393a709416349bf0",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261126/followup_reference_live_001/backend_wire/call_001.stdin",
+      "sha256": "2c5855aa81c2057b335fb20b683c1bf6a7c253bf099fc2b588fe91680a6cc2f9",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261126/followup_reference_live_001/backend_wire/call_002.stdin",
+      "sha256": "30d85d24eecff57e15265816c7fc4e1707b55b546516274e0edca4255a91313c",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261126/followup_reference_live_001/backend_wire/call_003.stdin",
+      "sha256": "598f49c43ecc714cac4067a17e1ab44bc78b68c10d03b1c9e00f328911448d6a",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261126/followup_reference_live_001/backend_wire/call_004.stdin",
+      "sha256": "248b6404da3bc0db00909ecf8a54e7a832b38fb75a199705438047e0a7ebee6b",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261126/followup_reference_live_001/backend_wire/call_005.stdin",
+      "sha256": "9712251f391e5e533487a40049c17662782c29c9d505bdd5d81d5d1b13ef9a2f",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261126/followup_reference_live_001/backend_wire/call_006.stdin",
+      "sha256": "74cdc6a2903aa9e634bc685bcfc9943ee2caa71b2a399984850e2937b63ff590",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261126/followup_reference_live_001/backend_wire/call_007.stdin",
+      "sha256": "9810bfcf28234e41eba740279726c9c147f4a1ac79b2580088058531e2df5dbe",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261126/followup_reference_live_001/backend_wire/call_008.stdin",
+      "sha256": "9cfb02a540ad03b864f71afc88bd8f6bbb405b2fa681e344633b1ca009d0dcfb",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261126/followup_reference_live_001/backend_wire/call_009.stdin",
+      "sha256": "763907472fa5d8d7dbe2ea7e23a1bb1f77f96240efcc151358f89543c2f84c5f",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261126/followup_reference_live_001/backend_wire/call_010.stdin",
+      "sha256": "f63e39301bad1b94776daa2e2beea3276e5c07ca72de659b8a2aac1e51736bc8",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261126/followup_reference_live_001/backend_wire/call_011.stdin",
+      "sha256": "63546ec18195c203f9f17a1f4a605b87a8b4ce95dd29c24e3e5b518bfd0faa84",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261126/followup_reference_live_001/backend_wire/call_012.stdin",
+      "sha256": "cfb0b79a28a5bd81d27b7314502dcd1c038be0923cc8e0f01526d7b16fa0e894",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261126/external_nli_expansion_live_001/backend_wire/call_001.stdin",
+      "sha256": "a04ba0c262356ae5f884762743cb21e9fd629c7501fcad65cc992c573576cc34",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261126/external_nli_expansion_live_001/backend_wire/call_002.stdin",
+      "sha256": "27388a47c1abfcde4c2b9dcb890b168e358644ff3a6779f9a64832a2250e2714",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261126/external_nli_expansion_live_001/backend_wire/call_003.stdin",
+      "sha256": "ace53d95feb99a9953d1a217a0b909fd86bb9fb87a6d9bf3f5d3abcc6c738267",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261126/external_nli_expansion_live_001/backend_wire/call_004.stdin",
+      "sha256": "f8af314c4ec54d02a48c4bab7b212642d783c16dac0bb5e25b1b8c3d646d1809",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261126/external_nli_expansion_live_001/backend_wire/call_005.stdin",
+      "sha256": "b997c06397e67af3d221c87aaa5a8a7d791ccb555852f0ddce640f475dae65b1",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261126/external_nli_expansion_live_001/backend_wire/call_006.stdin",
+      "sha256": "0c9c1a48bd659288fa92a58c22be270840eee80ca8ce6d817803d07fdf53c5fb",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261126/external_nli_expansion_live_001/backend_wire/call_007.stdin",
+      "sha256": "a84a5fdc978afe2d264c6dce82c5700e78e50542fe428734e93349a553e289da",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261126/external_nli_expansion_live_001/backend_wire/call_008.stdin",
+      "sha256": "d5802ebbf81e4d09d7cd038b7fa14a35a5af5ac9be44da6e1e7e3099cc04d3a4",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261126/external_nli_expansion_live_001/backend_wire/call_009.stdin",
+      "sha256": "13e5fb281e1edf5683d5ea6246b43daa803e43c712b77e83b25af3441d20a8ad",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261126/external_nli_expansion_live_001/backend_wire/call_010.stdin",
+      "sha256": "00074d373791ad06baf5152f11c76405322f6e6feeb62927796b2179e05a9b11",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261126/external_nli_expansion_live_001/backend_wire/call_011.stdin",
+      "sha256": "73106dd8a12b034c4fdfa0f28d4207da3ddd2b32512d6c4665598a1ad221d62c",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261126/external_nli_expansion_live_001/backend_wire/call_012.stdin",
+      "sha256": "a54faf774a0a5e735190f439d67a4214d0a69dff24d87f1d6009b3d171c427df",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261126/clean_export_001/snapshot/docs/workflow_automation_20261121/comparison_protocol.json",
+      "sha256": "501e9a81bd85113ef7b2b34acfd58d699fd78bc269fbc25ee0de5c1166395283",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261126/clean_export_001/snapshot/data/metadata/workflow_20261121/archived_publisher_protocol_20261125.json",
+      "sha256": "c2df8d46394452fb7335a7f90dd1d0c414a72671f738cca11882b6a5aa7cf89a",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261126/clean_export_001/snapshot/data/metadata/workflow_20261121/cached_decomposition_batch_protocol_20261125.json",
+      "sha256": "3558e7ccb57fe448e24f90fc846abc894d893bdf2ebb52b02ad639e3e521aad3",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261126/clean_export_001/snapshot/data/metadata/workflow_20261121/cached_triage_lead_bounds_protocol_20261125.json",
+      "sha256": "f971e2cde55dd9fbb975759f4bd3e6a78be324f1d02b6fb7fc42af185ebed754",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261126/clean_export_001/snapshot/data/metadata/workflow_20261121/captured_discovery_archive_protocol_20261124.json",
+      "sha256": "8cd3bf7121bbc21d1b19803dc75ce8a92c97e069193d57744ec20c45f24a5066",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261126/clean_export_001/snapshot/data/metadata/workflow_20261121/discovery_runtime_bounds_protocol_20261124.json",
+      "sha256": "84b852ae079dc13c33bba9502596981a6cd83b8da7589d6ed293f8fe7d2318ec",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261126/clean_export_001/snapshot/data/metadata/workflow_20261121/external_nli_expansion_protocol_20261126.json",
+      "sha256": "fb524d9444ef5aa29c30a0fd302043018b49411be7f0eb505fea3988a44e4827",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261126/clean_export_001/snapshot/data/metadata/workflow_20261121/external_nli_protocol_20261124.json",
+      "sha256": "97cf1890555af402d8f61f1d8a7da8786edbfe1ae6bf97b5378d0387559aef71",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261126/clean_export_001/snapshot/data/metadata/workflow_20261121/full_discovery_workflow_protocol_20261124.json",
+      "sha256": "57c4a7c995753f0529a9d696a6a66c8f623b1d116111dd2943545cfd7dea5dd0",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261126/clean_export_001/snapshot/data/metadata/workflow_20261121/full_discovery_workflow_regression_protocol_20261125.json",
+      "sha256": "fa596fe65c6e860948137cc47174b2d3c6988a734b8d69f78fe4dc902ca798ba",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261126/clean_export_001/snapshot/data/metadata/workflow_20261121/full_evidence_feedback_protocol_20261124.json",
+      "sha256": "ff73fdf97aaf0c3aae385f45f66308b46624dc6749a2be952fd423eb1c91b6ac",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261126/clean_export_001/snapshot/data/metadata/workflow_20261121/grounding_generation_protocol_20261123.json",
+      "sha256": "a53d8599e4f64432c55af160a027e337540f09c2997ef7d3af585f3e28b80ab4",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261126/clean_export_001/snapshot/data/metadata/workflow_20261121/grounding_protocol_validation_20261123.json",
+      "sha256": "ac5bec0229449dfd2c4e295076831305182c9df59452388260524aa82a00fdfd",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261126/clean_export_001/snapshot/data/metadata/workflow_20261121/guarded_command_adagy_config_20261125.json",
+      "sha256": "c5aad7dfc25b3f25679a2e021d0220b696f8eb2cd7e7dc4e56ebae08f584e780",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261126/clean_export_001/snapshot/data/metadata/workflow_20261121/guarded_command_aether_config_20261126.json",
+      "sha256": "8f9989182bb95a42a6ca77345552b284a8d191c18ab4963c6ec62e95b22c4bd8",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261126/clean_export_001/snapshot/data/metadata/workflow_20261121/guarded_command_aether_protocol_20261126.json",
+      "sha256": "e5e534219e761eed935b9f40d421c50c5d757533e72d950258e236a9dacb6f2e",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261126/clean_export_001/snapshot/data/metadata/workflow_20261121/guarded_command_protocol_20261125.json",
+      "sha256": "d6c9c9a60a1ff2ee4d8b5dc29f6446cb46972661781b248a7827b459efa92eb6",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261126/clean_export_001/snapshot/data/metadata/workflow_20261121/guarded_package_discovery_config_20261126.json",
+      "sha256": "f0a968c85f3a31fbb2bf48653fbff11506c5747469af9fa19b5ee326aa5b3fad",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261126/clean_export_001/snapshot/data/metadata/workflow_20261121/guarded_package_discovery_protocol_20261126.json",
+      "sha256": "e8ed0b84fcadc62c20ebbb36bb197509a1bacd9616dfd366e23b7d20c7eb991b",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261126/clean_export_001/snapshot/data/metadata/workflow_20261121/live_acquisition_analyst_protocol_20261124.json",
+      "sha256": "c8c82a06f96d621f343d6910ec9eb4470b608c9414fb1e4b4fd0ac59f22567be",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261126/clean_export_001/snapshot/data/metadata/workflow_20261121/managed_web_discovery_protocol_20261124.json",
+      "sha256": "409bbe37c5a0e9598a02056fd63325f96128aec4ef256b954ef052944ab6f028",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261126/clean_export_001/snapshot/data/metadata/workflow_20261121/paired_evaluation_protocol_20261124.json",
+      "sha256": "6c9284ba0c632960d5fd2243a0aa92be88938bb7bf6e5aad6da3988db9cd7904",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261126/clean_export_001/snapshot/data/metadata/workflow_20261121/posthoc_argument_support_protocol_20261126.json",
+      "sha256": "30b3a1bc112998eaca37674fe1b54f5193d767bebefe98744fc5471a15265af9",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261126/clean_export_001/snapshot/data/metadata/workflow_20261121/publisher_body_bound_protocol_20261125.json",
+      "sha256": "85de62a8e3d9d26f77c252d94f936ce139bca493fdb8232281261e11576f0863",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261126/clean_export_001/snapshot/data/metadata/workflow_20261121/ragas_mixed_claim_protocol_20261124.json",
+      "sha256": "ff4834e8ab007b48220c90c736f798c10dce3c032dada409bf83a7d495eb6dc5",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261126/clean_export_001/snapshot/data/metadata/workflow_20261121/ragas_stage_separation_protocol_20261124.json",
+      "sha256": "2ac07fd305a007cb5b31f29c98d1ed7950123214659f94402c5e7f071068f2d8",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261126/clean_export_001/snapshot/data/metadata/workflow_20261121/ragtruth_reference_protocol_20261126.json",
+      "sha256": "9e48fe650c57fda29bb67a860559cc6105a30b51dd1f8e1938229d32811e8651",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261126/clean_export_001/snapshot/data/metadata/workflow_20261121/saved_ragas_protocol_20261124.json",
+      "sha256": "23a0018314a6836998db340a16cf9896dc21aa35878ea311afdf1cf1a027da1b",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261126/clean_export_001/snapshot/data/metadata/workflow_20261121/triage_lead_feedback_limit_protocol_20261125.json",
+      "sha256": "3597e626a131a12c0600e4302c9542b9c91f81de2e1dafb5c4e99547f77591eb",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261126/clean_export_001/snapshot/data/metadata/workflow_20261121/triage_lead_feedback_protocol_20261125.json",
+      "sha256": "b64d5d274150e0cd85f30d7b0f55a912d5b7a78ad86c58a7198c992b3ece9ef3",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261126/clean_export_001/snapshot/data/metadata/workflow_20261121/verified_publisher_pair_protocol_20261126.json",
+      "sha256": "6d8a4dfb59e8b73de8c886303af0f96cdf2c292e0d865c3d3175f86601461554",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261126/clean_export_001/snapshot/data/metadata/workflow_20261121/whole_response_protocol_20261126.json",
+      "sha256": "866a6cb6723963b26f9a147c6d8baef441ae6c49b20c4a3b42d5b449cc80e1fd",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261125/guarded_command_live_adagy_001/config_snapshot.json",
+      "sha256": "e3ecb6c687b48aebbeb10f07739f9a5398fd83166b5ae0ecc5e546d091ebc22b",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261125/guarded_command_live_adagy_001/backend_wire/call_001.stdin",
+      "sha256": "548a94b7716bff6cf3c10a098d64008dc072d859c8c1e8362a53c23b80b1ea49",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261125/guarded_command_live_adagy_001/discovery_001_wire/call_001.stdin",
+      "sha256": "86634f4ae82225de077cafdb7265be01b1bf8d8e371ff6345fd8b1dee95539ec",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261124/managed_web_discovery_live_001/stdin.txt",
+      "sha256": "428a453db99e3f4c9303f97da233c3cfea5d62fd4441258199c17b384771f7fc",
+      "kind": "retained_model_input"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261124/package_workflow_captured_outputs_001/config_snapshot.json",
+      "sha256": "98409d597305427c6c1ebc96a85fc2a3121baa8d756bd488bd450e8ce9f9621b",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261124/package_workflow_captured_outputs_002/config_snapshot.json",
+      "sha256": "d77f66631d7d52a80347f5415f784ce12f2ed289273d127baf81f8a2bcafe72b",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261124/clean_checkout_aa0c593/docs/workflow_automation_20261121/comparison_protocol.json",
+      "sha256": "501e9a81bd85113ef7b2b34acfd58d699fd78bc269fbc25ee0de5c1166395283",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261124/clean_checkout_aa0c593/data/metadata/workflow_20261121/grounding_generation_protocol_20261123.json",
+      "sha256": "a53d8599e4f64432c55af160a027e337540f09c2997ef7d3af585f3e28b80ab4",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261124/clean_checkout_aa0c593/data/metadata/workflow_20261121/grounding_protocol_validation_20261123.json",
+      "sha256": "ac5bec0229449dfd2c4e295076831305182c9df59452388260524aa82a00fdfd",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261124/clean_checkout_aa0c593/data/metadata/workflow_20261121/paired_evaluation_protocol_20261124.json",
+      "sha256": "6c9284ba0c632960d5fd2243a0aa92be88938bb7bf6e5aad6da3988db9cd7904",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261124/clean_checkout_313d01f/docs/workflow_automation_20261121/comparison_protocol.json",
+      "sha256": "501e9a81bd85113ef7b2b34acfd58d699fd78bc269fbc25ee0de5c1166395283",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261124/clean_checkout_313d01f/data/metadata/workflow_20261121/full_evidence_feedback_protocol_20261124.json",
+      "sha256": "ff73fdf97aaf0c3aae385f45f66308b46624dc6749a2be952fd423eb1c91b6ac",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261124/clean_checkout_313d01f/data/metadata/workflow_20261121/grounding_generation_protocol_20261123.json",
+      "sha256": "a53d8599e4f64432c55af160a027e337540f09c2997ef7d3af585f3e28b80ab4",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261124/clean_checkout_313d01f/data/metadata/workflow_20261121/grounding_protocol_validation_20261123.json",
+      "sha256": "ac5bec0229449dfd2c4e295076831305182c9df59452388260524aa82a00fdfd",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261124/clean_checkout_313d01f/data/metadata/workflow_20261121/live_acquisition_analyst_protocol_20261124.json",
+      "sha256": "c8c82a06f96d621f343d6910ec9eb4470b608c9414fb1e4b4fd0ac59f22567be",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261124/clean_checkout_313d01f/data/metadata/workflow_20261121/paired_evaluation_protocol_20261124.json",
+      "sha256": "6c9284ba0c632960d5fd2243a0aa92be88938bb7bf6e5aad6da3988db9cd7904",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261124/clean_checkout_313d01f/data/metadata/workflow_20261121/ragas_mixed_claim_protocol_20261124.json",
+      "sha256": "ff4834e8ab007b48220c90c736f798c10dce3c032dada409bf83a7d495eb6dc5",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261124/clean_checkout_313d01f/data/metadata/workflow_20261121/ragas_stage_separation_protocol_20261124.json",
+      "sha256": "2ac07fd305a007cb5b31f29c98d1ed7950123214659f94402c5e7f071068f2d8",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261124/clean_checkout_313d01f/data/metadata/workflow_20261121/saved_ragas_protocol_20261124.json",
+      "sha256": "23a0018314a6836998db340a16cf9896dc21aa35878ea311afdf1cf1a027da1b",
+      "kind": "protocol_or_config"
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261123/grounding_generation_probe_001/protocol.json",
+      "sha256": "a53d8599e4f64432c55af160a027e337540f09c2997ef7d3af585f3e28b80ab4",
+      "kind": "protocol_or_config"
+    }
+  ],
+  "hits": [],
+  "errors": [],
+  "scope": "Recorded workflow protocol/config targets and retained model stdin in current and legacy cache; no source body, Y or outcome ranking. Not proof about unrecorded sessions/pretraining.",
+  "new_HTTP": 0,
+  "new_model_calls": 0,
+  "quality_gate_passed": false
+}

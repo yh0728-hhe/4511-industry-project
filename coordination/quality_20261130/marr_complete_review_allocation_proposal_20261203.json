@@ -1,0 +1,126 @@
+{
+  "proposal_id": "MARR-DATED-COMPLETE-REVIEW-DEVELOPMENT-20261203-001",
+  "status": "PROPOSED_NOT_AUTHORIZED_NOT_EXECUTABLE",
+  "created_utc": "2026-12-03T16:58:13.037037+00:00",
+  "parent_protocol": {
+    "path": "coordination/quality_20261130/protocol_fresh_retest_v6.json",
+    "canonical_sha256": "1f0668cd1b4038fc4c8e040bab104a93095db6784e3d3daf7d295b3500074e62"
+  },
+  "current_code_commit": "0934b2ff5a925cf5e53083daa3254f00377d3cae",
+  "purpose": "Diagnose two already exposed saved Marr reports using new dated source-only references and complete compact review. Not a fresh independent retest or a quality pass.",
+  "existing_cumulative_caps": {
+    "outer_CLI": 72,
+    "source_HTTP": 20
+  },
+  "proposed_cumulative_caps": {
+    "outer_CLI": 72,
+    "source_HTTP": 20
+  },
+  "existing_allocation": {
+    "pair": 44,
+    "evaluator": 28,
+    "retrieval": 0
+  },
+  "proposed_allocation": {
+    "pair": 38,
+    "evaluator": 34,
+    "retrieval": 0
+  },
+  "allocation_change": "Move6 UNUSED pair slots to evaluator. Retain all52charged calls and13HTTP; no monetary budget increase, no ledger reset.",
+  "new_run_ceiling": {
+    "outer_CLI": 6,
+    "source_HTTP": 0,
+    "per_CLI_seconds": 60,
+    "global_seconds": 420,
+    "concurrency": 1,
+    "retries": false,
+    "fallback_models": false
+  },
+  "checkpoint": {
+    "path": "results/scratch/workflow_20261130/quality_campaign_001/budget.jsonl",
+    "bytes": 8847,
+    "sha256": "5ed0f3f61b7cbe7811a8b1eb1b5dbf031421a8e938e655bdeda4cb0e8e19fdec",
+    "charged_usage": {
+      "total_cli": 52,
+      "by_kind": {
+        "pair": 24,
+        "evaluator": 28,
+        "retrieval": 0
+      },
+      "http": 13,
+      "unfinished": [],
+      "violations": []
+    }
+  },
+  "case_scope": {
+    "company_id": "marr-labs",
+    "development_exposed": true,
+    "independent_holdout": false,
+    "original_saved_pair_unchanged": true,
+    "source_only_reference_phase_must_not_read_reports": true,
+    "report_arms": [
+      "single_analyst",
+      "committee"
+    ]
+  },
+  "steps": [
+    {
+      "order": 1,
+      "kind": "evaluator",
+      "reserved_CLI": 2,
+      "task": "Dated source-only draft then separate blind source/draft audit",
+      "failure_policy": "Seal failed unit and stop downstream work; disagreement blocks reference use."
+    },
+    {
+      "order": 2,
+      "kind": "evaluator",
+      "reserved_CLI": 2,
+      "task": "Baseline complete span and five-question classification then separate audit",
+      "failure_policy": "Seal failures; no retry; never score unexecuted audit."
+    },
+    {
+      "order": 3,
+      "kind": "evaluator",
+      "reserved_CLI": 2,
+      "task": "Committee complete span and five-question classification then separate audit",
+      "failure_policy": "Seal failures; no retry; never score unexecuted audit."
+    }
+  ],
+  "inputs": [
+    {
+      "arm": "single_analyst",
+      "path": "results/scratch/workflow_20261130/compact_review_preparation_20261203_003/single_analyst/PREPARATION_MANIFEST.json",
+      "sha256": "91b7703fbe81c6183fafffb4f9bdf12ac0da511218c0b36f3dcf51094b75db02"
+    },
+    {
+      "arm": "committee",
+      "path": "results/scratch/workflow_20261130/compact_review_preparation_20261203_003/committee/PREPARATION_MANIFEST.json",
+      "sha256": "078c64580dee4992098e76de6248c461a7c9c23cc9e9c207dee0243d0183b40d"
+    }
+  ],
+  "unchanged_rules": {
+    "historical_cutoff": "2024-04-04T23:59:59+00:00",
+    "acceptance_sha256": "acd854882ac83c5ac5e3448528c3b0e6bd51b1f57614357893e565d815828659",
+    "questions_sha256": "d94547f4646fbdce172717b90aedfa902dd05133a650862ce0e2ac4d2f54f924",
+    "reference_requirements_sha256": "9844d79ffac9b38c747833c4d355dbcedd15c79052936598677fb00405d90e6c",
+    "source_stop_policy": "No retry. First403/429 from archive host stops further requests to that host across cases. No source-success replacement or current fallback."
+  },
+  "scope_limits": [
+    "Transfer only previously approved new Marr public source text and its fresh saved reports; no source code,Y,credentials,legacy/private reports.",
+    "No source HTTP, source replacement, case replacement or new report generation.",
+    "Do not relabel old undated answers; create new dated reference with prompt receipts.",
+    "Reference below3fullyanswerable questions may be diagnosed as development, never sufficient held-out acceptance.",
+    "No domain-calibration or independent-retest completion claim from this six-call probe.",
+    "A proposal file, continuation message or host approval is not the separately required resource-allocation consent."
+  ],
+  "requires_before_dispatch": [
+    "Real user approval explicitly binding this six-call reallocation",
+    "New prospective amendment and freeze preserving original protocol",
+    "Authorization-gate implementation/review binding proposal,current source files and ledger prefix",
+    "Schema and source-only preparation preflight; no constructor/client dispatch before all gates"
+  ],
+  "authorization_record_created": false,
+  "model_calls": 0,
+  "source_HTTP": 0,
+  "quality_gate_passed": false
+}

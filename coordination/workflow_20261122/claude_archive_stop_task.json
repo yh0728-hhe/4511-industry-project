@@ -1,0 +1,46 @@
+{
+  "task_id": "CLAUDE-CORE-ARCHIVE-STOP-20261122",
+  "status": "REVIEWED_CODEX_COMPLETED_AFTER_CLAUDE_TIMEOUT",
+  "assignee": "actual local Claude Code CLI",
+  "input_commit": "59564f0",
+  "scope": "Core workflow only; no demo/slides",
+  "deadline_utc": "2026-11-22T21:48:43.103355+00:00",
+  "max_claude_cli_invocations": 1,
+  "max_invocation_seconds": 540,
+  "external_http_calls": 0,
+  "research_paid_calls": 0,
+  "allowed_edit_paths": [
+    "src/closed_loop/archive_transport.py",
+    "tests/test_archive_transport.py",
+    "tests/test_research_backend.py",
+    "tests/test_core_integration.py"
+  ],
+  "instructions": [
+    "Read current source/tests. Implement terminal handling for an actual HTTP403 or429 from archive CDX/replay: record explicit ARCHIVE_ACCESS_RESTRICTED or ARCHIVE_RATE_LIMITED cause in the shared CallBudget and attempt trace; do not infer company absence and never retry with alternate domain/path/parameters after restriction.",
+    "No subsequent HTTP or model dispatch on this run. Preserve verified earlier homepage/facts/receipts when a later target fails. Watch eager archive.search building found: raising before returning can accidentally discard its already verified root. Preserve evidence while terminal stop still reaches runtime.",
+    "HTTP404, empty CDX, malformed JSON and ordinary missing capture remain distinct UNKNOWN/no-evidence cases, not all mislabeled restriction. Preserve request accounting, cache semantics, original first-stop cause, and existing deadline/concurrency limits.",
+    "Add meaningful offline tests with injected clients for CDX403/429, replay403/429 after successful root, cross-task or changed path attempts after restriction, retained original cause and prior facts. Update only deliberately changed older expectation assertions; do not weaken call cap or zero extra dispatch assertions.",
+    "No real network tests or provider calls. You have Read/Edit/Write only; Codex root will execute tests and audit diff. Do not edit Y, credentials, .git, CURRENT_STATE, worker/controllers, or other files. Do not execute shell, delegate, install, schedule, commit or push.",
+    "Return exact modified paths, why, intended checks and honest test status (you cannot run tests). Stop after implementation; no recursive next task. Existing old T001 is expired and must not be revived."
+  ],
+  "attempts": 1,
+  "started_utc": "2026-11-22T21:29:08.591636+00:00",
+  "experiment_provider_API_calls_allowed": 0,
+  "cli_internal_requests": "Subscription CLI usage occurs; inner request count not fixed by process ceiling.",
+  "worker_pid": 8820,
+  "worker_status": "TIMED_OUT_AFTER_540_SECONDS",
+  "finished_utc": "2026-11-22T21:41:12.390844+00:00",
+  "implementation_contribution": {
+    "Claude": [
+      "archive_transport.py terminal exception and preservation handling",
+      "four archive transport regression tests"
+    ],
+    "Codex": [
+      "immediate budget stop before exception unwind",
+      "runtime propagation before NO_NEW_EVIDENCE override",
+      "three additional acceptance tests and all test execution"
+    ]
+  },
+  "tests_executed_by": "Codex root",
+  "validation_run": "claude-archive-stop-validation-001"
+}

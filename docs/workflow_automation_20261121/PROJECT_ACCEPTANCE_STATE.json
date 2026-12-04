@@ -1,0 +1,2687 @@
+{
+  "schema": "project-acceptance-v2",
+  "updated": "2026-12-03",
+  "source_commit": "46e7a956aef3808c20149b756493568408d30018",
+  "not_effort_percentage": true,
+  "gates": [
+    {
+      "id": "GATE1",
+      "name": "工程原型链路",
+      "status": "VERIFIED_DEVELOPMENT_SCOPE",
+      "claim": "仅证明开发范围链路与组件运行"
+    },
+    {
+      "id": "GATE2",
+      "name": "分析质量与调试",
+      "status": "NOT_PASSED",
+      "requires": [
+        "E11"
+      ]
+    },
+    {
+      "id": "GATE3",
+      "name": "完整产品交付就绪",
+      "status": "NOT_PASSED",
+      "requires": [
+        "F01"
+      ]
+    },
+    {
+      "id": "GATE4",
+      "name": "项目结项",
+      "status": "NOT_PASSED",
+      "requires": [
+        "G05"
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "id": "A01",
+      "title": "记录历史时间与UNKNOWN规则",
+      "status": "VERIFIED_SCOPED",
+      "owner": "Codex",
+      "depends_on": [],
+      "acceptance": "规则文件存在；截止日固定；未知与负例分开。仅证明规则已记录，不证明所有真实报告合规。",
+      "evidence": "evaluation_gate.json",
+      "verified_date": "2026-11-30",
+      "next_action": ""
+    },
+    {
+      "id": "A02",
+      "title": "实现历史身份字段投影",
+      "status": "VERIFIED_SCOPED",
+      "owner": "Claude实现 Codex集成与验收",
+      "depends_on": [
+        "A01"
+      ],
+      "acceptance": "原始240行仅投影身份字段；239可选、BiteSight因跳转页面暂缓；不读Y或后续品牌。",
+      "evidence": "46e7a95；job_console.md；历史名单投影测试",
+      "verified_date": "2026-11-30",
+      "next_action": ""
+    },
+    {
+      "id": "A03",
+      "title": "实现来源接纳检查组件",
+      "status": "VERIFIED_SCOPED",
+      "owner": "Claude实现 Codex集成与验收",
+      "depends_on": [
+        "A01"
+      ],
+      "acceptance": "现有身份、时间、内容绑定及拒绝规则的离线测试通过；只证明组件实现，不证明真实检索充分或声明真实。",
+      "evidence": "yc_profile_adapter.md；相关来源测试",
+      "verified_date": "2026-11-30",
+      "next_action": ""
+    },
+    {
+      "id": "A04",
+      "title": "实现研究与论证循环",
+      "status": "VERIFIED_SCOPED",
+      "owner": "Claude实现 Codex集成与验收",
+      "depends_on": [
+        "A03"
+      ],
+      "acceptance": "规划、检索、论证、缺口反馈和停止路径可执行；仅证明流程存在，不证明策略有效。",
+      "evidence": "runtime.py；discovery_runner.py；native_committee.py",
+      "verified_date": "2026-11-30",
+      "next_action": ""
+    },
+    {
+      "id": "A05",
+      "title": "实现引用与模型支持检查接口",
+      "status": "VERIFIED_SCOPED",
+      "owner": "Claude实现 Codex集成与验收",
+      "depends_on": [
+        "A04"
+      ],
+      "acceptance": "引用校验及支持检查可调用；不等于评估器判分准确，后者由E07验收。",
+      "evidence": "支持检查测试；evaluation_gate.json",
+      "verified_date": "2026-11-30",
+      "next_action": ""
+    },
+    {
+      "id": "A06",
+      "title": "实现预算和停止组件",
+      "status": "VERIFIED_SCOPED",
+      "owner": "Claude实现 Codex集成与验收",
+      "depends_on": [
+        "A04"
+      ],
+      "acceptance": "既有调用与时间上限、无新证据停止和故障路径测试通过；最终入口仍需D03测试。",
+      "evidence": "guards.py；故障测试",
+      "verified_date": "2026-11-30",
+      "next_action": ""
+    },
+    {
+      "id": "A07",
+      "title": "记录一个真实开发案例执行",
+      "status": "VERIFIED_SCOPED",
+      "owner": "Codex",
+      "depends_on": [
+        "A04",
+        "A06"
+      ],
+      "acceptance": "Amber开发案例真实运行约232秒、21次外层CLI；只证明执行，不是独立准确率测试。",
+      "evidence": "data/metadata/workflow_20261121/amber_full_profile_live_result_20261130.json",
+      "verified_date": "2026-11-30",
+      "next_action": ""
+    },
+    {
+      "id": "A08",
+      "title": "实现并查看英文报告样例",
+      "status": "VERIFIED_SCOPED",
+      "owner": "Claude实现 Codex集成与验收",
+      "depends_on": [
+        "A07"
+      ],
+      "acceptance": "样例含来源、未决问题及使用量且可阅读；内容正确性和有用性仍由E06及D06验收。",
+      "evidence": "495a5e9；report_examples/amber_ai_brief.md",
+      "verified_date": "2026-11-30",
+      "next_action": ""
+    },
+    {
+      "id": "B01",
+      "title": "本地任务服务工程测试通过",
+      "status": "VERIFIED_SCOPED",
+      "owner": "Claude实现 Codex集成与验收",
+      "depends_on": [
+        "A04",
+        "A06",
+        "A08"
+      ],
+      "acceptance": "提交、状态、取消及报告导出在合成输入集成测试通过；真实无害子进程取消通过。不等于真实模型任务全部异常已验证。",
+      "evidence": "8cb1953；job_service.md",
+      "verified_date": "2026-11-30",
+      "next_action": ""
+    },
+    {
+      "id": "B02",
+      "title": "本地命令入口启动通过",
+      "status": "VERIFIED_SCOPED",
+      "owner": "Claude实现 Codex集成与验收",
+      "depends_on": [
+        "A02",
+        "B01"
+      ],
+      "acceptance": "列公司和空会话启动退出通过，无模型、网络和认证调用。",
+      "evidence": "46e7a95；job_console.md",
+      "verified_date": "2026-11-30",
+      "next_action": ""
+    },
+    {
+      "id": "B03",
+      "title": "记录特定版本回归和CI",
+      "status": "VERIFIED_SCOPED",
+      "owner": "Codex",
+      "depends_on": [
+        "B02"
+      ],
+      "acceptance": "46e7a95对应六阶段离线检查与CI通过。后续代码更改不能沿用此结论。",
+      "evidence": "coordination/quality_20261130/remote_mcp_CI_validation_20261203.json",
+      "verified_date": "2026-12-03",
+      "next_action": "CI verified for exact cde4df35 commit: readiness plus Ubuntu/Windows MCP seven-test jobs succeed. Later code versions need their own CI evidence; this is engineering validation only."
+    },
+    {
+      "id": "B04",
+      "title": "同机导出副本基础测试通过",
+      "status": "VERIFIED_SCOPED",
+      "owner": "Codex",
+      "depends_on": [
+        "B02"
+      ],
+      "acceptance": "新导出目录、新venv、禁用site-packages后列公司及21项相关测试通过；不是第二台机器或完整真实研究安装测试。",
+      "evidence": "delivery_checklist_snapshot_20261130.json",
+      "verified_date": "2026-11-30",
+      "next_action": ""
+    },
+    {
+      "id": "E01",
+      "title": "冻结本轮调试与评估协议",
+      "status": "VERIFIED_SCOPED",
+      "owner": "Codex",
+      "depends_on": [],
+      "acceptance": "在运行前写明目标、问题清单、指标、分母、门槛、预算、失败如何计入及允许宣称；给协议版本和哈希。不得看完结果后降低门槛。",
+      "evidence": "coordination/quality_20261130/protocol_automated_v2_freeze.json",
+      "verified_date": "2026-12-02",
+      "next_action": "Continue source-first reference and candidate freeze; protocol freeze is not quality acceptance."
+    },
+    {
+      "id": "E03",
+      "title": "冻结开发案例与独立保留案例",
+      "status": "VERIFIED_SCOPED",
+      "owner": "Codex",
+      "depends_on": [
+        "E01"
+      ],
+      "acceptance": "按身份与预先规则选样，不按Y或结果挑样；标清旧开发案例，保留案例不参与调参；资料丰富与稀疏场景都覆盖，报告样本量限制。",
+      "evidence": "coordination/quality_20261130/case_manifest.json SHA256 f63e2848742a3852cd032187230a31df40e84494e2452b556f38a03a56b9990f",
+      "verified_date": "2026-11-30",
+      "next_action": "继续E04参考材料和独立复核；没有质量通过结论。"
+    },
+    {
+      "id": "E04",
+      "title": "建立可核查参考材料",
+      "status": "OPEN",
+      "owner": "Claude来源先行参考准备 Codex交叉审查 自动判定须明确标注AI",
+      "depends_on": [
+        "E03"
+      ],
+      "acceptance": "来源、身份、时间和精确支持位置可核查；自动参考先于被测输出生成，盲评不看被测答案；明确AI评审而非独立人工真值，争议与缺失保留。",
+      "evidence": "coordination/quality_20261130/compact_review_preparation_20261203.json",
+      "verified_date": null,
+      "next_action": "带日期来源先行输入已冻结准备；旧参考不重标。新日期参考未实际运行，evaluator28/28已用完；充分性门槛仍未满足。",
+      "tooling_status": "DATED_SOURCE_ONLY_INPUTS_PREPARED_REFERENCE_EXECUTION_PENDING"
+    },
+    {
+      "id": "E05",
+      "title": "评估真实资料检索与身份时间匹配",
+      "status": "OPEN",
+      "owner": "Codex",
+      "depends_on": [
+        "E01",
+        "E03",
+        "E04"
+      ],
+      "acceptance": "对预登记可得来源检查能否找到、读到、正确接纳；分别报告召回、错误实体、时间越界、受限与缺失；失败案例不能事后删掉。",
+      "evidence": "coordination/quality_20261130/fresh_retest_v6_result_20261203.json",
+      "verified_date": null,
+      "next_action": "Four original-URL attempts used6HTTP and admitted1YC context. Retain missing/ambiguous/payload rejection receipts. Independent all-available-source recall denominator is missing; attempted-source ratio is not retrieval recall."
+    },
+    {
+      "id": "E06",
+      "title": "评估报告与论点质量",
+      "status": "OPEN",
+      "owner": "Codex组织 组员或指定独立复核者核对参考事实",
+      "depends_on": [
+        "E01",
+        "E04",
+        "E05"
+      ],
+      "acceptance": "逐条核对可验证陈述、引用支持、关键问题覆盖、正确限定公司自述、未知表达及下一步价值；记录分子分母和错误实例。",
+      "evidence": "coordination/quality_20261130/COMPLETE_REVIEW_CANDIDATE_20261203.md",
+      "verified_date": null,
+      "next_action": "完整复核执行器及中断/预算控制已离线验证；待明确6次类别调配后才可运行新的Marr开发诊断。真实逐条支持和覆盖率仍null，不关闭关卡。"
+    },
+    {
+      "id": "E07",
+      "title": "校验Evaluator本身",
+      "status": "OPEN",
+      "owner": "Claude准备与运行 Codex核对基准及错误",
+      "depends_on": [
+        "E01",
+        "E04"
+      ],
+      "acceptance": "用独立标注的支持、无支持、矛盾和日期或身份错误声明测试；记录误接纳和误拒绝；重大错误不能被判通过；不沿用上游论文分数。",
+      "evidence": "coordination/quality_20261130/public_nli_v5_result_20261202.json",
+      "verified_date": null,
+      "next_action": "公共二元诊断：Claude新版本12/16；HHEM新16条15/16、旧组开发对照12/16。均非公司/四类/原子论点评估，不能勾选E07。保留误判并准备与真实论点匹配的独立校准。"
+    },
+    {
+      "id": "E02",
+      "title": "与简单基线做受控比较",
+      "status": "OPEN",
+      "owner": "Codex",
+      "depends_on": [
+        "E01",
+        "E03",
+        "E04"
+      ],
+      "acceptance": "固定相同可接纳证据和预登记资源上限，对比简单单模型与闭环；报告实际消耗、支持错误、问题覆盖和未知处理。不强行要求复杂方法胜出。",
+      "evidence": "coordination/quality_20261130/fresh_retest_v6_result_20261203.json",
+      "verified_date": null,
+      "next_action": "Both selected comparisons recorded; Marr baseline1call/11.5s versus committee11calls/144.773s on identical evidence. Support/coverage audits incomplete: no superiority claim. Preserve failures; later comparison needs new preregistration, not replay."
+    },
+    {
+      "id": "E08",
+      "title": "根据错误修正工作流并做开发集回归",
+      "status": "OPEN",
+      "owner": "Claude实现 Codex集成与验收",
+      "depends_on": [
+        "E05",
+        "E06",
+        "E07",
+        "E02"
+      ],
+      "acceptance": "按检索、提示、论证、评估器、停止与预算等类别建缺陷单；记录修改前后证据；修复重大错误并验证未引入回归。",
+      "evidence": "coordination/quality_20261130/compact_review_validation_20261203.json",
+      "verified_date": null,
+      "next_action": "新开发执行器、绑定和中断记录通过13项针对性及1529项离线回归；只是工程证据，未进行新模型语义复测。"
+    },
+    {
+      "id": "E09",
+      "title": "冻结候选版本并跑独立保留案例",
+      "status": "OPEN",
+      "owner": "Codex与独立复核者",
+      "depends_on": [
+        "E08"
+      ],
+      "acceptance": "冻结源码、模型别名、提示、配置及输入；用未参与调参案例验证并保留全部结果。看过失败后修改，则该案例转为开发案例，重新设计后续验证。",
+      "evidence": "coordination/quality_20261130/fresh_retest_v6_result_20261203.json",
+      "verified_date": null,
+      "next_action": "Two fresh cases attempted with source/candidate/input hashes frozen. Post-run schema codec repair is a new candidate: no quality result transfers automatically and exposed runs must not become a fresh test."
+    },
+    {
+      "id": "E10",
+      "title": "核对质量 用量与等待时间",
+      "status": "OPEN",
+      "owner": "Codex",
+      "depends_on": [
+        "E09"
+      ],
+      "acceptance": "报告每案例完成情况、真实外层调用、来源请求和等待；明确内部调用及费用未知项；证明在授权上限内可完成，不以超支换质量。",
+      "evidence": "coordination/quality_20261130/next_execution_readiness_20261203.json",
+      "verified_date": null,
+      "next_action": "累计52/72计入CLI，47实际CLI，13/20公司来源HTTP；pair24/44、evaluator28/28，无未结束/超限。不能挪用pair额度给evaluator；内部推理和USD仍未知。"
+    },
+    {
+      "id": "E11",
+      "title": "形成分析质量关卡结论",
+      "status": "OPEN",
+      "owner": "Codex汇总 独立参考事实由复核者提供",
+      "depends_on": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
+        "E06",
+        "E07",
+        "E08",
+        "E09",
+        "E10",
+        "D06"
+      ],
+      "acceptance": "按事先冻结的新协议形成有限范围自动质量检查结论，记录AI评审依赖和公开基准局限；未通过则继续调试，不把自评当投资准确率。",
+      "evidence": "coordination/quality_20261130/fresh_retest_v6_result_20261203.json",
+      "verified_date": null,
+      "next_action": "Quality gate NOT_PASSED: no sufficient-source case, full support/coverage unassessed, current evaluator transfer unverified. Negative critical scans alone do not satisfy acceptance."
+    },
+    {
+      "id": "C02",
+      "title": "确认本轮交付范围与入口",
+      "status": "VERIFIED_SCOPED",
+      "owner": "Codex选择并验证参考环境，Claude实现",
+      "depends_on": [],
+      "acceptance": "记录Jeff使用网页或MCP等哪种入口、支持哪些公司和历史任务、非目标；不要求三种入口都做。",
+      "evidence": "docs/workflow_automation_20261121/COMPLETE_DELIVERY_CONTRACT_20261203.md",
+      "verified_date": "2026-12-03",
+      "next_action": "交付入口确定为本地stdio MCP；浏览器保留演示/调试。我们选择并测试参考客户端，不等待Jeff偏好；完整支持范围和客户端兼容性仍须逐项实现并验证。"
+    },
+    {
+      "id": "C03",
+      "title": "落实账号 机器及访问安排",
+      "status": "OPEN",
+      "owner": "Codex与实际运行账号拥有者",
+      "depends_on": [
+        "C02"
+      ],
+      "acceptance": "明确谁运行、谁承担调用、机器在线条件、访问权限、退出和故障处理；不建立未授权服务或扩大预算。",
+      "evidence": "",
+      "verified_date": null,
+      "next_action": "采用运行者自己的正常认证本地Claude CLI，凭据不随包交付；明确支持环境、账号前提及调用上限，并验证从最终入口启动的实际任务。"
+    },
+    {
+      "id": "C01",
+      "title": "完成所选产品入口",
+      "status": "OPEN",
+      "owner": "Claude实现 Codex集成与验收",
+      "depends_on": [
+        "C02",
+        "B01"
+      ],
+      "acceptance": "所选MCP或网页能提交、查状态、取报告、取消并正确处理生命周期；源码提交且相应回归通过。MCP若未选用，不要求它作为额外交付。",
+      "evidence": "coordination/quality_20261130/job_browser_validation_20261202.json",
+      "verified_date": null,
+      "next_action": "适配器已有SDK和生命周期证据；继续最终包经真实客户端的完整研究与异常验收，不再把适配器写为尚未实现。"
+    },
+    {
+      "id": "C04",
+      "title": "形成可复现候选安装包与说明",
+      "status": "OPEN",
+      "owner": "Claude实现 Codex集成与验收",
+      "depends_on": [
+        "C01",
+        "C03"
+      ],
+      "acceptance": "锁定版本和依赖，提供安装、启动、示例、限制、错误处理与退出说明；不依赖开发scratch。",
+      "evidence": "coordination/quality_20261130/mcp_bundle_validation_20261202.json",
+      "verified_date": null,
+      "next_action": "当前候选a64cbf3在Windows/Linux独立主机从包安装和受控任务均通过，ZIP哈希完全一致。真实模型质量、最终入口及最终发布版本仍未验收，不能直接发作完整产品。"
+    },
+    {
+      "id": "D01",
+      "title": "从最终入口真实执行完整任务",
+      "status": "OPEN",
+      "owner": "Codex",
+      "depends_on": [
+        "C04"
+      ],
+      "acceptance": "预登记案例从选公司到报告完整运行，核对身份、来源、报告、上限及停止原因；旧Amber不能替代新入口验证。",
+      "evidence": "",
+      "verified_date": null,
+      "next_action": "可与评估案例共用同一次受控运行，但分别记录两类验收，避免重复消耗。"
+    },
+    {
+      "id": "D02",
+      "title": "最终入口的资料不足与受限处理",
+      "status": "OPEN",
+      "owner": "Codex",
+      "depends_on": [
+        "C04"
+      ],
+      "acceptance": "受控场景中无合格材料、403和429状态清楚，未知不被转换为否定；不绕过验证或限流。",
+      "evidence": "coordination/quality_20261130/package_fault_matrix_validation_20261203.json",
+      "verified_date": null,
+      "next_action": "修复了受控停止无法读取报告的缺陷；036a7d2包在两系统的无资料/403/429场景均返回明确限制和MORE_DILIGENCE。仍待最终发布版本与真实入口整体复核，不代替分析质量验收。",
+      "tooling_status": "PACKAGED_NO_LEADS_403_429_MATRIX_VERIFIED_TWO_OS"
+    },
+    {
+      "id": "D03",
+      "title": "最终入口的中断与额度处理",
+      "status": "OPEN",
+      "owner": "Codex",
+      "depends_on": [
+        "C04"
+      ],
+      "acceptance": "验证运行中取消、超时、异常输出、断线、退出和额度拒绝；查实际进程；无未授权重试或遗留执行。",
+      "evidence": "coordination/quality_20261130/package_stdio_validation_20261203.json",
+      "verified_date": null,
+      "next_action": "ae30a08在两系统真实包内stdio七类受控场景通过，EOF观察到CANCELLED、线程退出和自有子进程退出码；仍需实际AI宿主/模型完整任务与最终发布版总体验收。不要无新变化重复这些场景。",
+      "tooling_status": "PACKAGED_REAL_STDIO_SEVEN_SCENARIOS_AND_OBSERVED_EOF_CHILD_EXIT_TWO_OS"
+    },
+    {
+      "id": "D04",
+      "title": "目标环境独立启动与任务执行",
+      "status": "OPEN",
+      "owner": "Codex组织独立干净环境验证 Claude实现",
+      "depends_on": [
+        "C04"
+      ],
+      "acceptance": "另一台机器或实际目标客户端按说明启动并完成受控任务；记录系统和账号；同机新venv不能替代。",
+      "evidence": "coordination/quality_20261130/mcp_package_installation_validation_20261203.json",
+      "verified_date": null,
+      "next_action": "两台独立CI主机已从包隔离导入并完成假I/O的MCP任务/报告保存/线程清理。最终发布版本仍须重验，真实Claude宿主研究及质量验收不由此替代。",
+      "tooling_status": "WINDOWS_AND_LINUX_INDEPENDENT_PACKAGE_CONTROLLED_TASK_VERIFIED"
+    },
+    {
+      "id": "D05",
+      "title": "首次使用体验验收",
+      "status": "OPEN",
+      "owner": "Rose或组员 Codex先准备步骤",
+      "depends_on": [
+        "C04"
+      ],
+      "acceptance": "首次打开、选公司、等待、理解失败、查看保存报告均可完成；修复阻断使用的报错和无反馈。",
+      "evidence": "",
+      "verified_date": null,
+      "next_action": "按交付指南从空配置完成首次使用全过程并修复阻断，不要求Jeff承担这轮内部验收。"
+    },
+    {
+      "id": "D06",
+      "title": "独立复核候选报告",
+      "status": "OPEN",
+      "owner": "独立进程AI盲评与程序检查 Codex验收",
+      "depends_on": [
+        "E04",
+        "E06",
+        "E09"
+      ],
+      "acceptance": "依据原始材料交叉检查冻结候选输出的陈述、引用和未知表达；记录评审模式、分歧与错误，不能称为人工独立验证。",
+      "evidence": "",
+      "verified_date": null,
+      "next_action": "可与E09同轮完成，但必须写清复核者、版本和范围。"
+    },
+    {
+      "id": "F01",
+      "title": "内部全部验收后完成正式产品交付",
+      "status": "OPEN",
+      "owner": "Codex准备 Rose授权发送",
+      "depends_on": [
+        "E11",
+        "C04",
+        "D01",
+        "D02",
+        "D03",
+        "D04",
+        "D05",
+        "G01",
+        "G02"
+      ],
+      "acceptance": "内部质量及产品必需验收通过、无未修复阻断；提供版本化安装包、配置/安装/首次使用说明、示例、验收报告、限制和许可证。按用户指定渠道及已有授权交付。不能让Jeff替我们完成基础验收。",
+      "evidence": "",
+      "verified_date": null,
+      "next_action": "完成全部内部验收再一次性交付完整产品；不以兼容性预览或先询问Jeff偏好替代，也不把缺失质量验证延后。"
+    },
+    {
+      "id": "F02",
+      "title": "取得Jeff实际试用反馈",
+      "status": "OPEN",
+      "owner": "Jeff试用 Rose协调 Codex记录",
+      "depends_on": [
+        "F01"
+      ],
+      "acceptance": "实际体验并记录有用性、遗漏、理解难点与运行问题；发出链接或等待回复不算完成。",
+      "evidence": "",
+      "verified_date": null,
+      "next_action": "正式交付后收集实际使用反馈，属于后续优化阶段，不是首次完整交付前置条件。"
+    },
+    {
+      "id": "F03",
+      "title": "修复反馈并重新验收",
+      "status": "OPEN",
+      "owner": "Claude实现 Codex集成与验收",
+      "depends_on": [
+        "F02"
+      ],
+      "acceptance": "按严重度处理反馈，修复后有复测；若改了分析核心，重开受影响质量关卡；保留未解决项。",
+      "evidence": "",
+      "verified_date": null,
+      "next_action": "交付后按反馈优化；若改分析核心，重开受影响验收。不得将交付前未修复的阻断留给此阶段。"
+    },
+    {
+      "id": "G01",
+      "title": "冻结最终数据及宣称",
+      "status": "OPEN",
+      "owner": "Codex与组员",
+      "depends_on": [
+        "E11"
+      ],
+      "acceptance": "Y数字、窗口、UNKNOWN和评估口径一致；覆盖率不写成准确率；未解决数据问题留档，不改规则追求90%。",
+      "evidence": "",
+      "verified_date": null,
+      "next_action": "对照两库材料，保持Y规则不变。"
+    },
+    {
+      "id": "G02",
+      "title": "交付前冻结最终版本与完整交接资料",
+      "status": "OPEN",
+      "owner": "Codex与组员",
+      "depends_on": [
+        "G01",
+        "E11",
+        "C04",
+        "D01",
+        "D02",
+        "D03",
+        "D04",
+        "D05"
+      ],
+      "acceptance": "版本、配置、来源、许可证、测试、运行、评估、使用说明和贡献清楚；审核后同步必要材料，不泄露原始日志或凭据。",
+      "evidence": "",
+      "verified_date": null,
+      "next_action": "在F01交付前完成全部交付资料归档；移除对交付后F03的前置依赖，避免拿到Jeff反馈才能准备首版文档的循环。"
+    },
+    {
+      "id": "G03",
+      "title": "完成最终slides",
+      "status": "OPEN",
+      "owner": "Rose确认要求后开展",
+      "depends_on": [
+        "G01"
+      ],
+      "acceptance": "展示问题、架构、真实结果、评估、局限和分工；数字与证据一致。",
+      "evidence": "",
+      "verified_date": null,
+      "next_action": "目前仅规划，不在未收到展示要求时制作。"
+    },
+    {
+      "id": "G04",
+      "title": "讲稿 演练与备用方案",
+      "status": "OPEN",
+      "owner": "Rose与组员",
+      "depends_on": [
+        "G03"
+      ],
+      "acceptance": "讲解分工、时间和问答演练完成；有真实结果备用材料，不临场无限重跑。",
+      "evidence": "",
+      "verified_date": null,
+      "next_action": "围绕真实实现，区分开源复用、AI辅助开发与个人贡献。"
+    },
+    {
+      "id": "G05",
+      "title": "提交与结项核对",
+      "status": "OPEN",
+      "owner": "Rose与组员 Codex协助",
+      "depends_on": [
+        "G02",
+        "G04"
+      ],
+      "acceptance": "课程及Jeff所需文件、链接、权限和版本逐项核对并实际提交；所有必需关卡均有证据。",
+      "evidence": "",
+      "verified_date": null,
+      "next_action": "有外部等待或缺项就明确未完成，不自动改成可选项。"
+    }
+  ],
+  "previous_checklist_commit": "f6336e6",
+  "evidence_scope": "Completed items certify only their written engineering acceptance; GATE2 analysis quality is NOT_PASSED.",
+  "quality_preparation": {
+    "protocol_id": "QUALITY-AUTOMATED-REVIEW-20261202-002",
+    "protocol_sha256": "ea30f678591d9699fa1a3eb9095aba385de720d4d2e558981f801e766d701e01",
+    "case_manifest_sha256": "f63e2848742a3852cd032187230a31df40e84494e2452b556f38a03a56b9990f",
+    "independent_reference_ready": false,
+    "new_company_evaluations": 2,
+    "gate2_passed": false,
+    "tooling_status": "AUTOMATED_V2_FROZEN_HATCHET_REFERENCE_CROSSCHECKED_NOT_TRUTH",
+    "e04_complete": false,
+    "independent_review_complete": false,
+    "formal_evaluation_dispatched": true,
+    "review_assignments": "coordination/quality_20261130/REVIEW_ASSIGNMENTS_20261201.md",
+    "reference_model_calls": 2
+  },
+  "quality_source_preparation_20261202": {
+    "actual_HTTP": 7,
+    "model_calls": 0,
+    "independent_review_complete": false,
+    "e04_complete": false,
+    "formal_evaluation_dispatched": false,
+    "budget_checkpoint": "coordination/quality_20261130/shared_budget_checkpoint_20261202.json",
+    "checkpoint_enforcement_implemented": true,
+    "quality_gate_passed": false
+  },
+  "automated_review_policy_change": {
+    "date": "2026-12-02",
+    "authority": "USER_STEERING_IN_CURRENT_CONVERSATION",
+    "user_request": "你们自己判断吧，因为在正式跑的过程中jeff也不会自己一个个来看信息来源呀",
+    "interpretation": "Human line-by-line review is not required from Jeff or teammates to keep development moving. Prepare an automated evaluation variant; do not impersonate independent human review.",
+    "runtime_user_source_review_required": false,
+    "human_review_remains_optional": true,
+    "reference_mode": "Source-first AI reference preparation, separate blinded AI review and deterministic provenance/span validation; public human-labelled benchmarks used for evaluator calibration when available.",
+    "claims_policy": [
+      "AI review is not human gold",
+      "Do not report automated agreement as investment prediction accuracy",
+      "Same-provider reviewers may share biases",
+      "Legacy public benchmark results are development/calibration evidence, not current startup-quality accuracy"
+    ],
+    "old_protocol_immutable": true,
+    "old_protocol_id": "QUALITY-ACCEPTANCE-20261130-001",
+    "new_protocol_status": "V2_FROZEN_DEVELOPMENT_REFERENCE_PARTIAL",
+    "must_preserve": [
+      "historical cutoff and Y semantics",
+      "frozen original-identity split and exposure records",
+      "all unavailable and rejected source outcomes",
+      "actual7sourceHTTP already consumed",
+      "same aggregate48outerCLI and8sourceHTTP ceilings without reset",
+      "no automatic retry of sealed units",
+      "no held-out prompt tuning"
+    ],
+    "formal_evaluation_dispatched": true,
+    "quality_gate_passed": false
+  },
+  "automated_reference_development_20261202": {
+    "result": "coordination/quality_20261130/automated_reference_development_result_20261202.json",
+    "actual_model_calls": 2,
+    "charged_model_reservations": 4,
+    "source_http_total": 7,
+    "human_truth_verified": false,
+    "quality_gate_passed": false
+  },
+  "heldout_v2_20261202": {
+    "result": "coordination/quality_20261130/heldout_v2_result_20261202.json",
+    "candidate_sha256": "2e9e96588cd64c894409c4133da732c74425c37d826f8359b16dd4456568c46f",
+    "actual_report_calls": 12,
+    "actual_reference_calls": 2,
+    "quality_gate_passed": false,
+    "source_sufficiency_passed": false,
+    "format_defect_found": true,
+    "retry_performed": false,
+    "frozen_candidate_commit": "c353239",
+    "postrun_exposure_record": "coordination/quality_20261130/heldout_v2_postrun_exposure_20261202.json",
+    "format_fix_verified_offline": true,
+    "new_candidate_live_retest": false
+  },
+  "latest_offline_validation": {
+    "date": "2026-12-03",
+    "suite": "Full offline unittest discovery",
+    "run": 1538,
+    "seconds": 58.479,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 8,
+    "raw_log_sha256": "9dc15d083182c733cd82ffd9e206926e06ba298947b4afdb68b694ddcc51aaaf",
+    "quality_accuracy_inferred": false
+  },
+  "saved_report_diagnostic_v3": {
+    "protocol": "coordination/quality_20261130/protocol_saved_report_v3.json",
+    "protocol_sha256": "1911a2faea16433cbb7d3f5a6e0161f6df6dadc16db4574b87d671e260c40d38",
+    "bindings": "coordination/quality_20261130/saved_report_audit_v3_bindings_004.json",
+    "status": "AUTO_REVIEW_REJECTED_PENDING_EXPLICIT_REPORT_TRANSFER_APPROVAL",
+    "actual_new_model_calls": 0,
+    "actual_new_source_HTTP": 0,
+    "tests": {
+      "revision_gate": 5,
+      "complete_text_bundles": 4,
+      "existing_ragas_checker": 28
+    },
+    "charged_usage": {
+      "total_cli": 20,
+      "by_kind": {
+        "pair": 12,
+        "evaluator": 8,
+        "retrieval": 0
+      },
+      "http": 7,
+      "unfinished": [],
+      "violations": []
+    },
+    "quality_gate_passed": false,
+    "source_parser_finding": "coordination/quality_20261130/cached_profile_ambiguity_diagnosis_20261202.json",
+    "approval_required_before_auth": true,
+    "active_budget_protocol": "QUALITY-PUBLIC-SOURCE-REFERENCE-20261202-004"
+  },
+  "typed_profile_parser_repair_20261202": {
+    "result": "coordination/quality_20261130/typed_profile_parser_repair_20261202.json",
+    "archived_pages": 1,
+    "typed_scopes": 3,
+    "new_source_HTTP": 0,
+    "new_company_model_calls": 0,
+    "generic_code_generation_timeout_calls": 1,
+    "reference_answerability_established": false,
+    "quality_gate_passed": false
+  },
+  "captured_profile_payload_20261202": {
+    "result": "coordination/quality_20261130/captured_profile_payload_validation_20261202.json",
+    "captured_date": "2024-02-11T22:40:31+00:00",
+    "source_topic": "ARCHIVED_YC_CAPTURED_COMPANY_PAYLOAD_V1",
+    "visible_prose_claimed": false,
+    "explicit_workflow_option": "sealed_profile_payload_bundle",
+    "first_lead_intake_verified_with_fixture": true,
+    "new_source_HTTP": 0,
+    "new_model_calls": 0,
+    "quality_gate_passed": false
+  },
+  "public_source_reference_v4_20261202": {
+    "result": "coordination/quality_20261130/public_source_reference_v4_result_20261202.json",
+    "scope": "DEVELOPMENT_PUBLIC_FIELDS_ONLY",
+    "actual_CLI": 2,
+    "source_HTTP": 0,
+    "answerability_counts": {
+      "ANSWERABLE": 2,
+      "PARTIAL": 1,
+      "UNANSWERABLE": 2
+    },
+    "all_five_blind_audit_items_accepted": true,
+    "private_reports_sent": false,
+    "fresh_holdout": false,
+    "quality_gate_passed": false
+  },
+  "shared_campaign_budget": {
+    "validation": "coordination/quality_20261130/next_execution_readiness_20261203.json",
+    "model_cap": 72,
+    "source_cap": 20,
+    "charged_CLI": 52,
+    "actual_evaluation_CLI": 47,
+    "source_HTTP": 13,
+    "private_report_dispatch_authorized": false,
+    "current_charged_usage": {
+      "total_cli": 52,
+      "by_kind": {
+        "pair": 24,
+        "evaluator": 28,
+        "retrieval": 0
+      },
+      "http": 13,
+      "unfinished": [],
+      "violations": []
+    },
+    "recorded_actual_CLI": 47,
+    "latest_progress_checkpoint": "coordination/quality_20261130/shared_budget_progress_20261203_drymerge_development.json",
+    "local_HHEM_pairs_separate": 32,
+    "local_inference_is_not_Claude_CLI": true,
+    "original_authorization_snapshot": {
+      "validation": "coordination/quality_20261130/shared_budget_followup_validation_20261202.json",
+      "model_cap": 48,
+      "source_cap": 8,
+      "charged_CLI": 20,
+      "actual_evaluation_CLI": 18,
+      "source_HTTP": 7
+    },
+    "evaluator_allocation_remaining": 0
+  },
+  "public_nli_calibration_preparation_20261202": {
+    "status": "PREPARED_NOT_EXECUTED",
+    "metadata": "coordination/quality_20261130/public_nli_selection_result_20261202.json",
+    "source_disjoint_from_prior_18": true,
+    "sources": 4,
+    "responses": 16,
+    "supported": 8,
+    "not_supported": 8,
+    "new_model_calls": 0,
+    "new_source_HTTP": 0,
+    "selection_tests_passed": 4,
+    "e07_complete": false,
+    "quality_gate_passed": false,
+    "pending": "Freeze and validate bounded execution against the existing shared campaign before any model invocation; private-report transfer approval remains separate."
+  },
+  "public_nli_calibration_20261202": {
+    "status": "EXECUTED_BINARY_DIAGNOSTIC_ONLY",
+    "evidence": "coordination/quality_20261130/public_nli_v5_result_20261202.json",
+    "correct": 14,
+    "expected": 16,
+    "false_supported": 1,
+    "false_not_supported": 1,
+    "new_outer_CLI": 4,
+    "elapsed_seconds": 56.451,
+    "campaign_charged_CLI": 24,
+    "campaign_source_HTTP": 7,
+    "full_offline_suite": {
+      "run": 1394,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 2
+    },
+    "e07_complete": false,
+    "quality_gate_passed": false
+  },
+  "typed_report_inventory_20261202": {
+    "status": "OFFLINE_INTERFACE_AND_LOCAL_EXPORT_VERIFIED",
+    "evidence": "coordination/quality_20261130/typed_report_inventory_validation_20261202.json",
+    "full_offline_tests_run": 1403,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 2,
+    "new_model_calls": 0,
+    "new_HTTP": 0,
+    "semantic_classification_complete": false,
+    "atomicity_verified": false,
+    "quality_gate_passed": false
+  },
+  "claim_scope_preflight_20261202": {
+    "status": "INTEGRATED_METADATA_SCOPE_PREFLIGHT_VERIFIED_OFFLINE",
+    "code_sha256": "8ce1a8ccf0dfdb7afd5d30edfd17b5bf8c46e9c0e0696d37821bba03c9f34d3d",
+    "tests_sha256": "569cfb7e57301ee0d189b3bfca341ba4d416d8a9e1fc870e20007c406f038922",
+    "targeted_tests": 28,
+    "new_scope_tests": 7,
+    "full_offline_suite": {
+      "run": 1410,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 2
+    },
+    "checks": [
+      "Cited source available_by must be timezone-aware and not later than request cutoff",
+      "If a per-claim subject is declared, every cited row must have the same subject_id",
+      "Missing or conflicting subject/date stops before any provider call",
+      "Uncited future row is not included in cited-source scope",
+      "At-cutoff evidence remains eligible",
+      "No declared subject is explicitly NOT_CHECKED rather than verified"
+    ],
+    "scope_metadata_authenticated_here": false,
+    "natural_language_entity_resolution_verified": false,
+    "four_class_evaluator_validated": false,
+    "atomic_decomposition_recall_verified": false,
+    "prior_public_calibration": "Frozen e5dba71 result14/16 preserved, not rerun or claimed as a current-version score after checker changes",
+    "new_actual_model_calls": 0,
+    "new_source_HTTP": 0,
+    "campaign_charged_CLI": 24,
+    "campaign_source_HTTP": 7,
+    "quality_gate_passed": false,
+    "Y_changed": false
+  },
+  "fresh_retest_preparation_20261202": {
+    "status": "ROSTER_FROZEN_REFERENCE_AND_PROSPECTIVE_BUDGET_PENDING",
+    "cases": [
+      "marr-labs",
+      "drymerge"
+    ],
+    "exposure_records_checked": 542,
+    "local_metadata_files_checked": 3204,
+    "evidence": "coordination/quality_20261130/fresh_retest_case_manifest_20261202.json",
+    "proposal": "coordination/quality_20261130/fresh_retest_phase_budget_proposal_20261202.json",
+    "model_calls": 0,
+    "source_HTTP": 0,
+    "dispatch_authorized": false,
+    "references_ready": false,
+    "candidate_frozen": false,
+    "quality_gate_passed": false
+  },
+  "job_http_integration_20261202": {
+    "status": "LOCAL_HTTP_ADAPTER_AND_INJECTED_ENGINE_INTEGRATION_VERIFIED",
+    "implementation_actor": "Codex local implementation; no Claude inference in this stage",
+    "code_sha256": "6972ea573b98bf80210051f01d64792387b8850bbb21062de14c108750fbe346",
+    "tests_sha256": "5c4af792792d605094a03281f45fc59b7984f3cba7c631cfa52c0eab32a0c85b",
+    "targeted_HTTP_tests": 7,
+    "real_job_service_and_engine_used": true,
+    "model_and_external_source_IO": "SYNTHETIC_INJECTED",
+    "temporary_loopback_HTTP_used": true,
+    "listener_threads_joined_in_tests": true,
+    "service_drain_checked_in_integration_test": true,
+    "full_offline_suite": {
+      "run": 1417,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 2,
+      "seconds": 47.89
+    },
+    "new_actual_model_calls": 0,
+    "new_external_source_HTTP": 0,
+    "campaign_charged_CLI": 24,
+    "campaign_source_HTTP": 7,
+    "new_phase_budget_approval_received": false,
+    "persistent_server_left_running": false,
+    "browser_page_implemented": false,
+    "remote_Jeff_link_available": false,
+    "quality_gate_passed": false,
+    "Y_changed": false,
+    "CI_observation": {
+      "commit": "cb7d791c43fa40a5fefb34c2aa3e12ed8bd1b2da",
+      "connector_event": "push",
+      "returned_runs": 0,
+      "latest_CI_pass_verified": false,
+      "root_cause": "UNKNOWN"
+    },
+    "PR_observation": {
+      "private_PR": 2,
+      "state": "open",
+      "mergeable": true,
+      "merged": false
+    }
+  },
+  "job_browser_20261202": {
+    "status": "BROWSER_SYNTHETIC_SMOKE_PASSED",
+    "browser_version": "136.0.3240.76",
+    "script_sha256": "0bd9c39639bf65dca505ccb6f018caa6b3ca934c7c50a8bcdf6c35d29f30faa9",
+    "checks": [
+      "No research on page load",
+      "Explicit start and duplicate-start lock",
+      "Reload checks same job without redispatch",
+      "Report text escaped and unsafe URL not linked",
+      "Report JSON download",
+      "390px layout no horizontal overflow",
+      "Delayed old report cannot overwrite a newly started task",
+      "Cancel request waits for terminal status",
+      "Network loss reconnects same job without restart",
+      "Lost start receipt remains locked after reload",
+      "Unavailable session storage blocks research before submission"
+    ],
+    "page_errors": [],
+    "listener_thread_joined": true,
+    "actual_research_model_calls": 0,
+    "external_source_HTTP": 0,
+    "synthetic_submit_count": 5,
+    "asset_sha256": {
+      "job_browser.py": "8f803e13c0bcd2bf23af8ce37fd6262bd84b231c86003b2209810003da6b6828",
+      "job_http.py": "5e0856cbb971d517008612cd9848f3c71005100c40564765a4bf0aa4b75cd32c"
+    },
+    "screenshot_files": [
+      "desktop.png",
+      "mobile.png"
+    ],
+    "live_company_quality_verified": false,
+    "remote_hosting_ready": false,
+    "full_offline_suite": {
+      "run": 1418,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 2,
+      "seconds": 25.733
+    },
+    "HTTP_targeted_tests": 8,
+    "screenshots_sha256": {
+      "docs/workflow_automation_20261121/assets/browser_desktop_20261202.png": "560a73b115588af1ebd19097b879d3843e095d360c8d958f16fbfdd8c9b957b8",
+      "docs/workflow_automation_20261121/assets/browser_mobile_20261202.png": "a83146964dbcdabfce23b7a5727c48fe51e41b0afdb0a9d15114e2feb5242d2f"
+    },
+    "browser_screenshots_visually_inspected": true,
+    "prior_failure": "001 mobile overflow retained; fixed before later successful UI tests",
+    "phase_actual_model_calls": 0,
+    "phase_external_source_HTTP": 0,
+    "campaign_charged_CLI": 24,
+    "campaign_source_HTTP": 7,
+    "new_phase_budget_approval_received": false,
+    "persistent_browser_or_service_left_running": false,
+    "owner_startup_package_ready": false,
+    "quality_gate_passed": false,
+    "Y_changed": false
+  },
+  "local_browser_operator_candidate_20261202": {
+    "status": "OPERATOR_ENTRYPOINT_AND_LOCAL_CANDIDATE_VERIFIED_DEVELOPMENT_SCOPE",
+    "candidate_source_commit": "796115fb3a177f96dfa9d21d39f467e519406270",
+    "entrypoint_code_sha256": "f5f797722040438ec100d0de9a967d80cfe4a430d865ea87238956d10adbe9d0",
+    "builder_sha256": "54c9f633c3047238f0acc2b5648209b2fc0117f96d43ffc3ef83e5d36574d55d",
+    "targeted_tests": {
+      "HTTP": 9,
+      "operator_startup": 6,
+      "bundle_privacy_and_determinism": 3
+    },
+    "full_offline_suite": {
+      "run": 1428,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 2,
+      "seconds": 29.451
+    },
+    "browser_regression": {
+      "status": "BROWSER_SYNTHETIC_SMOKE_PASSED",
+      "browser_version": "136.0.3240.76",
+      "script_sha256": "0bd9c39639bf65dca505ccb6f018caa6b3ca934c7c50a8bcdf6c35d29f30faa9",
+      "checks": [
+        "No research on page load",
+        "Explicit start and duplicate-start lock",
+        "Reload checks same job without redispatch",
+        "Report text escaped and unsafe URL not linked",
+        "Report JSON download",
+        "390px layout no horizontal overflow",
+        "Delayed old report cannot overwrite a newly started task",
+        "Cancel request waits for terminal status",
+        "Network loss reconnects same job without restart",
+        "Lost start receipt remains locked after reload",
+        "Unavailable session storage blocks research before submission"
+      ],
+      "page_errors": [],
+      "listener_thread_joined": true,
+      "actual_research_model_calls": 0,
+      "external_source_HTTP": 0,
+      "synthetic_submit_count": 5,
+      "asset_sha256": {
+        "job_browser.py": "8f803e13c0bcd2bf23af8ce37fd6262bd84b231c86003b2209810003da6b6828",
+        "job_http.py": "4f9f6cf4ba302467b33f3c1100ee3821487fa2c1024dd32f45f6586f3ceb85f0"
+      },
+      "screenshot_files": [
+        "desktop.png",
+        "mobile.png"
+      ],
+      "live_company_quality_verified": false,
+      "remote_hosting_ready": false
+    },
+    "bundle_validation": "coordination/quality_20261130/local_browser_bundle_validation_20261202.json",
+    "campaign_charged_usage": {
+      "total_cli": 24,
+      "by_kind": {
+        "pair": 12,
+        "evaluator": 12,
+        "retrieval": 0
+      },
+      "http": 7,
+      "unfinished": [],
+      "violations": []
+    },
+    "new_actual_model_calls": 0,
+    "new_external_source_HTTP": 0,
+    "source_request_cap_unchanged": 8,
+    "evaluation_call_cap_unchanged": 48,
+    "new_phase_approval_received": false,
+    "live_provider_and_clean_second_machine_verified": false,
+    "remote_Jeff_link_ready": false,
+    "quality_gate_passed": false,
+    "Y_changed": false,
+    "resolved_failure": "Windows buffered body read waited3.012seconds despite socket close. Replaced body handling with absolute3second deadline, unbuffered bounded receive and owner stop signal; strict original<2second partial-body shutdown assertion passes.",
+    "verification_environment_failure": "Candidate byte-identical; initial isolated verification omitted SYSTEMROOT by a case-sensitive whitelist. Fixed verifier only; no product relaxation."
+  },
+  "fresh_phase_authorization_gate_20261202": {
+    "status": "PASSIVE_PROSPECTIVE_PHASE_GATE_VERIFIED_APPROVAL_STILL_MISSING",
+    "code_sha256": "43ef2cefffb7db7343a8cf7da7f3fc4aaa6ff3932e5c872e9e6ad991365367b8",
+    "tests_sha256": "e04c975e4df22b5889950c3aa2f8c797009059389e6807ce20b75ebb28bb8cf6",
+    "targeted_tests": 7,
+    "full_offline_suite": {
+      "run": 1435,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 2,
+      "seconds": 26.638
+    },
+    "real_pending_preflight": {
+      "status": "REAL_WORKTREE_APPROVAL_PREFLIGHT_REFUSED_WITHOUT_MUTATION",
+      "reason": "EXPLICIT_FRESH_PHASE_APPROVAL_REQUIRED",
+      "authorization_file_exists": false,
+      "real_authorization_created": false,
+      "ledger_sha256_unchanged": "5fde2ae6ac5fbc274af27f9041bdca3aceb26e5ad3f7e1f3355f44b48b6d0333",
+      "source_or_report_bodies_read": false,
+      "new_model_calls": 0,
+      "new_source_HTTP": 0,
+      "current_caps_unchanged": {
+        "CLI": 48,
+        "source_HTTP": 8
+      },
+      "quality_gate_passed": false
+    },
+    "synthetic_approval_only_in_temporary_test_directories": true,
+    "real_authorization_created": false,
+    "new_protocol_or_budget_activated": false,
+    "quality_gate_passed": false,
+    "limitations": [
+      "A local declaration cannot authenticate a user; actual chat consent and host approval remain necessary",
+      "Budget/scope preflight does not establish source/reference/candidate readiness",
+      "Original protocols and thresholds remain immutable; no review of legacy reports is authorized",
+      "Newer run progress still needs its latest saved bindings and no-rerun output guards before any resume"
+    ]
+  },
+  "delivery_decision_20261202": {
+    "primary": "MCP",
+    "secondary": "BROWSER_DEMONSTRATION_AND_DEBUGGING",
+    "jeff_host": "UNKNOWN",
+    "current_inference_provider": "LOCAL_CLAUDE_CLI",
+    "host_inference_verified": false,
+    "MCP_product_accepted": false,
+    "quality_gate_passed": false,
+    "decision_document": "docs/workflow_automation_20261121/MCP_DELIVERY_DECISION_20261202.md"
+  },
+  "mcp_adapter_development_20261202": {
+    "status": "OFFICIAL_SDK_SYNTHETIC_STDIO_VERIFIED",
+    "sdk_version": "2.3.0",
+    "targeted_tests": 7,
+    "targeted_sdk_tests_passed": true,
+    "base_python_full_suite": {
+      "run": 1440,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 5,
+      "seconds": 25.023
+    },
+    "skip_explanation": "Three optional SDK tests skipped in base Python; all three passed separately in isolated SDK environment. Two pre-existing skips retained.",
+    "actual_research_model_calls": 0,
+    "company_source_HTTP": 0,
+    "real_worker_disconnect_verified": true,
+    "jeff_host": "UNKNOWN",
+    "quality_gate_passed": false,
+    "evidence": "coordination/quality_20261130/MCP_ADAPTER_PROGRESS_20261202.md",
+    "real_worker_disconnect_scope": "Real ResearchJobService and cancellable executor, harmless sleeping Python transport child, patched authentication/engine body. Not a real Claude provider run.",
+    "remaining": "Target-host compatibility, clean install/package and live provider usability; quality acceptance remains separate.",
+    "offline_engine_report_over_MCP_verified": true,
+    "CI_transport_matrix": "Configured Ubuntu/Windows Python3.13 with SDK import/version assertion; remote results not yet verified."
+  },
+  "mcp_candidate_package_20261202": {
+    "status": "SAME_MACHINE_ISOLATED_MCP_PACKAGE_LISTING_VERIFIED",
+    "archive_sha256": "98171bcdff0ffdb71d5dc15bfbd8c3d20e0511c542f1f787c86ab222158aaf96",
+    "source_commit": "599d5f17f1ca7dbe5276f8c4d1819b1a761d42ab",
+    "manifested_files": 111,
+    "identity_count": 240,
+    "selectable": 239,
+    "held": 1,
+    "unapproved_start_stderr_only": true,
+    "site_packages_disabled": true,
+    "SDK_transport_in_extracted_package_verified": false,
+    "clean_second_machine_verified": false,
+    "research_model_calls": 0,
+    "company_source_HTTP": 0,
+    "quality_gate_passed": false,
+    "actual_rebuild_identical": true
+  },
+  "mcp_package_install_20261202": {
+    "status": "SAME_MACHINE_FRESH_VENV_PACKAGE_STDIO_VERIFIED",
+    "tool_count": 5,
+    "allowlist": [
+      "abel"
+    ],
+    "no_confirmed_start_dispatched": true,
+    "no_job_status_files": true,
+    "packaged_module_origin_verified": true,
+    "server_exit_code": 0,
+    "actual_research_model_calls": 0,
+    "company_source_HTTP": 0,
+    "CLI_executable_used": "Python placeholder; no confirmed submit/auth invocation",
+    "real_provider_auth_verified": false,
+    "second_machine_verified": false,
+    "quality_gate_passed": false
+  },
+  "commercial_unknowns_fix_20261203": {
+    "status": "DEVELOPMENT_PROMPT_REPAIR_OFFLINE_VERIFIED_NOT_SEMANTIC_RETEST",
+    "prompt_version": "agent-roles-v0.7-commercial-unknowns",
+    "evidence": "coordination/quality_20261130/commercial_unknowns_diagnosis_20261202.json",
+    "full_suite": {
+      "run": 1445,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 7,
+      "seconds": 32.759,
+      "execution_environment": "existing approved local environment"
+    },
+    "quality_gate_passed": false,
+    "existing_MCP_archive_is_older_snapshot": true
+  },
+  "typed_audit_development_20261203": {
+    "status": "TYPED_REPORT_AUDIT_INTEGRATED_OFFLINE_TESTED",
+    "source_sha256": {
+      "src/closed_loop/typed_review_audit.py": "da6fe04f2b47bcc2a72b8c2da42a3372e854945aafdbb9d3e4d50b988e3132fc",
+      "src/closed_loop/saved_analysis_review.py": "26da33506afb4ee2d65eaa0756a78d877f99440f33198290c1c9c593c7566a02",
+      "tests/test_typed_review_audit.py": "82e320b954113d9b538d83d7e4ab2379bc00e19985a9d231f3928a92febf42db",
+      "tests/test_saved_analysis_review.py": "994380ed243675ae43c99313804650cb60fb827a422debc1c7590f0712624007"
+    },
+    "targeted_tests": {
+      "audit": 5,
+      "saved_review": 14
+    },
+    "checks": [
+      "audit binds exact review including supplied labels and verdicts",
+      "every span audited exactly once in order",
+      "disputed or unresolved classifications suppress conditional support rate",
+      "review application remains offline and does not release a decision",
+      "different reviewer identifiers are not authenticated independence"
+    ],
+    "actual_model_classification_performed": false,
+    "semantic_audit_performed": false,
+    "full_suite_rerun": false,
+    "new_model_calls": 0,
+    "new_source_HTTP": 0,
+    "quality_gate_passed": false
+  },
+  "remote_mcp_CI_20261203": {
+    "status": "REMOTE_ENGINEERING_CI_VERIFIED_NOT_ANALYSIS_ACCEPTANCE",
+    "source_commit": "cde4df35eb0d81215a9f63d9d68ee71e8a13ad28",
+    "repository": "YueYu-Rose/4511-industry-project",
+    "run_id": 47041367679,
+    "event": "push",
+    "run_url": "https://github.com/YueYu-Rose/4511-industry-project/actions/runs/47041367679",
+    "status_observed": "completed",
+    "conclusion": "success",
+    "jobs": [
+      {
+        "id": 144030229655,
+        "name": "MCP transport (ubuntu-latest)",
+        "conclusion": "success",
+        "targeted_tests": 7,
+        "test_seconds": 1.972,
+        "log_verified": true
+      },
+      {
+        "id": 144030229856,
+        "name": "MCP transport (windows-latest)",
+        "conclusion": "success",
+        "targeted_tests": 7,
+        "test_seconds": 2.396,
+        "log_verified": true
+      },
+      {
+        "id": 144030229938,
+        "name": "readiness",
+        "conclusion": "success",
+        "steps_verified": [
+          "fixed offline pipeline",
+          "completed-run resume skips dispatch",
+          "integrated research with injected I/O"
+        ]
+      }
+    ],
+    "query_correction": "Previous short-SHA queries returning no runs did not establish absence. Full head SHA returned push and PR runs. No workflow setting change or manual rerun was needed.",
+    "scope": "Hosted CI installs official SDK and exercises synthetic MCP transport, real service cleanup and offline engine report. No live Claude provider, Jeff host, full outcome classifier or company quality claim.",
+    "quality_gate_passed": false,
+    "live_provider_verified": false,
+    "new_research_model_calls": 0
+  },
+  "fresh_retest_v6_20261203": {
+    "status": "FRESH_RETEST_EXECUTED_QUALITY_GATE_NOT_PASSED",
+    "protocol_id": "QUALITY-FRESH-RETEST-20261203-006",
+    "protocol_sha256": "1f0668cd1b4038fc4c8e040bab104a93095db6784e3d3daf7d295b3500074e62",
+    "new_cases_kept": [
+      "marr-labs",
+      "drymerge"
+    ],
+    "source_attempts": [
+      {
+        "company_ref": "marr-labs",
+        "original_url": "https://www.marrlabs.com/",
+        "status": "SOURCE_UNAVAILABLE_OR_REJECTED",
+        "source_count": 0,
+        "actual_http": 1
+      },
+      {
+        "company_ref": "marr-labs",
+        "original_url": "https://www.ycombinator.com/companies/marr-labs",
+        "status": "HISTORICAL_SOURCE_ADMITTED",
+        "source_count": 1,
+        "actual_http": 2,
+        "fact_id": "1b99f83338732852cc3584249db63f3ffea6bbc1fcbab77031a3d35ba7d699ad",
+        "context_sha256": "5a62b81072b5f77dbb346f48238ca068eb9927c7c280b8427bff400c35d7a11d"
+      },
+      {
+        "company_ref": "drymerge",
+        "original_url": "https://www.drymerge.com",
+        "status": "SOURCE_UNAVAILABLE_OR_REJECTED",
+        "source_count": 0,
+        "actual_http": 1
+      },
+      {
+        "company_ref": "drymerge",
+        "original_url": "https://www.ycombinator.com/companies/drymerge",
+        "status": "SOURCE_UNAVAILABLE_OR_REJECTED",
+        "source_count": 0,
+        "actual_http": 2
+      }
+    ],
+    "reference": {
+      "case": "marr-labs",
+      "status": "AI_PUBLIC_SOURCE_REFERENCE_CROSSCHECKED",
+      "answerability": {
+        "ANSWERABLE": 2,
+        "PARTIAL": 2,
+        "UNANSWERABLE": 1
+      },
+      "audit_verdicts": {
+        "ACCEPT": 5,
+        "REJECT": 0,
+        "UNRESOLVED": 0
+      },
+      "sufficient_source": false,
+      "required_full_questions": 3
+    },
+    "paired_cases": [
+      {
+        "case": "marr-labs",
+        "protocol_sha256": "1f0668cd1b4038fc4c8e040bab104a93095db6784e3d3daf7d295b3500074e62",
+        "binding_sha256": "ef217098dd5e57855ef1f18351f184984a9625620555992071ccf180719221cf",
+        "reference_answers_in_report_inputs": false,
+        "source_count": 1,
+        "source_HTTP": 0,
+        "quality_gate_passed": false,
+        "human_truth_verified": false,
+        "retries": false,
+        "status": "PAIRED_EXECUTION_RECORDED_NOT_A_QUALITY_RESULT",
+        "arm_statuses": [
+          {
+            "arm": "single_analyst",
+            "status": "EXECUTED_REVIEW_PENDING"
+          },
+          {
+            "arm": "committee",
+            "status": "EXECUTED_REVIEW_PENDING"
+          }
+        ],
+        "same_evidence": true,
+        "actual_outer_CLI": 12,
+        "ledger_status": "COMPLETED",
+        "seconds": 156.326,
+        "charged_usage": {
+          "total_cli": 38,
+          "by_kind": {
+            "pair": 24,
+            "evaluator": 14,
+            "retrieval": 0
+          },
+          "http": 13,
+          "unfinished": [],
+          "violations": []
+        }
+      },
+      {
+        "case": "drymerge",
+        "protocol_sha256": "1f0668cd1b4038fc4c8e040bab104a93095db6784e3d3daf7d295b3500074e62",
+        "binding_sha256": "ef217098dd5e57855ef1f18351f184984a9625620555992071ccf180719221cf",
+        "reference_answers_in_report_inputs": false,
+        "source_count": 0,
+        "source_HTTP": 0,
+        "quality_gate_passed": false,
+        "human_truth_verified": false,
+        "retries": false,
+        "status": "PAIRED_EXECUTION_RECORDED_NOT_A_QUALITY_RESULT",
+        "arm_statuses": [
+          {
+            "arm": "committee",
+            "status": "EXECUTED_REVIEW_PENDING"
+          },
+          {
+            "arm": "single_analyst",
+            "status": "EXECUTED_REVIEW_PENDING"
+          }
+        ],
+        "same_evidence": true,
+        "actual_outer_CLI": 0,
+        "ledger_status": "COMPLETED",
+        "seconds": 0.056,
+        "charged_usage": {
+          "total_cli": 38,
+          "by_kind": {
+            "pair": 24,
+            "evaluator": 14,
+            "retrieval": 0
+          },
+          "http": 13,
+          "unfinished": [],
+          "violations": []
+        }
+      }
+    ],
+    "report_review": [
+      {
+        "arm": "single_analyst",
+        "case": "marr-labs",
+        "protocol_sha256": "1f0668cd1b4038fc4c8e040bab104a93095db6784e3d3daf7d295b3500074e62",
+        "packet_sha256": "01df8510064838efe0e3be8365b7f53efad326ff6803d7749ea1eec285c97552",
+        "source_HTTP": 0,
+        "quality_gate_passed": false,
+        "human_truth_verified": false,
+        "private_code_or_Y_sent": false,
+        "legacy_report_sent": false,
+        "status": "FRESH_REPORT_REVIEW_FAILED_NO_RETRY",
+        "error_type": "BudgetStopped",
+        "actual_outer_CLI": 0,
+        "ledger_status": "FAILED",
+        "seconds": 0.003,
+        "charged_usage": {
+          "total_cli": 40,
+          "by_kind": {
+            "pair": 24,
+            "evaluator": 16,
+            "retrieval": 0
+          },
+          "http": 13,
+          "unfinished": [],
+          "violations": []
+        }
+      },
+      {
+        "arm": "committee",
+        "case": "marr-labs",
+        "protocol_sha256": "1f0668cd1b4038fc4c8e040bab104a93095db6784e3d3daf7d295b3500074e62",
+        "packet_sha256": "7b26107f3b76d5068b41acfee31eaa136066c7212ddbc912e511c80b0f030934",
+        "source_HTTP": 0,
+        "quality_gate_passed": false,
+        "human_truth_verified": false,
+        "private_code_or_Y_sent": false,
+        "legacy_report_sent": false,
+        "status": "FRESH_REPORT_REVIEW_FAILED_NO_RETRY",
+        "error_type": "BudgetStopped",
+        "actual_outer_CLI": 1,
+        "ledger_status": "FAILED",
+        "seconds": 60.618,
+        "charged_usage": {
+          "total_cli": 42,
+          "by_kind": {
+            "pair": 24,
+            "evaluator": 18,
+            "retrieval": 0
+          },
+          "http": 13,
+          "unfinished": [],
+          "violations": []
+        }
+      }
+    ],
+    "critical_diagnostics": [
+      {
+        "case": "marr-labs",
+        "arm": "single_analyst",
+        "diagnostic_only": true,
+        "full_atomic_support_assessment": false,
+        "quality_gate_passed": false,
+        "source_HTTP": 0,
+        "accepted_critical_findings": 0,
+        "disputed_critical_findings": 0,
+        "no_issue_is_not_a_quality_pass": true,
+        "status": "CRITICAL_DIAGNOSTIC_COMPLETED",
+        "scan_status": "NO_CRITICAL_ISSUE_IDENTIFIED",
+        "scan_findings": 0,
+        "actual_outer_CLI": 1,
+        "seconds": 10.33,
+        "charged_usage": {
+          "total_cli": 43,
+          "by_kind": {
+            "pair": 24,
+            "evaluator": 19,
+            "retrieval": 0
+          },
+          "http": 13,
+          "unfinished": [],
+          "violations": []
+        }
+      },
+      {
+        "case": "marr-labs",
+        "arm": "committee",
+        "diagnostic_only": true,
+        "full_atomic_support_assessment": false,
+        "quality_gate_passed": false,
+        "source_HTTP": 0,
+        "accepted_critical_findings": 0,
+        "disputed_critical_findings": 0,
+        "no_issue_is_not_a_quality_pass": true,
+        "status": "CRITICAL_DIAGNOSTIC_COMPLETED",
+        "scan_status": "NO_CRITICAL_ISSUE_IDENTIFIED",
+        "scan_findings": 0,
+        "actual_outer_CLI": 1,
+        "seconds": 13.433,
+        "charged_usage": {
+          "total_cli": 44,
+          "by_kind": {
+            "pair": 24,
+            "evaluator": 20,
+            "retrieval": 0
+          },
+          "http": 13,
+          "unfinished": [],
+          "violations": []
+        }
+      }
+    ],
+    "per_arm_usage": [
+      {
+        "arm": "single_analyst",
+        "calls": 1,
+        "seconds": 11.5,
+        "proposal": "MORE_DILIGENCE"
+      },
+      {
+        "arm": "committee",
+        "calls": 11,
+        "seconds": 144.773,
+        "proposal": "MORE_DILIGENCE"
+      }
+    ],
+    "metrics": {
+      "full_factual_support_rate": null,
+      "question_coverage_rate": null,
+      "current_whole_workflow_accuracy": null,
+      "outcome_prediction_confusion_matrix": null,
+      "retrieval_recall": null,
+      "baseline_superiority_established": false,
+      "critical_scan_negative_does_not_certify_full_report": true
+    },
+    "failure_explanations": [
+      "Baseline typed review: unsupported typing.Optional schema before provider dispatch;0 actual calls,2 reserved charged. Failure preserved, no retry.",
+      "Committee typed review: one provider call timed out at60seconds;2 reserved charged. Failure preserved, no retry.",
+      "Marr Labs reference has2full/2partial/1unanswerable questions, below unchanged3full sufficiency criterion.",
+      "DryMerge has no admitted source after visible and existing captured-payload gates; no substitute case."
+    ],
+    "repairs": {
+      "shared_schema_Optional_Union_compatibility": "fixed after sealed runs;49 targeted and1455 offline tests pass, no semantic retest",
+      "full_offline_suite": {
+        "run": 1455,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 7,
+        "seconds": 23.817
+      }
+    },
+    "usage": {
+      "cumulative_charged": {
+        "total_cli": 44,
+        "by_kind": {
+          "pair": 24,
+          "evaluator": 20,
+          "retrieval": 0
+        },
+        "http": 13,
+        "unfinished": [],
+        "violations": []
+      },
+      "recorded_actual_cli": 39,
+      "new_actual_cli": 17,
+      "new_charged_cli": 20,
+      "new_source_HTTP": 6,
+      "caps": {
+        "CLI": 72,
+        "source_HTTP": 20
+      },
+      "paid_API_created": false
+    },
+    "source_core_mutated_during_evaluation": false,
+    "post_evaluation_core_repair_requires_new_candidate": true,
+    "no_sealed_reruns": true,
+    "Y_changed": false,
+    "training_run": false,
+    "quality_gate_passed": false,
+    "Jeff_trial_acceptance_passed": false
+  },
+  "current_code_commit_before_handoff": "ae30a08c05369b09972401cce1930908a348ed88",
+  "public_nli_current_20261203": {
+    "v7": {
+      "correct": 6,
+      "total": 8,
+      "scope": "Public binary NLI only"
+    },
+    "v8": {
+      "status": "COMPLETE",
+      "expected": 16,
+      "graded": 16,
+      "missing_case_ids": [],
+      "correct": 12,
+      "accuracy": 0.75,
+      "correct_over_all_expected": 0.75,
+      "confusion": {
+        "true_supported": 6,
+        "false_supported": 2,
+        "true_not_supported": 6,
+        "false_not_supported": 2
+      },
+      "by_source": {
+        "12236": {
+          "expected": 4,
+          "graded": 4,
+          "correct": 3
+        },
+        "15539": {
+          "expected": 4,
+          "graded": 4,
+          "correct": 1
+        },
+        "15373": {
+          "expected": 4,
+          "graded": 4,
+          "correct": 4
+        },
+        "15498": {
+          "expected": 4,
+          "graded": 4,
+          "correct": 4
+        }
+      },
+      "quality_gate_passed": false,
+      "scope": "Balanced public binary whole-response NLI only; not startup analysis accuracy",
+      "source_protocol": "QUALITY-PUBLIC-NLI-CAUSAL-20261203-008",
+      "source_count": 4,
+      "balance": "8supported/8not-supported human labels",
+      "version_bound": true,
+      "causal_scope_overlay": true,
+      "old_samples_not_replayed": true,
+      "company_analysis_accuracy": null,
+      "atomic_decomposition_accuracy": null,
+      "four_class_reliability": null,
+      "company_quality_gate_passed": false,
+      "new_actual_model_calls": 4,
+      "new_HTTP": 0,
+      "not_pooled_with_old_versions": true
+    },
+    "not_pooled": true,
+    "E07_passed": false
+  },
+  "local_HHEM_20261203": {
+    "evidence": "coordination/quality_20261130/local_hhem_result_20261203.json",
+    "fresh_correct": 15,
+    "fresh_total": 16,
+    "exposed_development_correct": 12,
+    "exposed_development_total": 16,
+    "new_Claude_calls": 0,
+    "new_company_HTTP": 0,
+    "local_pairs": 32,
+    "elapsed_seconds": 22.441,
+    "default_engine_integration": false,
+    "four_class_reliability": null,
+    "company_accuracy": null,
+    "quality_gate_passed": false
+  },
+  "mcp_restart_and_setup_20261203": {
+    "evidence": "coordination/quality_20261130/mcp_generated_configuration_validation_20261203.json",
+    "SDK_tests_passed": 8,
+    "session_parent_tests_passed": 3,
+    "config_generator_tests_passed": 2,
+    "two_actual_configuration_connections": true,
+    "new_research_jobs": 0,
+    "Jeff_host_verified": false,
+    "quality_gate_passed": false
+  },
+  "remote_mcp_CI_latest_20261203": {
+    "source_commit": "ae30a08c05369b09972401cce1930908a348ed88",
+    "run_id": 47180322987,
+    "conclusion": "success",
+    "jobs": {
+      "readiness": 144517446536,
+      "Windows_MCP": 144517446011,
+      "Ubuntu_MCP": 144517446419,
+      "Windows_package_stdio": 144517446438,
+      "Ubuntu_package_stdio": 144517446590
+    },
+    "scope": "Full offline readiness and independently extracted real-stdio seven-scenario matrix including observed owned-child exit on EOF; no analytical quality or live AI-host model claim",
+    "quality_gate_passed": false
+  },
+  "archive_exact_anchor_diagnosis_20261203": {
+    "evidence": "coordination/quality_20261130/archive_exact_anchor_diagnosis_20261203.json",
+    "default_policy_preserved": true,
+    "index_leads_not_admitted_sources": 2,
+    "new_HTTP": 0
+  },
+  "mcp_candidate003_validation_20261203": {
+    "status": "ISOLATED_MCP_PACKAGE_COMPATIBILITY_PASSED",
+    "archive_sha256": "2333ac5c538acaf11f1a8e956e8b46d4406bce95de6252b567f25340a8f6867f",
+    "source_commit": "e59d0b86d87b26a63c6ef42878c3fde9e2d237d9",
+    "payload_files": 115,
+    "runtime_files": 111,
+    "identity_rows": 240,
+    "selectable": 239,
+    "held": 1,
+    "module_origin_verified": true,
+    "model_calls": 0,
+    "company_HTTP": 0,
+    "quality_gate_passed": false,
+    "two_real_packaged_stdio_connections": true,
+    "unconfirmed_start_rejected": true,
+    "actual_research_jobs": 0,
+    "same_machine_only": true,
+    "Jeff_actual_host_verified": false,
+    "superseded_for_new_operator_cap_options": true
+  },
+  "mcp_operator_budget_controls_20261203": {
+    "status": "ISOLATED_PACKAGE_COMPATIBILITY_VERIFIED",
+    "defaults_unchanged": true,
+    "maximums": {
+      "outer_CLI_per_job": 24,
+      "search_reservations_per_job": 12,
+      "seconds_per_job": 480
+    },
+    "tool_caller_can_change": false,
+    "cumulative_daily_budget": false
+  },
+  "drymerge_heading_repair_20261203": {
+    "source_replay": "coordination/quality_20261130/drymerge_heading_development_result_20261203.json",
+    "development_reference": "coordination/quality_20261130/drymerge_development_reference_result_20261203.json",
+    "source_recovered_development_only": true,
+    "full_answerable_questions": 1,
+    "old_failed_source_result_preserved": true,
+    "quality_gate_passed": false
+  },
+  "dated_reference_context_preparation_20261203": {
+    "evidence": "coordination/quality_20261130/dated_reference_preparation_20261203.json",
+    "input_boundary_tests": 3,
+    "model_evaluation_run": false,
+    "old_answers_relabelled": false
+  },
+  "candidate_bundle_manifest_is_version_authority": true,
+  "mcp_candidate005_validation_20261203": {
+    "status": "ISOLATED_MCP_CANDIDATE005_COMPATIBILITY_PASSED",
+    "source_commit": "ebdb8ad1d011d5ee381f55ec2bc7906e40dc417b",
+    "archive_sha256": "431067a342a019b31d6fe891e9a579f7df88282ec1ef0df85758f1dbfe8e7d94",
+    "archive_bytes": 290166,
+    "payload_files": 116,
+    "identity_rows": 240,
+    "all_payload_hashes_verified": true,
+    "module_origin_verified": true,
+    "two_real_stdio_connections": true,
+    "operator_caps_in_config": {
+      "model_calls": 6,
+      "search_reservations": 2,
+      "seconds": 120
+    },
+    "unconfirmed_start_rejected": true,
+    "actual_research_jobs": 0,
+    "model_calls": 0,
+    "source_HTTP": 0,
+    "same_machine": true,
+    "Jeff_actual_host_verified": false,
+    "quality_gate_passed": false
+  },
+  "mcp_real_client_health_20261203": {
+    "status": "REAL_CLAUDE_CODE_MCP_HOST_HEALTH_CHECK_PASSED",
+    "host_version": "2.1.198 (Claude Code)",
+    "source_commit": "ebdb8ad1d011d5ee381f55ec2bc7906e40dc417b",
+    "isolated_configuration_entry_verified": true,
+    "no_credentials_copied": true,
+    "real_user_configuration_edited": false,
+    "host_setup_commands": 4,
+    "health_checks": [
+      {
+        "step": "list1",
+        "returncode": 0,
+        "seconds": 1.429
+      },
+      {
+        "step": "list2",
+        "returncode": 0,
+        "seconds": 1.409
+      }
+    ],
+    "two_fresh_sessions": true,
+    "owner_lock_released": true,
+    "actual_research_jobs": 0,
+    "model_inference_calls": 0,
+    "company_source_HTTP": 0,
+    "interactive_agent_tool_invocation_verified": false,
+    "Jeff_actual_host_verified": false,
+    "quality_gate_passed": false,
+    "harness_note": "Initial setup already succeeded; its output omitted a path, so the harness stopped. Confirmed exact config in the isolated file, then continued with the two as-yet-unexecuted health checks. Setup was not repeated."
+  },
+  "complete_review_candidate_20261203": {
+    "status": "OFFLINE_INPUTS_VERIFIED_SEMANTICS_NOT_EXECUTED",
+    "evidence": [
+      "coordination/quality_20261130/COMPLETE_REVIEW_CANDIDATE_20261203.md",
+      "coordination/quality_20261130/compact_review_preparation_20261203.json",
+      "coordination/quality_20261130/compact_review_validation_20261203.json"
+    ],
+    "full_suite_run": 1516,
+    "full_suite_skipped": 8,
+    "separate_sdk_passed": 8,
+    "model_calls": 0,
+    "source_HTTP": 0,
+    "default_baseline_profile": "legacy-v1",
+    "candidate_baseline_profile": "source-specific-candidate-v1",
+    "dated_reference_executed": false,
+    "whole_workflow_accuracy": null,
+    "quality_gate_passed": false,
+    "source_commit": "0934b2ff5a925cf5e53083daa3254f00377d3cae"
+  },
+  "next_execution_readiness_20261203": {
+    "status": "PASSIVE_READINESS_BLOCKED_NO_DISPATCH",
+    "candidate_commit": "0934b2ff5a925cf5e53083daa3254f00377d3cae",
+    "ledger_sha256": "5ed0f3f61b7cbe7811a8b1eb1b5dbf031421a8e938e655bdeda4cb0e8e19fdec",
+    "ledger_bytes": 8847,
+    "charged_usage": {
+      "total_cli": 52,
+      "by_kind": {
+        "pair": 24,
+        "evaluator": 28,
+        "retrieval": 0
+      },
+      "http": 13,
+      "unfinished": [],
+      "violations": []
+    },
+    "recorded_actual_cli": 47,
+    "ready_problems": [],
+    "remaining_evaluator_allocation": 0,
+    "blockers": [
+      "EVALUATOR_ALLOCATION_EXHAUSTED",
+      "DATED_REAL_REFERENCE_NOT_EXECUTED",
+      "COMPLETE_REPORT_CLASSIFIER_AND_AUDITOR_SEMANTICS_UNVERIFIED",
+      "NO_SUFFICIENT_UNEXPOSED_SOURCE_REFERENCE_CASE",
+      "DOMAIN_SPECIFIC_FOUR_CLASS_CALIBRATION_INCOMPLETE"
+    ],
+    "next_executable_without_new_model_budget": [
+      "Preserve current inputs and CI evidence",
+      "Prepare a prospective allocation decision without modifying the frozen protocol",
+      "Prepare source-only sufficient unexposed-case plan before a separate approved run"
+    ],
+    "forbidden_shortcuts": [
+      "Do not classify evaluator calls as pair calls",
+      "Do not reset failed reservations",
+      "Do not relabel exposed development cases as cold tests",
+      "Do not infer quality from MCP connection or regression count"
+    ],
+    "source_HTTP_this_block": 0,
+    "model_calls_this_block": 0,
+    "quality_gate_passed": false,
+    "current_execution_freeze": "coordination/quality_20261130/marr_complete_review_execution_freeze_v3_20261203.json"
+  },
+  "previous_offline_validation_before_compact_review": {
+    "date": "2026-12-03",
+    "suite": "full unittest discovery in base Python; optional SDK separately exercised",
+    "run": 1475,
+    "seconds": 24.007,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 8,
+    "SDK_tests": 8,
+    "quality_accuracy_inferred": false,
+    "raw_log_sha256": "93496dcc079e778623ad81ec841f711a868e0c6335b5f21aac5889f0725d3e0e",
+    "SDK_seconds": 4.94
+  },
+  "previous_remote_CI_before_compact_review": {
+    "source_commit": "ebdb8ad1d011d5ee381f55ec2bc7906e40dc417b",
+    "run_id": 47109999889,
+    "conclusion": "success",
+    "jobs": {
+      "readiness": 144265903956,
+      "Windows_MCP": 144265904374,
+      "Ubuntu_MCP": 144265904493
+    },
+    "scope": "Offline pipeline plus official SDK transport/session/config tests; not the complete local1475 suite or model quality",
+    "quality_gate_passed": false
+  },
+  "marr_complete_review_reallocation_proposal_20261203": {
+    "status": "AWAITING_EXPLICIT_ALLOCATION_DECISION_NOT_AUTHORIZED",
+    "proposal": "coordination/quality_20261130/marr_complete_review_allocation_proposal_20261203.json",
+    "proposal_sha256": "3a6b56baff19126e199a9d0a1c067061ab74d3fe870371f6d8e062e364b4bd2d",
+    "preflight": "coordination/quality_20261130/marr_complete_review_reallocation_preflight_20261203.json",
+    "maximum_new_calls": 6,
+    "new_source_HTTP": 0,
+    "total_cap_unchanged": 72,
+    "source_cap_unchanged": 20,
+    "quality_gate_passed": false
+  },
+  "marr_complete_review_execution_tooling_20261203": {
+    "status": "EXECUTION_TOOLING_VERIFIED_ALLOCATION_APPROVAL_PENDING",
+    "freeze_path": "coordination/quality_20261130/marr_complete_review_execution_freeze_20261203.json",
+    "freeze_sha256": "991ca411cc7daf97aa11c3bb94165ccc3d8fe59fcf77dcb4304e3b678935576e",
+    "runtime_source_files_bound": 115,
+    "offline_tests": {
+      "run": 1528,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 8,
+      "seconds": 26.09,
+      "log": "results/scratch/workflow_20261130/full_suite_20261203_development_execution.log",
+      "sha256": "c9dbf800c9a01ba80e0d677b99d20afaee81fed9515a970ba1c6e7c394c082df"
+    },
+    "targeted_execution_tests": 5,
+    "targeted_authorization_tests": 7,
+    "fixture_annotations_are_not_quality_labels": true,
+    "actual_production_no_approval_probe": {
+      "exit_code": 1,
+      "response": {
+        "status": "REALLOCATION_PREFLIGHT_REJECTED_NO_MODEL_CONSTRUCTED",
+        "model_calls": 0,
+        "source_HTTP": 0
+      }
+    },
+    "original_ledger_unchanged": true,
+    "ledger_sha256": "5ed0f3f61b7cbe7811a8b1eb1b5dbf031421a8e938e655bdeda4cb0e8e19fdec",
+    "usage": {
+      "total_cli": 52,
+      "by_kind": {
+        "pair": 24,
+        "evaluator": 28,
+        "retrieval": 0
+      },
+      "http": 13,
+      "unfinished": [],
+      "violations": []
+    },
+    "new_model_calls": 0,
+    "new_source_HTTP": 0,
+    "authorization_file_created": false,
+    "semantic_diagnostic_executed": false,
+    "whole_workflow_accuracy": null,
+    "quality_gate_passed": false
+  },
+  "previous_offline_validation_before_execution_tooling": {
+    "date": "2026-12-03",
+    "suite": "Full offline unittest discovery; optional SDK separately exercised",
+    "run": 1516,
+    "seconds": 26.163,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 8,
+    "SDK_tests": 8,
+    "SDK_seconds": 5.004,
+    "raw_log_sha256": "c905e5e4ce07f06a87cd1150a3a54654d3eadf2df3ca16cca4946f9a1006b144",
+    "quality_accuracy_inferred": false
+  },
+  "marr_complete_review_execution_tooling_v2_20261203": {
+    "status": "EXECUTION_TOOLING_VERIFIED_ALLOCATION_APPROVAL_PENDING",
+    "freeze_path": "coordination/quality_20261130/marr_complete_review_execution_freeze_v2_20261203.json",
+    "freeze_sha256": "6db4f716366162a8adb13577feab52fc6a303ebe0e68ecf0e2d1b9a0181c7834",
+    "runtime_source_files_bound": 115,
+    "offline_tests": {
+      "run": 1529,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 8,
+      "seconds": 26.404,
+      "log": "results/scratch/workflow_20261130/full_suite_20261203_development_execution_v2.log",
+      "sha256": "31516a4fb77ac859d293e55373891e887be09dc02f7487bb506e625e6e2cf074"
+    },
+    "targeted_execution_tests": 6,
+    "targeted_authorization_tests": 7,
+    "fixture_annotations_are_not_quality_labels": true,
+    "actual_production_no_approval_probe": {
+      "exit_code": 1,
+      "response": {
+        "status": "REALLOCATION_PREFLIGHT_REJECTED_NO_MODEL_CONSTRUCTED",
+        "model_calls": 0,
+        "source_HTTP": 0
+      }
+    },
+    "original_ledger_unchanged": true,
+    "ledger_sha256": "5ed0f3f61b7cbe7811a8b1eb1b5dbf031421a8e938e655bdeda4cb0e8e19fdec",
+    "usage": {
+      "total_cli": 52,
+      "by_kind": {
+        "pair": 24,
+        "evaluator": 28,
+        "retrieval": 0
+      },
+      "http": 13,
+      "unfinished": [],
+      "violations": []
+    },
+    "new_model_calls": 0,
+    "new_source_HTTP": 0,
+    "authorization_file_created": false,
+    "semantic_diagnostic_executed": false,
+    "whole_workflow_accuracy": null,
+    "quality_gate_passed": false,
+    "supersedes": "coordination/quality_20261130/marr_complete_review_execution_tooling_validation_20261203.json",
+    "interruption_recorded_as_aborted_and_propagated": true,
+    "old_freeze_and_results_preserved": true,
+    "remote_ci": {
+      "source_commit": "ba3af7bfeed5c3ab2218c09c5ceb6d1fdecddf04",
+      "run_id": 47160299685,
+      "conclusion": "success",
+      "jobs": {
+        "readiness": 144445576762,
+        "Windows_MCP": 144445576104,
+        "Ubuntu_MCP": 144445576691
+      },
+      "scope": "Offline readiness/runtime regression and official SDK transport; no semantic quality result",
+      "quality_gate_passed": false
+    }
+  },
+  "previous_offline_validation_before_execution_interrupt_fix": {
+    "date": "2026-12-03",
+    "suite": "Full offline unittest discovery",
+    "run": 1528,
+    "seconds": 26.09,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 8,
+    "raw_log_sha256": "c9dbf800c9a01ba80e0d677b99d20afaee81fed9515a970ba1c6e7c394c082df",
+    "quality_accuracy_inferred": false,
+    "optional_SDK_last_separate_verification": "coordination/quality_20261130/compact_review_validation_20261203.json"
+  },
+  "execution_block_20261203": {
+    "status": "BLOCKED_PENDING_EXPLICIT_EVALUATOR_REALLOCATION_DECISION",
+    "objective_complete": false,
+    "condition": "Frozen evaluator category28/28; no bound six-call approval received or recorded.",
+    "observations": [
+      "699bbfe: allocation exhausted and full semantic evaluation remains open",
+      "1f381a5: real frozen ledger copy refuses a new evaluator reservation",
+      "ba3af7b: source-bound execution tooling and interruption handling now verified; real entrypoint still rejects missing consent"
+    ],
+    "current_usage": {
+      "total_cli": 52,
+      "by_kind": {
+        "pair": 24,
+        "evaluator": 28,
+        "retrieval": 0
+      },
+      "http": 13,
+      "unfinished": [],
+      "violations": []
+    },
+    "executable_preparation_completed": [
+      "Source-first dated reference prompts and source bindings",
+      "Full two-report classification and five-question audit tooling",
+      "Narrow consent/input/code/ledger gate",
+      "Single-use bounded runner, failure/cancellation accounting and regression",
+      "Candidate freeze and handover"
+    ],
+    "still_unproven": [
+      "Dated reference semantic quality and sufficiency",
+      "Complete report factual support and coverage",
+      "Company-specific evaluator calibration",
+      "Independent unexposed retest",
+      "Jeff actual host and research trial acceptance"
+    ],
+    "new_model_calls": 0,
+    "new_source_HTTP": 0,
+    "real_approval_file_exists": false,
+    "live_model_process_started": false,
+    "next_step": "A real decision on the already asked six-call reallocation, then record its exact scope and run only the new development unit. Generic continuation is not consent.",
+    "goal_not_complete": true,
+    "other_progress": "Independent clean-machine package controlled-task validation progressed without models; actual evaluator allocation decision still pending.",
+    "scope": "Real-model semantic evaluation only; user reactivated full goal and zero-model product-validation work progressed."
+  },
+  "complete_delivery_contract_20261203": {
+    "status": "USER_CONFIRMED_DELIVERY_ORDER_REQUIREMENT_NOT_COMPLETION",
+    "evidence": "docs/workflow_automation_20261121/COMPLETE_DELIVERY_CONTRACT_20261203.md",
+    "user_quote": "我需要全部东西处理好，然后直接交付给他就行，具体使用后的优化是jeff使用后要调整的内容",
+    "before_delivery": [
+      "Internal quality acceptance",
+      "Final-package end-to-end research",
+      "Clean second-machine controlled installation",
+      "Failure and lifecycle acceptance",
+      "First-use walkthrough",
+      "Versioned complete handoff"
+    ],
+    "after_delivery": [
+      "Jeff usage feedback",
+      "Requested adaptation and optimization"
+    ],
+    "Jeff_preference_question_is_prerequisite": false,
+    "quality_gate_passed": false,
+    "allocation_approval_inferred": false
+  },
+  "delivery_phases": {
+    "before_delivery": [
+      "C01",
+      "C02",
+      "C03",
+      "C04",
+      "D01",
+      "D02",
+      "D03",
+      "D04",
+      "D05",
+      "D06",
+      "E01",
+      "E02",
+      "E03",
+      "E04",
+      "E05",
+      "E06",
+      "E07",
+      "E08",
+      "E09",
+      "E10",
+      "E11",
+      "G01",
+      "G02",
+      "F01"
+    ],
+    "after_delivery_feedback": [
+      "F02",
+      "F03"
+    ],
+    "course_presentation_only_when_requested": [
+      "G03",
+      "G04",
+      "G05"
+    ]
+  },
+  "independent_package_installation_20261203": {
+    "status": "INDEPENDENT_PACKAGE_CONTROLLED_TASK_VERIFIED_NOT_FINAL_RELEASE",
+    "local_candidate005": {
+      "status": "PACKAGE_INSTALLATION_AND_CONTROLLED_TASK_PASSED",
+      "archive_sha256": "431067a342a019b31d6fe891e9a579f7df88282ec1ef0df85758f1dbfe8e7d94",
+      "source_commit": "ebdb8ad1d011d5ee381f55ec2bc7906e40dc417b",
+      "all_payload_hashes_verified": true,
+      "isolated_python": true,
+      "credential_environment_not_forwarded": true,
+      "child_exit_code": 0,
+      "actual_model_CLI": 0,
+      "actual_source_HTTP": 0,
+      "quality_gate_passed": false,
+      "child": {
+        "status": "ISOLATED_PACKAGE_CONTROLLED_TASK_PASSED",
+        "sdk_version": "2.3.0",
+        "transport": "Official SDK in-memory transport; stdio/AI host tested separately",
+        "module_count": 65,
+        "all_runtime_modules_from_extracted_package": true,
+        "identity_rows": 240,
+        "tool_names": [
+          "cancel_research",
+          "job_report",
+          "job_status",
+          "list_companies",
+          "start_research"
+        ],
+        "explicit_confirmation_rejected": true,
+        "controlled_task_status": "SUCCEEDED",
+        "report_saved": true,
+        "workers_drained": true,
+        "actual_model_CLI": 0,
+        "actual_source_HTTP": 0,
+        "injected_model_and_source_IO": true,
+        "analysis_quality_verified": false,
+        "actual_Claude_host_task_verified": false,
+        "quality_gate_passed": false
+      }
+    },
+    "local_receipt_sha256": "a5032a03de32b424dea0152f0df3ec4539c9c23f6c9acc97ea8a926f5c56072c",
+    "remote_independent_machines": {
+      "source_commit": "08081f6f9fdea965b89fe6430efcf64dd41f8843",
+      "run_id": 47174894138,
+      "Windows": {
+        "job_id": 144497932669,
+        "status": "success",
+        "archive_sha256": "19dc818ec7c98d13a93162aaf99d2eb4882e9d46257276689588af7f4254744e"
+      },
+      "Linux": {
+        "job_id": 144497932674,
+        "status": "success",
+        "archive_sha256": "7a01127cfd9a84343eff82129dc87b23afa5c09d972d76f4198c5aefa9105e4f"
+      },
+      "runtime_modules_from_package": 65,
+      "identity_rows": 240,
+      "controlled_task": "SUCCEEDED",
+      "report_saved": true,
+      "workers_drained": true,
+      "credential_environment_not_forwarded": true,
+      "transport": "Official SDK in-memory; separate stdio tests also pass",
+      "actual_model_CLI": 0,
+      "actual_source_HTTP": 0,
+      "analysis_quality_verified": false
+    },
+    "prior_harness_failure": "First local harness expected cancel_job; actual API is cancel_research. Corrected harness and newline encoding in a new output. Original failed output retained. No package defect claimed.",
+    "cross_platform_archive_bytes_identical_before_fix": false,
+    "prospective_zip_origin_fix": "Verified on actual independent Windows and Linux CI: identical archive SHA256 after fixing create_system. Original different-hash receipts preserved.",
+    "full_offline_tests": {
+      "run": 1535,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 8,
+      "seconds": 55.297,
+      "log": "results/scratch/workflow_20261130/full_suite_20261203_package_install.log",
+      "sha256": "cf4af2c0aa80378a8649f6d474f7356e6d7abed2025a4d24c6fc1f22c253bc77"
+    },
+    "targeted_packaging_tests": 12,
+    "existing_evaluation_candidate_unchanged": true,
+    "new_model_calls": 0,
+    "new_company_source_HTTP": 0,
+    "quality_gate_passed": false,
+    "final_release_accepted": false,
+    "fixed_build_cross_platform": {
+      "source_commit": "a64cbf37a475c6bb0f9432ab4d86c2993556bde1",
+      "run_id": 47176277141,
+      "Windows_job": 144502901157,
+      "Linux_job": 144502901345,
+      "both_installations_and_controlled_tasks_passed": true,
+      "archive_bytes_identical": true,
+      "archive_sha256": "31babfcfef3b5e921332aaf16e826f0df6ee43f603b5bdd9522186989b81204d",
+      "all_runtime_modules_from_package": true,
+      "report_saved": true,
+      "workers_drained": true,
+      "actual_model_CLI": 0,
+      "actual_source_HTTP": 0,
+      "quality_gate_passed": false
+    }
+  },
+  "previous_offline_validation_before_package_installation": {
+    "date": "2026-12-03",
+    "suite": "Full offline unittest discovery",
+    "run": 1529,
+    "seconds": 26.404,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 8,
+    "raw_log_sha256": "31516a4fb77ac859d293e55373891e887be09dc02f7487bb506e625e6e2cf074",
+    "quality_accuracy_inferred": false,
+    "optional_SDK_last_separate_verification": "coordination/quality_20261130/compact_review_validation_20261203.json"
+  },
+  "package_fault_matrix_20261203": {
+    "status": "PACKAGED_FAULT_MATRIX_VERIFIED_NOT_FINAL_ACCEPTANCE",
+    "source_commit": "036a7d20c608543afcac263317ec4f848d5a0a31",
+    "archive_sha256": "584b240c3d019002548232e41591331575158a6dbdc878e4f14d428fc0001b6b",
+    "local_result_sha256": "458a844aad8b314cc85a68c9dc3bbc108fd36f944d58933bb508ebe230380913",
+    "scenarios": [
+      {
+        "scenario": "complete",
+        "status": "PACKAGE_INSTALLATION_AND_CONTROLLED_TASK_PASSED",
+        "job_status": "SUCCEEDED",
+        "decision": "MORE_DILIGENCE",
+        "stop_reason": "NO_NEW_EVIDENCE",
+        "admitted_context_count": 1,
+        "workers_drained": true
+      },
+      {
+        "scenario": "no_leads",
+        "status": "PACKAGE_INSTALLATION_AND_CONTROLLED_TASK_PASSED",
+        "job_status": "SUCCEEDED",
+        "decision": "MORE_DILIGENCE",
+        "stop_reason": "NO_ADMITTED_FACTS",
+        "admitted_context_count": 0,
+        "workers_drained": true
+      },
+      {
+        "scenario": "source403",
+        "status": "PACKAGE_INSTALLATION_AND_CONTROLLED_TASK_PASSED",
+        "job_status": "SUCCEEDED",
+        "decision": "MORE_DILIGENCE",
+        "stop_reason": "ARCHIVE_ACCESS_RESTRICTED",
+        "admitted_context_count": 0,
+        "workers_drained": true
+      },
+      {
+        "scenario": "source429",
+        "status": "PACKAGE_INSTALLATION_AND_CONTROLLED_TASK_PASSED",
+        "job_status": "SUCCEEDED",
+        "decision": "MORE_DILIGENCE",
+        "stop_reason": "ARCHIVE_RATE_LIMITED",
+        "admitted_context_count": 0,
+        "workers_drained": true
+      },
+      {
+        "scenario": "budget_cap",
+        "status": "PACKAGE_INSTALLATION_AND_CONTROLLED_TASK_PASSED",
+        "job_status": "SUCCEEDED",
+        "decision": "MORE_DILIGENCE",
+        "stop_reason": "CALL_CAP",
+        "admitted_context_count": 1,
+        "workers_drained": true
+      },
+      {
+        "scenario": "cancel",
+        "status": "PACKAGE_INSTALLATION_AND_CONTROLLED_TASK_PASSED",
+        "job_status": "CANCELLED",
+        "decision": null,
+        "stop_reason": null,
+        "admitted_context_count": null,
+        "workers_drained": true
+      }
+    ],
+    "remote": {
+      "run_id": 47178317852,
+      "Windows_package_job": 144510235323,
+      "Ubuntu_package_job": 144510236016,
+      "both_six_scenario_matrices_passed": true,
+      "both_archive_hashes_match_local": true,
+      "readiness_job": 144510235933,
+      "Windows_stdio_job": 144510235793,
+      "Ubuntu_stdio_job": 144510235758,
+      "all_five_jobs": "success"
+    },
+    "full_offline": {
+      "run": 1538,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 8,
+      "seconds": 58.479,
+      "log": "results/scratch/workflow_20261130/full_suite_20261203_package_faults.log",
+      "sha256": "9dc15d083182c733cd82ffd9e206926e06ba298947b4afdb68b694ddcc51aaaf"
+    },
+    "fixed_issue": {
+      "id": "PRODUCT-LIMITED-REPORT-20261203-001",
+      "before": "Candidate005 produced DISCOVERY_RUNTIME_STOPPED artifacts for403/429/callcap, but service released no report and returned FAILED.",
+      "after": "Controlled STOPPED+MORE_DILIGENCE exports a mechanically validated report with recorded stop and explanatory limitation. Cancellation and unsafe stopped INVEST/PASS do not release a success report.",
+      "job_succeeded_means": "Verified report available; not proof of complete or accurate analysis.",
+      "old_failure_evidence_preserved": true
+    },
+    "evaluation_candidate": {
+      "freeze_path": "coordination/quality_20261130/marr_complete_review_execution_freeze_v3_20261203.json",
+      "freeze_sha256": "78855cf51379b66dad90deb01d33d1947da850b0ecd7eb9483caa2722ada6db7",
+      "original_v1_v2_preserved": true,
+      "old_preparations_still_verify": true,
+      "analysis_prompts_and_sources_unchanged": true
+    },
+    "actual_model_CLI": 0,
+    "actual_company_source_HTTP": 0,
+    "ledger_unchanged": true,
+    "approval_created": false,
+    "quality_gate_passed": false,
+    "final_release_accepted": false
+  },
+  "previous_offline_validation_before_limited_report_fix": {
+    "date": "2026-12-03",
+    "suite": "Full offline unittest discovery",
+    "run": 1535,
+    "seconds": 55.297,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 8,
+    "raw_log_sha256": "cf4af2c0aa80378a8649f6d474f7356e6d7abed2025a4d24c6fc1f22c253bc77",
+    "quality_accuracy_inferred": false
+  },
+  "package_stdio_validation_20261203": {
+    "status": "PACKAGED_STDIO_SEVEN_SCENARIOS_VERIFIED_ON_WINDOWS_AND_LINUX",
+    "source_commit": "036a7d20c608543afcac263317ec4f848d5a0a31",
+    "archive_sha256": "584b240c3d019002548232e41591331575158a6dbdc878e4f14d428fc0001b6b",
+    "matrix_sha256": "a6f2f14afe4b61892a6e42d7cbe1ac6b46a6199706b5201f26594734268bd65c",
+    "scenario_count": 7,
+    "scenarios": [
+      {
+        "scenario": "complete",
+        "status": "PACKAGE_INSTALLATION_AND_CONTROLLED_TASK_PASSED",
+        "job_status": "SUCCEEDED",
+        "transport": "Official SDK stdio client and independent packaged-runtime server process",
+        "workers_drained": true,
+        "owned_harmless_children": [],
+        "all_owned_children_exited": false,
+        "module_count": 65,
+        "all_runtime_modules_from_extracted_package": true
+      },
+      {
+        "scenario": "no_leads",
+        "status": "PACKAGE_INSTALLATION_AND_CONTROLLED_TASK_PASSED",
+        "job_status": "SUCCEEDED",
+        "transport": "Official SDK stdio client and independent packaged-runtime server process",
+        "workers_drained": true,
+        "owned_harmless_children": [],
+        "all_owned_children_exited": false,
+        "module_count": 65,
+        "all_runtime_modules_from_extracted_package": true
+      },
+      {
+        "scenario": "source403",
+        "status": "PACKAGE_INSTALLATION_AND_CONTROLLED_TASK_PASSED",
+        "job_status": "SUCCEEDED",
+        "transport": "Official SDK stdio client and independent packaged-runtime server process",
+        "workers_drained": true,
+        "owned_harmless_children": [],
+        "all_owned_children_exited": false,
+        "module_count": 65,
+        "all_runtime_modules_from_extracted_package": true
+      },
+      {
+        "scenario": "source429",
+        "status": "PACKAGE_INSTALLATION_AND_CONTROLLED_TASK_PASSED",
+        "job_status": "SUCCEEDED",
+        "transport": "Official SDK stdio client and independent packaged-runtime server process",
+        "workers_drained": true,
+        "owned_harmless_children": [],
+        "all_owned_children_exited": false,
+        "module_count": 65,
+        "all_runtime_modules_from_extracted_package": true
+      },
+      {
+        "scenario": "budget_cap",
+        "status": "PACKAGE_INSTALLATION_AND_CONTROLLED_TASK_PASSED",
+        "job_status": "SUCCEEDED",
+        "transport": "Official SDK stdio client and independent packaged-runtime server process",
+        "workers_drained": true,
+        "owned_harmless_children": [],
+        "all_owned_children_exited": false,
+        "module_count": 65,
+        "all_runtime_modules_from_extracted_package": true
+      },
+      {
+        "scenario": "cancel",
+        "status": "PACKAGE_INSTALLATION_AND_CONTROLLED_TASK_PASSED",
+        "job_status": "CANCELLED",
+        "transport": "Official SDK stdio client and independent packaged-runtime server process",
+        "workers_drained": true,
+        "owned_harmless_children": [],
+        "all_owned_children_exited": false,
+        "module_count": 65,
+        "all_runtime_modules_from_extracted_package": true
+      },
+      {
+        "scenario": "disconnect",
+        "status": "PACKAGE_INSTALLATION_AND_CONTROLLED_TASK_PASSED",
+        "job_status": "CANCELLED",
+        "transport": "Official SDK stdio client and independent packaged-runtime server process",
+        "workers_drained": true,
+        "owned_harmless_children": [
+          {
+            "pid": 37348,
+            "returncode": 1
+          }
+        ],
+        "all_owned_children_exited": true,
+        "module_count": 65,
+        "all_runtime_modules_from_extracted_package": true
+      }
+    ],
+    "new_model_CLI": 0,
+    "new_company_source_HTTP": 0,
+    "evaluation_runtime_candidate_unchanged": true,
+    "quality_gate_passed": false,
+    "actual_AI_host_model_task_verified": false,
+    "final_release_accepted": false,
+    "remote_ci": {
+      "source_commit": "ae30a08c05369b09972401cce1930908a348ed88",
+      "run_id": 47180322987,
+      "all_five_jobs": "success",
+      "archive_sha256": "fdb78b9a705e317134c96a6123bef8febb8dd5545eef1ae2f2687a9ae60ff257",
+      "both_platform_archive_hashes_equal": true,
+      "Windows": {
+        "job_id": 144517446438,
+        "scenario_count": 7,
+        "all_workers_drained": true,
+        "EOF_job_status": "CANCELLED",
+        "EOF_server_code": 0,
+        "owned_child_pid": 4664,
+        "owned_child_returncode": 1
+      },
+      "Linux": {
+        "job_id": 144517446590,
+        "scenario_count": 7,
+        "all_workers_drained": true,
+        "EOF_job_status": "CANCELLED",
+        "EOF_server_code": 0,
+        "owned_child_pid": 2175,
+        "owned_child_returncode": -9
+      }
+    }
+  },
+  "execution_block_after_user_resume_20261203": {
+    "status": "BLOCKED_PENDING_REAL_EVALUATOR_ALLOCATION_DECISION",
+    "goal_complete": false,
+    "blocking_condition": "Frozen evaluator category28/28; previously proposed six-call reallocation still has no real approval.",
+    "resumed_audit_observations": [
+      "977be7e: complete-delivery requirement recorded; independent clean installation progressed; approval absent",
+      "77d8f90: actual controlled-stop report defect fixed and matrices passed; evaluator28/28 unchanged",
+      "ae30a08: packaged real stdio,EOF child cleanup and seven scenarios pass on both OS; approval remains absent"
+    ],
+    "current_usage": {
+      "total_cli": 52,
+      "by_kind": {
+        "pair": 24,
+        "evaluator": 28,
+        "retrieval": 0
+      },
+      "http": 13,
+      "unfinished": [],
+      "violations": []
+    },
+    "ready_without_execution": [
+      "Current115file evaluation candidate freezeV3 and original003 report inputs",
+      "Source-first dated reference and two complete-report review stages",
+      "Narrow no-consent rejection gate and single-use six-call runner",
+      "Independent package installation and real-stdio fault/lifecycle evidence"
+    ],
+    "still_required": [
+      "Real dated-reference and full semantic report review",
+      "Domain-specific evaluator reliability",
+      "Sufficient unexposed independent retest",
+      "Real model task through supported AI host",
+      "Final release acceptance and complete handoff"
+    ],
+    "reason_not_to_continue_low_value_work": "Do not replace missing semantic evidence with more equivalent synthetic engineering tests. All presently useful pre-execution preparation for the bounded next diagnostic is saved.",
+    "approval_created": false,
+    "new_model_calls": 0,
+    "new_source_HTTP": 0,
+    "quality_gate_passed": false,
+    "historical_superseded_by": "six_slot_execution_results_20261203.json"
+  },
+  "latest_six_slot_execution_20261203": {
+    "status": "APPROVED_ALLOCATION_EXECUTED_QUALITY_NOT_PASSED",
+    "approval_quote": "同意调配6次，继续",
+    "allocation": {
+      "pair": 38,
+      "evaluator": 34,
+      "retrieval": 0
+    },
+    "caps": {
+      "CLI": 72,
+      "source_HTTP": 20
+    },
+    "new_actual_CLI": 4,
+    "new_charged_CLI": 6,
+    "current_charged_CLI": 58,
+    "current_actual_CLI": 51,
+    "current_source_HTTP": 13,
+    "units": [
+      {
+        "name": "original reference",
+        "actual": 1,
+        "charged": 2,
+        "result": "ERR_QUOTE_NOT_FOUND; sealed"
+      },
+      {
+        "name": "indexed reference and blind audit",
+        "actual": 2,
+        "charged": 2,
+        "result": "accepted source reference; 1 ANSWERABLE, 3 PARTIAL, 1 UNANSWERABLE"
+      },
+      {
+        "name": "baseline classification",
+        "actual": 1,
+        "charged": 2,
+        "result": "COMPACT_REVIEW_BINDING; source hash copied as report hash; sealed"
+      }
+    ],
+    "quality_gate_passed": false,
+    "accuracy": null,
+    "committee_review_executed": false,
+    "prospective_fix": "Qualified hash names and unambiguous single outer response schema; 7 offline tests passed; no live-model validation",
+    "remaining_work": [
+      "Richer historical source material sufficient for at least three questions",
+      "Full semantic report review",
+      "Domain-specific evaluator calibration",
+      "Unexposed independent retest",
+      "Real AI-host research task and final release acceptance"
+    ],
+    "no_additional_evaluator_dispatch": true
+  },
+  "remaining_budget_feasibility_20261203": {
+    "status": "OFFLINE_FEASIBILITY_NOT_EXECUTION_AUTHORIZATION",
+    "ledger_sha256": "71f3bd7ab991583ac6d080dcc2fa1bc69b7474b82b94a440b27ff71a5be2a9e7",
+    "usage": {
+      "total_cli": 58,
+      "by_kind": {
+        "pair": 24,
+        "evaluator": 34,
+        "retrieval": 0
+      },
+      "http": 13,
+      "unfinished": [],
+      "violations": []
+    },
+    "ledger_problems": [],
+    "active_limits": {
+      "total_cli": 72,
+      "allocation": {
+        "pair": 38,
+        "evaluator": 34,
+        "retrieval": 0
+      },
+      "source_HTTP": 20
+    },
+    "remaining": {
+      "total_cli": 14,
+      "allocation": {
+        "pair": 14,
+        "evaluator": 0,
+        "retrieval": 0
+      },
+      "source_HTTP": 7
+    },
+    "original_complete_two_case_plan": {
+      "historical_plan_path": "coordination/quality_20261130/fresh_retest_phase_budget_proposal_20261202.json",
+      "phase_maximums": {
+        "source_first_reference_and_separate_audit_2_cases": 4,
+        "fixed_evidence_baseline_and_workflow_2_pairs_max16_each": 32,
+        "typed_report_classification_and_separate_audit": 8,
+        "prebound_critical_scope_and_semantic_checks": 4
+      },
+      "pair_maximum": 32,
+      "evaluator_maximum": 16,
+      "total_maximum": 48,
+      "maximum_plan_exceeds_remaining_by": 34,
+      "fits_current_remaining_budget": false
+    },
+    "interpretation": "This is the original bounded full-plan reservation, not a lower bound on possible actual usage. It does not prove every redesigned evaluation is impossible. A fresh scope-complete prospective plan and allocation decision are required before dispatch; do not narrow acceptance or silently reuse exposed cases.",
+    "new_model_calls": 0,
+    "new_source_HTTP": 0,
+    "budget_modified": false,
+    "quality_gate_passed": false
+  },
+  "complete_acceptance_budget_decision_20261203": {
+    "status": "SUPERSEDED_BY_USER_UNLIMITED_CALLS_AND_SHARED_USD5_AUTHORIZATION",
+    "proposal_path": "coordination/quality_20261130/complete_acceptance_budget_proposal_20261203.json",
+    "proposal_sha256": "0716658da6ff16e2e6eb626187d1270f0acd42ff433b46f500efc6651463c12e",
+    "current_limits_unchanged": true,
+    "dispatch_authorized": false,
+    "quality_gate_passed": false,
+    "authority": "coordination/quality_20261130/user_paid_spend_authorization_20261203.json"
+  },
+  "next_retest_preparation_20261203": {
+    "status": "PROSPECTIVE_CLASSIFICATION_AUDIT_CHAIN_OFFLINE_VERIFIED",
+    "implementation": "src/closed_loop/namespaced_review_execution.py",
+    "targeted_tests": 11,
+    "failed": 0,
+    "new_model_calls": 0,
+    "new_source_HTTP": 0,
+    "new_paid_requests": 0,
+    "live_provider_integration_validated": false,
+    "quality_gate_passed": false,
+    "cases_prepared": [
+      "quary",
+      "fluently"
+    ],
+    "exposure_records_checked": 159,
+    "omitted_records": 0,
+    "source_text_read_for_new_cases": false,
+    "candidate_frozen": false,
+    "independent_truth_verified": false,
+    "historical_ledger_unchanged": true
+  },
+  "deadline_checkpoint_20261203": {
+    "recorded_at_utc": "2026-12-04T00:28:54.330388+00:00",
+    "candidate": "007",
+    "source_commit": "8aceff8135b43e00da29daa30be8a738d3679e35",
+    "archive_sha256": "bc844421c23ac68cf8154b5ac9d38dcb69ccea724fdfe3186caf985c0eebcfbf",
+    "package_scenarios_passed": 7,
+    "offline_tests_run": 1572,
+    "offline_failures": 0,
+    "offline_optional_skips": 9,
+    "sdk_tests_passed": 9,
+    "ci_run": 47233078302,
+    "ci_jobs_success": 5,
+    "client_processes_closed": true,
+    "rose_session_ownership_released_verified": true,
+    "actual_client_tasks": [
+      {
+        "company": "Alai",
+        "job_id": "c054cf15267a427bba5efeeb4456111a",
+        "terminal_status": "SUCCEEDED",
+        "stop_reason": "CALL_CAP",
+        "sources": 1,
+        "model_cli_calls": 2,
+        "elapsed_seconds": 78.509,
+        "quality_pass": false,
+        "cli_version": "2.1.198"
+      },
+      {
+        "company": "Firebender",
+        "job_id": "ca5e7bed47db49a48d44092910473316",
+        "terminal_status": "SUCCEEDED",
+        "stop_reason": "NO_ADMITTED_FACTS",
+        "sources": 0,
+        "model_cli_calls": 6,
+        "elapsed_seconds": 156.864,
+        "quality_pass": false,
+        "cli_version": "2.1.336; ordinary launch observed automatic client update"
+      }
+    ],
+    "reference_attempt": "REFERENCE_PHASE_FAILED_NO_RETRY",
+    "reference_cases": {
+      "quary": {
+        "answerable": 1,
+        "partial": 2,
+        "unanswerable": 2,
+        "audit_all_accepted": true
+      },
+      "fluently": {
+        "answerable": 1,
+        "partial": 1,
+        "unanswerable": 3,
+        "audit_all_accepted": false
+      }
+    },
+    "new_paid_api_requests": 0,
+    "paid_api_cap_dispatch_integration_complete": false,
+    "analysis_quality_gate_passed": false,
+    "accepted_release": false,
+    "notes": [
+      "Subscription usage consumed; provider invoice not independently measured.",
+      "Two earlier noninteractive MCP harnesses did not start tasks and are not integration passes.",
+      "No independent accuracy claim; no paired new-case report generation after reference failure.",
+      "Remote CI success does not independently prove remote archive byte identity."
+    ]
+  }
+}

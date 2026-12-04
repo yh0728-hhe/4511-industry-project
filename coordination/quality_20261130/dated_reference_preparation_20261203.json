@@ -1,0 +1,26 @@
+{
+  "status": "PREPARED_NOT_EXECUTED",
+  "cases": [
+    {
+      "company_ref": "marr-labs",
+      "context_sha256": "6ee011476576f75e4c8b359d0b563c8a8d0faa1d5d7f4e59376468639346ce11",
+      "source_available_by": "2024-04-02T19:06:41+00:00",
+      "draft_prompt_sha256": "046d8d67582ee4528037379d9df1673b4937ea0c2ac391197d356f126b2bb91f",
+      "status": "PREPARED_NOT_EXECUTED",
+      "auditor_template_has_placeholder_not_completed_draft": true
+    },
+    {
+      "company_ref": "drymerge",
+      "context_sha256": "38e993a22915403dbc45d299611148224cb6ca289539ebe4be7e028bcb5926f8",
+      "source_available_by": "2024-02-22T15:17:20+00:00",
+      "draft_prompt_sha256": "446fc3977b1d30a85e7b2aa89ea90dd80e69b766b0a8313c21ec465f96bd7e98",
+      "status": "PREPARED_NOT_EXECUTED",
+      "auditor_template_has_placeholder_not_completed_draft": true
+    }
+  ],
+  "rationale": "Earlier reference prompts omitted verified availability metadata. This prospective route includes it separately and forbids interpreting it as employment, launch, financing or publication event dates.",
+  "new_CLI": 0,
+  "new_HTTP": 0,
+  "old_reference_answers_or_scores_changed": false,
+  "quality_gate_passed": false
+}

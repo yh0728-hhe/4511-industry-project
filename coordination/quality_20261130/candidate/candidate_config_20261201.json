@@ -1,0 +1,51 @@
+{
+ "fallback_models": false,
+ "held_out": [
+  {
+   "arm_order": [
+    "workflow",
+    "single_analyst"
+   ],
+   "company_ref": "resonance"
+  },
+  {
+   "arm_order": [
+    "single_analyst",
+    "workflow"
+   ],
+   "company_ref": "attunement"
+  }
+ ],
+ "historical_cutoff": "2024-04-04T23:59:59+00:00",
+ "kind": "CANDIDATE_CONFIG",
+ "protocol_id": "QUALITY-ACCEPTANCE-20261130-001",
+ "questions": [
+  "What product/problem and intended user are explicitly described?",
+  "What dated evidence supports the team or relevant capabilities?",
+  "What dated evidence supports market need or alternatives?",
+  "What is actually known about customers, usage, revenue or traction?",
+  "Which material uncertainties and next checks could change the assessment?"
+ ],
+ "resources": {
+  "allocation_ceiling": {
+   "evaluator_items_batched": 4,
+   "held_out_fixed_evidence_pairs": 40,
+   "managed_retrieval_discovery": 4
+  },
+  "authentication": "Existing local claude.ai subscription only; verify locally before dispatch. No direct paid API or new account.",
+  "authorization": "These are ceilings, not permission to expand paid budget. No evaluation dispatch before case/source/reviewer bindings and runnable shared accounting are verified. Do not restart on quota recovery; partial failures stay sealed.",
+  "cap_reset_on_restart": false,
+  "fallback_models": false,
+  "global_concurrency": 1,
+  "invoice_and_inner_inference": "UNKNOWN; outer CLI count is not a USD meter.",
+  "max_evaluation_outer_cli_total": 48,
+  "max_new_source_http_total": 8,
+  "per_cli_timeout_seconds": 60,
+  "per_pair_max_outer_cli": 20,
+  "per_pair_max_seconds": 480,
+  "per_source_attempt_timeout_seconds": 10,
+  "retries": false,
+  "zero_model_preparation_allowed": true
+ },
+ "retries": false
+}

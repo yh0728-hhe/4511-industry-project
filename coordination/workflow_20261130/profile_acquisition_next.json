@@ -1,0 +1,41 @@
+{
+  "status": "DESIGN_ONLY_NOT_EXECUTED",
+  "priority": "After current full Amber run is terminal and audited",
+  "problem": "Formal sealed-profile initialization currently consumes an operator-prepared manifest. Make acquisition reproducible without depending on ignored one-off worker scripts.",
+  "deliverables": [
+    "closed_loop.profile_archive_acquisition CLI",
+    "bounded raw-response recorder composed with existing isolated archive client and strict YC profile verifier",
+    "self-contained manifest/config only after admissible context is established",
+    "private partial diagnostics on UNKNOWN/restriction/transport failure",
+    "offline malformed/changed/identity/date/budget/preflight tests"
+  ],
+  "limits": {
+    "model_calls": 0,
+    "direct_source_requests": 2,
+    "max_seconds": 45,
+    "per_request_seconds": 10,
+    "max_body_bytes": 524288,
+    "retries": false,
+    "aliases": false,
+    "current_page_fallback": false
+  },
+  "requirements": [
+    "Original declared company identity and exact original YC profile URL only; fixed project cutoff2024-04-04T23:59:59Z.",
+    "Validate all arguments and explicit source-HTTP usage flag before output/client/process construction. Existing output must not be overwritten.",
+    "Reuse shared zero-model/two-search CallBudget, TemporalGateway, ArchivedPublisherVerifier(enable_yc_profiles=True), IsolatedArchiveHTTPClient and DeferredRecordingExecutor. Do not introduce auth, credentials, model APIs or services.",
+    "Record exact parent response body/header/status/request URL under private output directory with fixed basenames; preserve child raw stdout/stderr.",
+    "Only successful two-response verification may export version1 sealed-replay manifest and sealed_profile_bundle config; unknown/held results are not source absence or negative labels.",
+    "Manifest SHA and returned context/fact IDs must reproduce through load_sealed_profile_bundle with zero new source requests before reporting success.",
+    "Keep generic publisher/default workflow and all Y/training rules unchanged. Distinguish caller-pinned provenance consistency from independent transport authentication or claim truth.",
+    "Ask Claude for a standalone public-interface response-recorder draft via the now-working structured output route. Do not send new private repository files. Codex verifies and integrates.",
+    "Do not edit source files while the active full-run inventory is frozen."
+  ],
+  "not_requested": [
+    "slides",
+    "demo website",
+    "scheduler",
+    "API budget change",
+    "main merge",
+    "new Y labels"
+  ]
+}

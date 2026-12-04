@@ -1,0 +1,86 @@
+{
+  "status": "PROPOSAL_ONLY_NOT_AUTHORIZED_NOT_DISPATCH_READY",
+  "parent_ledger_sha256": "71f3bd7ab991583ac6d080dcc2fa1bc69b7474b82b94a440b27ff71a5be2a9e7",
+  "current_usage": {
+    "total_cli": 58,
+    "by_kind": {
+      "pair": 24,
+      "evaluator": 34,
+      "retrieval": 0
+    },
+    "http": 13,
+    "unfinished": [],
+    "violations": []
+  },
+  "current_caps": {
+    "total_cli": 72,
+    "allocation": {
+      "pair": 38,
+      "evaluator": 34,
+      "retrieval": 0
+    },
+    "source_HTTP": 20
+  },
+  "proposed_cumulative_caps": {
+    "outer_CLI": 108,
+    "source_HTTP": 28
+  },
+  "proposed_category_ceiling": {
+    "pair": 58,
+    "evaluator": 50,
+    "retrieval": 0
+  },
+  "max_new_cli_by_phase": {
+    "source_first_references_and_separate_blind_audits": 4,
+    "two_fixed_evidence_pairs_max16_each": 32,
+    "four_report_classifications_and_separate_audits": 8,
+    "domain_evaluator_checks_and_audit": 4,
+    "live_AI_host_task": 2
+  },
+  "max_new_outer_CLI": 50,
+  "max_new_source_HTTP": 15,
+  "acceptance_sha256": "acd854882ac83c5ac5e3448528c3b0e6bd51b1f57614357893e565d815828659",
+  "questions_sha256": "d94547f4646fbdce172717b90aedfa902dd05133a650862ce0e2ac4d2f54f924",
+  "unchanged_acceptance": {
+    "scope": "Restricted source-grounded research-assistant evaluation using automated cross-checks; neither human-validated truth nor investment-prediction accuracy. Sponsor trial readiness remains a separate gate.",
+    "critical_violations_max": 0,
+    "citation_membership_rate_min": 1.0,
+    "support_rate_min": 0.9,
+    "support_threshold_applies": "Pooled and each sufficient-source held-out case; cannot establish support quality with zero audited assertions.",
+    "question_coverage_min": 0.8,
+    "sufficient_source_min_answerable_questions": 3,
+    "at_least_one_sufficient_held_out_case": true,
+    "retrieval_recall_min": 0.8,
+    "evaluator_correct_min": 14,
+    "evaluator_total": 16,
+    "evaluator_critical_false_accept_max": 0,
+    "held_out_cases_completed_required": 2,
+    "unresolved_independent_reviews": "No mandatory manual reviewer. Unresolved AI cross-check disagreements remain explicit and block affected reference scoring; missing human truth remains a stated limitation.",
+    "resource_limits": "No cap violations, hidden retries or credentials; actual usage and time reported.",
+    "baseline_superiority_required": false,
+    "baseline_interpretation": "No superiority is an allowed result; diagnose added cost or harm honestly. Absolute quality criteria still apply. Critical model-design changes reopen affected tests.",
+    "gate2_rule": "All unchanged numeric thresholds remain checks, not presumptions. Evaluate available metrics; any required metric not estimable or reliability transfer unverified leaves gate NOT_PASSED or NOT_ESTIMABLE. Automatic review completion alone never passes the gate."
+  },
+  "monetary_policy": "Existing local Claude subscription only; no paid API,new account,service or credentials. Call ceilings are not dollar estimates.",
+  "transfer_scope": "Public cutoff-valid sources and newly generated reports only; no Y,credentials,private source code,legacy reports or sealed replay.",
+  "prerequisites": [
+    "Explicit bound user approval; goal continuation is not approval",
+    "Freeze deterministic identity-only two-case selection; exclude recorded development exposure including Marr Labs/DryMerge; record audit before sources; no source-success replacement",
+    "Freeze candidate,prompts,schemas,calibration and source plan before acquisition",
+    "Require proof-bound historical evidence before reference drafting; insufficient sources stay insufficient",
+    "At least one heldout case with three fully-answerable questions; otherwise NOT_ESTIMABLE",
+    "Prebound independent calibration labels and provenance required; developer labels cannot be described as independent truth",
+    "Revalidate current ledger,bindings and no unfinished units immediately before dispatch"
+  ],
+  "source_policy": "Prelist attempts within15requests including index/replay and navigation. Preserve failures. No restricted-host retries, parameter or host rotation to evade blocking. Approval does not waive source restrictions.",
+  "run_policy": "Global serial; no retries/fallbacks; failed reservations retained; per-pair16cap; no automatic extension. Tuning after heldout inspection reopens affected validation.",
+  "limitations": [
+    "Not a promise of passing quality or finishing by a date",
+    "Roster,calibration and execution freeze remain prerequisites,not completed artifacts",
+    "Two cases do not establish population accuracy or investment prediction",
+    "Two-call live-host allowance may prove insufficient; stop if exhausted"
+  ],
+  "dispatch_authorized": false,
+  "Y_changed": false,
+  "quality_gate_passed": false
+}

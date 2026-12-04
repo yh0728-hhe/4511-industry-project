@@ -1,0 +1,2 @@
+# Optional MCP transport dependency; base engine remains dependency-light.
+mcp==2.3.0

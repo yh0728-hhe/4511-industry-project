@@ -1,0 +1,53 @@
+{
+  "status": "OFFLINE_FEASIBILITY_NOT_EXECUTION_AUTHORIZATION",
+  "ledger_sha256": "71f3bd7ab991583ac6d080dcc2fa1bc69b7474b82b94a440b27ff71a5be2a9e7",
+  "usage": {
+    "total_cli": 58,
+    "by_kind": {
+      "pair": 24,
+      "evaluator": 34,
+      "retrieval": 0
+    },
+    "http": 13,
+    "unfinished": [],
+    "violations": []
+  },
+  "ledger_problems": [],
+  "active_limits": {
+    "total_cli": 72,
+    "allocation": {
+      "pair": 38,
+      "evaluator": 34,
+      "retrieval": 0
+    },
+    "source_HTTP": 20
+  },
+  "remaining": {
+    "total_cli": 14,
+    "allocation": {
+      "pair": 14,
+      "evaluator": 0,
+      "retrieval": 0
+    },
+    "source_HTTP": 7
+  },
+  "original_complete_two_case_plan": {
+    "historical_plan_path": "coordination/quality_20261130/fresh_retest_phase_budget_proposal_20261202.json",
+    "phase_maximums": {
+      "source_first_reference_and_separate_audit_2_cases": 4,
+      "fixed_evidence_baseline_and_workflow_2_pairs_max16_each": 32,
+      "typed_report_classification_and_separate_audit": 8,
+      "prebound_critical_scope_and_semantic_checks": 4
+    },
+    "pair_maximum": 32,
+    "evaluator_maximum": 16,
+    "total_maximum": 48,
+    "maximum_plan_exceeds_remaining_by": 34,
+    "fits_current_remaining_budget": false
+  },
+  "interpretation": "This is the original bounded full-plan reservation, not a lower bound on possible actual usage. It does not prove every redesigned evaluation is impossible. A fresh scope-complete prospective plan and allocation decision are required before dispatch; do not narrow acceptance or silently reuse exposed cases.",
+  "new_model_calls": 0,
+  "new_source_HTTP": 0,
+  "budget_modified": false,
+  "quality_gate_passed": false
+}

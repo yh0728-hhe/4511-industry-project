@@ -1,0 +1,24 @@
+{
+  "task_id": "CLAUDE-SINGLE-ANALYST-20261124",
+  "status": "CODEX_IMPLEMENTED_AFTER_CLAUDE_TIMEOUT_OFFLINE_VALIDATED",
+  "input_commit": "c5f1abb",
+  "started_utc": "2026-11-24T17:55:02.408084+00:00",
+  "max_cli_invocations": 1,
+  "timeout_seconds": 120,
+  "allowed_edit_paths": [
+    "src/closed_loop/single_analyst.py",
+    "tests/test_single_analyst.py"
+  ],
+  "requirements": [
+    "Implement ONLY the two new files. Pure injected stdlib module, no I/O/model creation. Read native_support.py,analysis_acceptance.py,thesis_synthesis.py and guards.py as needed. No Bash/network/Git/delegation or live tests. Root tests. Keep code compact.",
+    "Dataclass SingleAnalystAssessment has decision:str,rationale:str,essential_gaps:list[str],thesis:ThesisSynthesis|None. Implement SingleAnalystBaseline(backend,budget).assess(view), with same CommitteeInput view fields and NativeBinding/HumanMessage as committee, exactly one structured output invocation if evidence exists. Explicit backend, shared call_budget, no tool/research/critique loop or retry. Empty admitted evidence returns MORE_DILIGENCE/no thesis without dispatch. Validate company and as_of equal budget bound request before any call; preserve temporal admission checks via NativeBinding. All facts must come only from view.qa_pairs, never outcomes/company memory.",
+    "Prompt neutral single analyst: assess same seed mandate and cutoff from admitted facts; separate missing data from negatives and publisher claims from independent proof; do not invent a pro/contra side. Return decision/rationale/gaps and full thesis only if proposing substantive result; insufficient evidence -> MORE_DILIGENCE,thesis null. Export SINGLE_ANALYST_INSTRUCTION and its SHA256 so comparison manifest can freeze it. No assertion of model quality.",
+    "After one call, form exact final five-field packet (decision,rationale,essential_gaps,thesis,admitted_fact_ids derived from view, never model). Use build_analysis_review_packet for shape/reference validation with stable validation fingerprint; translate invalid packet/provider failure to sanitized BudgetStopped and terminally stop budget. Substantive proposal missing thesis rejected. Essential gaps override substantive proposal to MORE_DILIGENCE but preserve untrusted_proposed_decision and raw_assessment (private debug) in returned dict; accepted public thesis withheld on override. Return metadata mode FIXED_EVIDENCE_SINGLE_ANALYST, model_calls/billing UNKNOWN, call-budget snapshot, source IDs, instruction hash, semantic_support_certified=False; no automatic acceptance, reviews applied externally. Record last_calls from binding, no double model reservation if backend meters own budget. Do not mutate view.",
+    "Tests fake backend only: one call and same guard/facts/mandate; empty sources0calls; wrong company/date0calls; future QA0calls; invalid decision/citations terminal stop; no thesis for substantive rejected; gaps override; stopped budget prevents calls; no mutation; no default backend. Use invented source fixtures. No real model/network. Report tests NOT RUN."
+  ],
+  "error_type": "TimeoutExpired",
+  "worker_status": "WORKER_FAILED_NO_RETRY",
+  "reviewed_utc": "2026-11-24T18:06:05.208858+00:00",
+  "baseline_tests": 10,
+  "paired_tests": 6
+}

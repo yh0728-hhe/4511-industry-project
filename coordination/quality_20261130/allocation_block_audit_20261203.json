@@ -1,0 +1,41 @@
+{
+  "status": "BLOCKED_PENDING_EXPLICIT_EVALUATOR_REALLOCATION_DECISION",
+  "objective_complete": false,
+  "condition": "Frozen evaluator category28/28; no bound six-call approval received or recorded.",
+  "observations": [
+    "699bbfe: allocation exhausted and full semantic evaluation remains open",
+    "1f381a5: real frozen ledger copy refuses a new evaluator reservation",
+    "ba3af7b: source-bound execution tooling and interruption handling now verified; real entrypoint still rejects missing consent"
+  ],
+  "current_usage": {
+    "total_cli": 52,
+    "by_kind": {
+      "pair": 24,
+      "evaluator": 28,
+      "retrieval": 0
+    },
+    "http": 13,
+    "unfinished": [],
+    "violations": []
+  },
+  "executable_preparation_completed": [
+    "Source-first dated reference prompts and source bindings",
+    "Full two-report classification and five-question audit tooling",
+    "Narrow consent/input/code/ledger gate",
+    "Single-use bounded runner, failure/cancellation accounting and regression",
+    "Candidate freeze and handover"
+  ],
+  "still_unproven": [
+    "Dated reference semantic quality and sufficiency",
+    "Complete report factual support and coverage",
+    "Company-specific evaluator calibration",
+    "Independent unexposed retest",
+    "Jeff actual host and research trial acceptance"
+  ],
+  "new_model_calls": 0,
+  "new_source_HTTP": 0,
+  "real_approval_file_exists": false,
+  "live_model_process_started": false,
+  "next_step": "A real decision on the already asked six-call reallocation, then record its exact scope and run only the new development unit. Generic continuation is not consent.",
+  "goal_not_complete": true
+}

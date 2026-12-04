@@ -1,0 +1,17 @@
+{
+  "status": "SAME_MACHINE_ISOLATED_MCP_PACKAGE_LISTING_VERIFIED",
+  "archive_sha256": "98171bcdff0ffdb71d5dc15bfbd8c3d20e0511c542f1f787c86ab222158aaf96",
+  "source_commit": "599d5f17f1ca7dbe5276f8c4d1819b1a761d42ab",
+  "manifested_files": 111,
+  "identity_count": 240,
+  "selectable": 239,
+  "held": 1,
+  "unapproved_start_stderr_only": true,
+  "site_packages_disabled": true,
+  "SDK_transport_in_extracted_package_verified": false,
+  "clean_second_machine_verified": false,
+  "research_model_calls": 0,
+  "company_source_HTTP": 0,
+  "quality_gate_passed": false,
+  "actual_rebuild_identical": true
+}

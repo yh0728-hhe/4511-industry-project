@@ -1,0 +1,63 @@
+{
+  "status": "PREPARED_NOT_EXECUTED",
+  "intent_sha256": "66061a7a617c1c86eceb08ff89845ffb8710df983a02784a271348d2ecb68aad",
+  "prior_protocol_sha256": "e3dd3249b409605b48f728d39951f3ffa8755f89c01538600f8cf37299822a7c",
+  "response_corpus_sha256": "e4c2e4ac24fff676d8984cc61c35d791612fadc58015335d97dd632375e18073",
+  "source_corpus_sha256": "0dffc26ea9f3c1c3d7c7e8336b56ef1646e3cec876edffcca3c9c624d12d578b",
+  "preparer_sha256": "0388c27ea35e435aa275486be02dc8f483cffdfa9f886b9df8825b42eaec8903",
+  "inputs_sha256": "cea39c879b3e571aeda8481d544e068d4791acc10c174aa1c61eb9b49bd9bceb",
+  "gold_sha256": "04c98f026135474732d0c1c5b3f9aee9ff4218e693cb56773c08b8c1561faf7e",
+  "excluded_source_ids": [
+    "14300",
+    "14318",
+    "14319",
+    "14323",
+    "14327",
+    "14334",
+    "14339",
+    "14347",
+    "14353",
+    "14355",
+    "14357",
+    "14360",
+    "14366",
+    "14373",
+    "14390",
+    "14394",
+    "14404",
+    "14418"
+  ],
+  "source_ids": [
+    "12342",
+    "12218",
+    "15397",
+    "15533"
+  ],
+  "case_ids": [
+    "17101",
+    "17100",
+    "17104",
+    "17102",
+    "16356",
+    "16357",
+    "16360",
+    "16359",
+    "14860",
+    "14857",
+    "14856",
+    "14859",
+    "15672",
+    "15675",
+    "15676",
+    "15677"
+  ],
+  "source_count": 4,
+  "response_count": 16,
+  "human_binary_labels": {
+    "supported": 8,
+    "not_supported": 8
+  },
+  "new_model_calls": 0,
+  "new_HTTP": 0,
+  "quality_gate_passed": false
+}

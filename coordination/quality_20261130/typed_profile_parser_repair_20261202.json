@@ -1,0 +1,69 @@
+{
+  "status": "TYPED_PROFILE_PARSER_REPAIR_VERIFIED_OFFLINE_NOT_QUALITY_PASS",
+  "case": "resonance",
+  "scope": "POST_RUN_DEVELOPMENT_ONLY",
+  "original_rejection_preserved": true,
+  "new_source_HTTP": 0,
+  "new_company_model_calls": 0,
+  "local_replay_result_path": "results/scratch/workflow_20261130/typed_yc_cached_replay_20261202_001/result.json",
+  "local_replay_result_sha256": "b0c3c0a49ff88ffdf95ee01522468c73a83ad247a672011417f0a63ab6a95fa9",
+  "local_replay_gets": 2,
+  "manifest_sha256": "014501f9a6aa0c282dfc9d9fe25c8d7c98dfcc23d4187a32068664127eebb8db",
+  "context_sha256": "263c6abb11fb676dab9356195f8264a0aeef81659e4226f03ba4b694d0d7aef7",
+  "context_characters": 4417,
+  "typed_scopes": [
+    "PROFILE_DESCRIPTION",
+    "FOUNDER_BIOS",
+    "COMPANY_LAUNCH"
+  ],
+  "underlying_archived_pages": 1,
+  "available_by": "2024-04-02T19:06:35+00:00",
+  "date_semantics": "CAPTURE_AVAILABILITY_BOUND_NOT_CLAIM_OR_TRANSACTION_DATE",
+  "fact_id": "8508bebb9212e9c76a56437bc28a979a3b6e2d3f42399813b4f58f1cbbf9b40a",
+  "source_id": "0f28cce02f1ba58909f47918bbc5c326e02bb96b329365e21cb74220ac57948c",
+  "legal_ownership_verified": false,
+  "claim_truth_verified": false,
+  "answerable_questions": null,
+  "formal_refill_or_heldout_rerun": false,
+  "private_report_diagnostic_approval": "EXPLICIT_REPORT_TRANSFER_APPROVAL_REQUIRED",
+  "audit_bindings": "coordination/quality_20261130/saved_report_audit_v3_bindings_002.json",
+  "audit_bindings_sha256": "233af641b869b366457d5719361270e032c1c304ac43d8d54fc5301248a6909d",
+  "outbound_report_and_original_website_unchanged": true,
+  "code_generation": {
+    "status": "STOPPED_NO_RETRY",
+    "outer_CLI": 1,
+    "stop_reason": "CLI_PROCESS_TIMEOUT",
+    "elapsed_seconds": 62.326,
+    "report_text_sent": false,
+    "private_source_sent": false,
+    "company_data_sent": false,
+    "usable_draft_received": false,
+    "retry_performed": false,
+    "integrated_implementation_author": "Codex local implementation; existing archive/gateway components reused"
+  },
+  "validation": {
+    "profile_tests": 44,
+    "archived_publisher_tests": 26,
+    "sealed_profile_tests": 18,
+    "revision_approval_tests": 7,
+    "full_suite_tests": 1362,
+    "full_suite_failures": 0,
+    "full_suite_errors": 0,
+    "full_suite_skipped": 2,
+    "full_suite_seconds": 46.161
+  },
+  "campaign_usage_unchanged": {
+    "total_cli": 18,
+    "by_kind": {
+      "pair": 12,
+      "evaluator": 6,
+      "retrieval": 0
+    },
+    "http": 7,
+    "unfinished": [],
+    "violations": []
+  },
+  "fresh_holdout_claimed": false,
+  "quality_gate_passed": false,
+  "Y_changed": false
+}

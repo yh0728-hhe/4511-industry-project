@@ -1,0 +1,40 @@
+{
+  "status": "IDENTITY_ONLY_SELECTION_FROZEN_BEFORE_NEW_SOURCE_INSPECTION",
+  "seed": "QUALITY-ACCEPTANCE-20261130-001:identity-only-heldout-v1",
+  "method": "Continue original ascending SHA256(seed|original_YC_slug), excluding recorded prior protocol/config exposures and post-run reviewed cases. Preserve original case manifest and outcomes. No availability, Y or performance selection.",
+  "select_count": 2,
+  "identity_csv": "data/processed/w24_spreadsheet_2024-03-25.csv",
+  "identity_csv_sha256": "9ac6b85e33e7f57b301a0b3acdd4e75a98642e4c781b3ca7a2e37639aa4b51fd",
+  "exclusion_sources": {
+    "original_audit_sha256": "c1068c9046f8923144de0d5e926bb139eb938ff4a409fbf290688bc9a08544b6",
+    "postrun_registry_sha256": "f074facc73e7b2ad71ff68e3af3fe516945c04488520a449ba83db76981c0899",
+    "additional_conservative_exclusion": "Abel was an earlier sealed experiment referenced in the user-authorized task history; excluded even if not present in the old audit list."
+  },
+  "excluded_refs": [
+    "abel",
+    "adagy-robotics",
+    "aedilic",
+    "aether-energy",
+    "agenthub",
+    "agentic-labs-2",
+    "aidy",
+    "airfront",
+    "alacrity",
+    "alai",
+    "amber-ai",
+    "anaphero",
+    "attunement",
+    "corefin",
+    "danswer",
+    "hatchet-2",
+    "lantern-2",
+    "million-js",
+    "resonance",
+    "zep-ai"
+  ],
+  "source_requests_authorized_by_this_intent": 0,
+  "model_calls_authorized_by_this_intent": 0,
+  "no_replacement_after_source_or_output_inspection": true,
+  "quality_gate_passed": false,
+  "limits": "Record-based exposure audit, not absence of model pretraining, unrecorded external work or prior financing research. Any later discovered exposure must be reported before treating a case as independent."
+}

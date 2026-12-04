@@ -1,0 +1,18 @@
+{
+  "status": "FROZEN_BEFORE_NEW_SELECTION_OR_MODEL_TEST",
+  "model_revision": "de9a5e6ba9ba49531a022dba17e35ffeb2a6fad8",
+  "threshold": 0.5,
+  "selection": "Continue original seeded public QA ranking; exclude all prior public test source IDs including v8. First4groups with2supported/2unsupported each. No replacement by model success.",
+  "fresh_test_responses": 16,
+  "development_comparison": "Same16 public v8 examples, explicitly exposed development comparison, not held-out proof.",
+  "local_inference_pairs_max": 32,
+  "max_input_tokens": 3072,
+  "cpu_threads": 2,
+  "max_wall_seconds": 300,
+  "model_calls_to_Claude": 0,
+  "API_calls": 0,
+  "new_company_HTTP": 0,
+  "gold_hidden_until_predictions_sealed": true,
+  "weights_training": false,
+  "quality_gate_passed": false
+}

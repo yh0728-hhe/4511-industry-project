@@ -1,0 +1,14 @@
+{
+  "failed_source_commit": "e59d0b86d87b26a63c6ef42878c3fde9e2d237d9",
+  "run_id": 47054126518,
+  "failed_job": 144073146230,
+  "readiness": "success",
+  "ubuntu_MCP": "success",
+  "windows_SDK_tests": 8,
+  "windows_session_parent_tests": 3,
+  "windows_failure": "test_mcp_setup lexical string comparison of C:/Users/RUNNER~1 versus C:/Users/runneradmin for the same resolved directory",
+  "repair": "Compare canonical Path.resolve results. Runtime behavior unchanged.",
+  "local_targeted_tests": 2,
+  "rerun_status": "PENDING_NEW_COMMIT_CI",
+  "quality_gate_passed": false
+}

@@ -1,0 +1,15 @@
+{
+  "status": "EXPLICIT_USER_APPROVAL",
+  "proposal_sha256": "5a35fff33e8ee987dcde8df6a8d53281aba3f3852d46365551068410791b02da",
+  "case_manifest_sha256": "c28125d61521910128124e817a76cc026fbbba86e710352688929aa85d65d99d",
+  "destination": "EXISTING_CLAUDE_SUBSCRIPTION",
+  "caps": {
+    "outer_CLI": 72,
+    "source_HTTP": 20
+  },
+  "allow_new_report_crosscheck": true,
+  "exclude_legacy_reports": true,
+  "exclude_source_code_Y_credentials": true,
+  "user_approval_quote": "批准这个范围，继续",
+  "source_user_message_id": "Current chat 2026-12-03 explicit reply following72CLI/20HTTP fresh-report scope; native platform message ID unavailable"
+}

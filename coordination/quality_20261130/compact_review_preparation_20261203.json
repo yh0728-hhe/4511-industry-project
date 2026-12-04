@@ -1,0 +1,62 @@
+{
+  "status": "CURRENT_CANDIDATE_INPUTS_VERIFIED_OFFLINE_NOT_EXECUTED",
+  "supersedes": "Prototype001 and dependency-binding002 preserved; current003 additionally binds reference validation and source/report guards.",
+  "arms": [
+    {
+      "arm": "single_analyst",
+      "output": "results/scratch/workflow_20261130/compact_review_preparation_20261203_003/single_analyst",
+      "field_count": 8,
+      "source_count": 1,
+      "source_dates": [
+        "2024-04-02T19:06:41+00:00"
+      ],
+      "classification_input_sha256": "31f25150f327434d680d322dfcc260f3b36b7dbfdc042b03b0e72079431f2788",
+      "preparation_manifest_sha256": "91b7703fbe81c6183fafffb4f9bdf12ac0da511218c0b36f3dcf51094b75db02",
+      "verification": {
+        "status": "PREPARATION_HASHES_AND_CURRENT_INPUT_BINDINGS_VERIFIED_NOT_MODEL_QUALITY",
+        "field_count": 8,
+        "model_calls": 0,
+        "source_HTTP": 0,
+        "quality_gate_passed": false
+      }
+    },
+    {
+      "arm": "committee",
+      "output": "results/scratch/workflow_20261130/compact_review_preparation_20261203_003/committee",
+      "field_count": 11,
+      "source_count": 1,
+      "source_dates": [
+        "2024-04-02T19:06:41+00:00"
+      ],
+      "classification_input_sha256": "9f077539cd5a2c77a3cf8db47d60619136ec0119c0ef64750e987fb399286977",
+      "preparation_manifest_sha256": "078c64580dee4992098e76de6248c461a7c9c23cc9e9c207dee0243d0183b40d",
+      "verification": {
+        "status": "PREPARATION_HASHES_AND_CURRENT_INPUT_BINDINGS_VERIFIED_NOT_MODEL_QUALITY",
+        "field_count": 11,
+        "model_calls": 0,
+        "source_HTTP": 0,
+        "quality_gate_passed": false
+      }
+    }
+  ],
+  "frozen_case_roster": [
+    {
+      "company_id": "marr-labs",
+      "original_admitted_sources": 1,
+      "status": "BOTH_SAVED_REPORT_INPUTS_PREPARED_NOT_SCORED"
+    },
+    {
+      "company_id": "drymerge",
+      "original_admitted_sources": 0,
+      "status": "ORIGINAL_ABSTENTION_RETAINED_NOT_ESTIMABLE",
+      "later_parser_repair": "EXPOSED_DEVELOPMENT_ONLY_NOT_SUBSTITUTED"
+    }
+  ],
+  "dated_reference_model_execution": false,
+  "source_only_reference_required_before_complete_review": true,
+  "whole_workflow_accuracy": null,
+  "semantic_quality_or_latency_verified": false,
+  "model_calls": 0,
+  "source_HTTP": 0,
+  "quality_gate_passed": false
+}

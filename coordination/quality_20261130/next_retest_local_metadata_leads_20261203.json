@@ -1,0 +1,502 @@
+{
+  "status": "LOCAL_METADATA_ONLY_NOT_ADMITTED_SOURCE",
+  "files_checked": 821,
+  "matches": [
+    {
+      "path": "D:\\哥大学习\\4511 industry project\\wt-quality\\data\\metadata\\survival_no_funding_20261107\\company_identity_anchors.json",
+      "sha256": "6ef818b3c59582862a5f140c6b708c0cfbe7bd2e5498765f329b92547ba98a30",
+      "fields": {
+        "company_id": "quary",
+        "observed_profile_url": "https://www.ycombinator.com/companies/quary",
+        "source_company_id": 29260
+      }
+    },
+    {
+      "path": "D:\\哥大学习\\4511 industry project\\wt-quality\\data\\metadata\\survival_no_funding_20261107\\dated_activity_leads.json",
+      "sha256": "ae644222042cbfe3ae996851967e803c5a01f2576568cc1727e44c86b7b5d32e",
+      "fields": {
+        "company_id": "quary",
+        "activity_date": "2024-02-05",
+        "date_semantics": "YC_LAUNCH_CREATED_AT_NOT_PUBLICATION",
+        "source_url": "https://www.ycombinator.com/launches/KKW-quary-transform-data-together",
+        "observed_profile_url": "https://www.ycombinator.com/companies/quary",
+        "source_company_id": 29260
+      }
+    },
+    {
+      "path": "D:\\哥大学习\\4511 industry project\\wt-quality\\data\\metadata\\survival_no_funding_20261107\\public_observations.json",
+      "sha256": "8233998a4ca80d9adbbc3b0a5f97bdd6dba162765825b0a7c125b4c1d8760d68",
+      "fields": {
+        "url": "https://www.ycombinator.com/companies/quary",
+        "final_url": "https://www.ycombinator.com/companies/quary"
+      }
+    },
+    {
+      "path": "D:\\哥大学习\\4511 industry project\\wt-quality\\data\\metadata\\survival_no_funding_20261107\\public_observations.json",
+      "sha256": "8233998a4ca80d9adbbc3b0a5f97bdd6dba162765825b0a7c125b4c1d8760d68",
+      "fields": {
+        "url": "https://quary.dev"
+      }
+    },
+    {
+      "path": "D:\\哥大学习\\4511 industry project\\wt-quality\\data\\metadata\\survival_no_funding_20261107\\reviewed_evidence.json",
+      "sha256": "aa6970dbeb5f84eeb7c72888a55b9c0d11affb78bef813247a7b9401811bf65d",
+      "fields": {
+        "company_id": "quary",
+        "last_verified_information_date": "2025-01-15",
+        "acquisition_announcement_date": "2025-01-15",
+        "acquisition_announcement_date_semantics": "ARCHIVED_ACQUIRER_ARTICLE_WITH_PUBLISHER_DATE",
+        "acquisition_source_proof_verified": true
+      }
+    },
+    {
+      "path": "D:\\哥大学习\\4511 industry project\\wt-quality\\data\\metadata\\survival_no_funding_20261107\\yc_activity_parsed_inputs.json",
+      "sha256": "d5ec9dcf36e895a12c307b33416ca251cd2903556cf5a47fa6d723c27a630605",
+      "fields": {
+        "url": "https://www.ycombinator.com/launches/KKW-quary-transform-data-together",
+        "ycdc_launch_url": "https://www.ycombinator.com/launches/KKW-quary-transform-data-together"
+      }
+    },
+    {
+      "path": "D:\\哥大学习\\4511 industry project\\wt-quality\\data\\metadata\\systematic_y_20261110\\batch-2-reviewed.json",
+      "sha256": "529430dd205e07e1b483c0f7eaf8f6f672e7afd66a58f00f765ed7036b5d2c3d",
+      "fields": {
+        "company_id": "quary"
+      }
+    },
+    {
+      "path": "D:\\哥大学习\\4511 industry project\\wt-quality\\data\\metadata\\systematic_y_20261110\\issuer_batch_reviews.json",
+      "sha256": "10c374f9d04ce05bb558e47966a0a8040bc877c569d96c3e613a03db935817f5",
+      "fields": {
+        "company_id": "quary"
+      }
+    },
+    {
+      "path": "D:\\哥大学习\\4511 industry project\\wt-quality\\data\\metadata\\systematic_y_20261110\\issuer_batch_reviews.json",
+      "sha256": "10c374f9d04ce05bb558e47966a0a8040bc877c569d96c3e613a03db935817f5",
+      "fields": {
+        "url": "https://www.quary.dev",
+        "date": "unknown",
+        "date_semantics": "N/A"
+      }
+    },
+    {
+      "path": "D:\\哥大学习\\4511 industry project\\wt-quality\\data\\metadata\\systematic_y_20261110\\issuer_source_inventory.json",
+      "sha256": "e175ad6d233ef3b5f864ab545d9092e65c97e4c65e16ab98f1c113ac07722841",
+      "fields": {
+        "company_id": "quary",
+        "url": "https://www.quary.dev",
+        "prior_requested_url": "https://quary.dev"
+      }
+    },
+    {
+      "path": "D:\\哥大学习\\4511 industry project\\wt-quality\\data\\metadata\\systematic_y_20261110\\source_followup_queue.json",
+      "sha256": "ee31207e16e58ea8bcf9d1971fa00f75c06e5405374ebd329d4a043c12d3dc9e",
+      "fields": {
+        "company_id": "quary",
+        "observed_domains": "quary.dev"
+      }
+    },
+    {
+      "path": "D:\\哥大学习\\4511 industry project\\wt-quality\\data\\metadata\\website_rechecks_20261110\\observations.json",
+      "sha256": "32705a0cdb27f8b72cca09b2e1378e65b69d74490d0603332b4cb823ebdd2858",
+      "fields": {
+        "company_id": "quary",
+        "url": "https://quary.dev"
+      }
+    },
+    {
+      "path": "D:\\哥大学习\\4511 industry project\\wt-quality\\data\\metadata\\website_rechecks_20261110\\observations.json",
+      "sha256": "32705a0cdb27f8b72cca09b2e1378e65b69d74490d0603332b4cb823ebdd2858",
+      "fields": {
+        "company_id": "quary",
+        "url": "https://quary.dev"
+      }
+    },
+    {
+      "path": "D:\\哥大学习\\4511 industry project\\wt-quality\\data\\metadata\\website_rechecks_20261110\\observations.json",
+      "sha256": "32705a0cdb27f8b72cca09b2e1378e65b69d74490d0603332b4cb823ebdd2858",
+      "fields": {
+        "company_id": "quary",
+        "url": "https://quary.dev"
+      }
+    },
+    {
+      "path": "D:\\哥大学习\\4511 industry project\\wt-quality\\data\\metadata\\y_company_pages_20261113\\company_page_checks.json",
+      "sha256": "a7e9c185040964b7c8e9fe16e4b47c703501798adfc218b55610bf2be013f7cc",
+      "fields": {
+        "company_id": "quary",
+        "candidate_pages": 0
+      }
+    },
+    {
+      "path": "D:\\哥大学习\\4511 industry project\\wt-quality\\data\\metadata\\y_company_pages_20261113\\company_page_checks.json",
+      "sha256": "a7e9c185040964b7c8e9fe16e4b47c703501798adfc218b55610bf2be013f7cc",
+      "fields": {
+        "requested_url": "https://www.quary.dev"
+      }
+    },
+    {
+      "path": "D:\\哥大学习\\4511 industry project\\wt-quality\\data\\metadata\\y_continuous_20261109\\acquisition_archive_reviews.json",
+      "sha256": "1aa413cd7293e40b89d4969be4753a8312e91bfc458f18c72eb1b77fb8f89610",
+      "fields": {
+        "company_id": "quary-status",
+        "domain": "tobikodata.com",
+        "path": "/blog/tobiko-acquires-quary",
+        "url": "https://web.archive.org/web/20251214144740id_/https://www.tobikodata.com/blog/tobiko-acquires-quary"
+      }
+    },
+    {
+      "path": "D:\\哥大学习\\4511 industry project\\wt-quality\\data\\metadata\\y_continuous_20261109\\acquisition_archive_reviews.json",
+      "sha256": "1aa413cd7293e40b89d4969be4753a8312e91bfc458f18c72eb1b77fb8f89610",
+      "fields": {
+        "original_url": "https://www.tobikodata.com/blog/tobiko-acquires-quary",
+        "replay_url": "https://web.archive.org/web/20251214144740id_/https://www.tobikodata.com/blog/tobiko-acquires-quary",
+        "memento_datetime": "2025-12-14T14:47:40+00:00",
+        "availability_proof": "READABLE_REPLAY_MATCHING_MEMENTO",
+        "identity_proof": "CALLER_SUPPLIED_DOMAIN_ANCHOR_NOT_INDEPENDENT_OWNERSHIP_CHECK"
+      }
+    },
+    {
+      "path": "D:\\哥大学习\\4511 industry project\\wt-quality\\data\\metadata\\y_continuous_20261109\\day_root_dispositions.json",
+      "sha256": "07038bef5e0649f414ebf0958e3fb16f23e06f6521a9e9c336c076e64f69ee56",
+      "fields": {
+        "company_id": "quary"
+      }
+    },
+    {
+      "path": "D:\\哥大学习\\4511 industry project\\wt-quality\\data\\metadata\\y_evidence_expansion_20261113\\plugin_refresh_review.json",
+      "sha256": "5bdf1d29c00157cffd57613692900c01c157713d58c8d33da1f3b142153cdfc1",
+      "fields": {
+        "company_id": "quary"
+      }
+    },
+    {
+      "path": "D:\\哥大学习\\4511 industry project\\wt-quality\\data\\metadata\\y_july_sweep_20261114\\batch_3_actual_audit.json",
+      "sha256": "449d099426c4ed23aea6ba54eda9d8e74b8ec6df6d3427c57c1208e6a6d88c0b",
+      "fields": {
+        "company_id": "quary"
+      }
+    },
+    {
+      "path": "D:\\哥大学习\\4511 industry project\\wt-quality\\data\\metadata\\y_recovery_20261107\\absence_domain_candidates.json",
+      "sha256": "ca75e6039e617c5d5f1659955cc0df1622b8980d417c732b74085aed98816c77",
+      "fields": {
+        "company_id": "quary",
+        "candidate_count": 1
+      }
+    },
+    {
+      "path": "D:\\哥大学习\\4511 industry project\\wt-quality\\data\\metadata\\y_recovery_20261107\\absence_domain_candidates.json",
+      "sha256": "ca75e6039e617c5d5f1659955cc0df1622b8980d417c732b74085aed98816c77",
+      "fields": {
+        "website_url": "https://www.quary.dev"
+      }
+    },
+    {
+      "path": "D:\\哥大学习\\4511 industry project\\wt-quality\\data\\metadata\\y_recovery_20261107\\absence_targets.json",
+      "sha256": "9e6d2c50c50a64a977f58a64f644f6028ebf598003c23ed1e4c13c653ca40e68",
+      "fields": {
+        "company_id": "quary"
+      }
+    },
+    {
+      "path": "D:\\哥大学习\\4511 industry project\\wt-quality\\data\\metadata\\y_webpass_20261113_batch3\\new_evidence.json",
+      "sha256": "cf1bea4ec0097b38c3e1476c08f356607c9338872bb4a3743a90e8913fe2458d",
+      "fields": {
+        "company_id": "quary"
+      }
+    },
+    {
+      "path": "D:\\哥大学习\\4511 industry project\\wt-quality\\data\\metadata\\y_webpass_20261113_batch3\\tool_invocation_audit.json",
+      "sha256": "91cd37c5e7773d65b57193988340b334be3ba032c3a5af62c8c0cc1f5eb52261",
+      "fields": {
+        "company_id": "quary"
+      }
+    },
+    {
+      "path": "D:\\哥大学习\\4511 industry project\\wt-quality\\data\\metadata\\noon_coverage_20261115\\batch_1\\proposed_evidence_ledger.json",
+      "sha256": "454d26fd7a727f9aaaab05df00c754cc27489a088b3847e4f380e69ac8992e69",
+      "fields": {
+        "company_id": "quary",
+        "sourceURL": "https://www.crunchbase.com/organization/quary (reused from y_july_sweep_20261114 funding ledger, row 23)",
+        "sourcepublicationdate": "UNKNOWN",
+        "eventdateifknown": "2025-01-15 (acquisition by Tobiko Data, already reviewed in prior_status)",
+        "dateprecision": "day (as reported)",
+        "noinventeddatesoramounts": "No new dates/amounts introduced; reused prior finding verbatim."
+      }
+    },
+    {
+      "path": "D:\\哥大学习\\4511 industry project\\wt-quality\\data\\metadata\\night_20261115\\funding_batch_3\\classification_ledger.json",
+      "sha256": "30828bf9b72b30982d37cef7688c60bc0bd04c6cfc68fa3d1f89115ea5622872",
+      "fields": {
+        "company_id": "quary"
+      }
+    },
+    {
+      "path": "D:\\哥大学习\\4511 industry project\\wt-quality\\data\\metadata\\muse_v3_review_20261117\\queue16_root_review\\remaining84_browser_queue.json",
+      "sha256": "9d861bbf8492fbad31d8f80c30606210c4c8cf53b659c21ac5ace9559d1f6c72",
+      "fields": {
+        "company_id": "quary"
+      }
+    },
+    {
+      "path": "D:\\哥大学习\\4511 industry project\\wt-quality\\data\\metadata\\muse_v3_review_20261117\\queue16_root_review\\remaining84_root_review\\remaining81_snapshot.json",
+      "sha256": "d11824b200dcc7a5e5b05b3c326a784ed37614b6b4a2f6d0d657a58f075ac77c",
+      "fields": {
+        "company_id": "quary"
+      }
+    },
+    {
+      "path": "D:\\哥大学习\\4511 industry project\\wt-quality\\data\\metadata\\muse_v3_review_20261117\\queue16_root_review\\remaining84_root_review\\root_decisions.json",
+      "sha256": "37ba0ef7398af127952842763ad5ab537f551368091245218a0115cbb951ac0d",
+      "fields": {
+        "company_id": "quary"
+      }
+    },
+    {
+      "path": "D:\\哥大学习\\4511 industry project\\wt-quality\\data\\metadata\\muse_v3_review_20261117\\queue16_root_review\\remaining84_root_review\\root_decisions.json",
+      "sha256": "37ba0ef7398af127952842763ad5ab537f551368091245218a0115cbb951ac0d",
+      "fields": {
+        "company_id": "quary",
+        "实际读取URL": "无新线索，未重跑旧页"
+      }
+    },
+    {
+      "path": "D:\\哥大学习\\4511 industry project\\private-repo\\data\\metadata\\survival_no_funding_20261107\\company_identity_anchors.json",
+      "sha256": "6ef818b3c59582862a5f140c6b708c0cfbe7bd2e5498765f329b92547ba98a30",
+      "fields": {
+        "company_id": "quary",
+        "observed_profile_url": "https://www.ycombinator.com/companies/quary",
+        "source_company_id": 29260
+      }
+    },
+    {
+      "path": "D:\\哥大学习\\4511 industry project\\private-repo\\data\\metadata\\survival_no_funding_20261107\\dated_activity_leads.json",
+      "sha256": "ae644222042cbfe3ae996851967e803c5a01f2576568cc1727e44c86b7b5d32e",
+      "fields": {
+        "company_id": "quary",
+        "activity_date": "2024-02-05",
+        "date_semantics": "YC_LAUNCH_CREATED_AT_NOT_PUBLICATION",
+        "source_url": "https://www.ycombinator.com/launches/KKW-quary-transform-data-together",
+        "observed_profile_url": "https://www.ycombinator.com/companies/quary",
+        "source_company_id": 29260
+      }
+    },
+    {
+      "path": "D:\\哥大学习\\4511 industry project\\private-repo\\data\\metadata\\survival_no_funding_20261107\\public_observations.json",
+      "sha256": "8233998a4ca80d9adbbc3b0a5f97bdd6dba162765825b0a7c125b4c1d8760d68",
+      "fields": {
+        "url": "https://www.ycombinator.com/companies/quary",
+        "final_url": "https://www.ycombinator.com/companies/quary"
+      }
+    },
+    {
+      "path": "D:\\哥大学习\\4511 industry project\\private-repo\\data\\metadata\\survival_no_funding_20261107\\public_observations.json",
+      "sha256": "8233998a4ca80d9adbbc3b0a5f97bdd6dba162765825b0a7c125b4c1d8760d68",
+      "fields": {
+        "url": "https://quary.dev"
+      }
+    },
+    {
+      "path": "D:\\哥大学习\\4511 industry project\\private-repo\\data\\metadata\\survival_no_funding_20261107\\reviewed_evidence.json",
+      "sha256": "aa6970dbeb5f84eeb7c72888a55b9c0d11affb78bef813247a7b9401811bf65d",
+      "fields": {
+        "company_id": "quary",
+        "last_verified_information_date": "2025-01-15",
+        "acquisition_announcement_date": "2025-01-15",
+        "acquisition_announcement_date_semantics": "ARCHIVED_ACQUIRER_ARTICLE_WITH_PUBLISHER_DATE",
+        "acquisition_source_proof_verified": true
+      }
+    },
+    {
+      "path": "D:\\哥大学习\\4511 industry project\\private-repo\\data\\metadata\\survival_no_funding_20261107\\yc_activity_parsed_inputs.json",
+      "sha256": "d5ec9dcf36e895a12c307b33416ca251cd2903556cf5a47fa6d723c27a630605",
+      "fields": {
+        "url": "https://www.ycombinator.com/launches/KKW-quary-transform-data-together",
+        "ycdc_launch_url": "https://www.ycombinator.com/launches/KKW-quary-transform-data-together"
+      }
+    },
+    {
+      "path": "D:\\哥大学习\\4511 industry project\\private-repo\\data\\metadata\\systematic_y_20261110\\batch-2-reviewed.json",
+      "sha256": "529430dd205e07e1b483c0f7eaf8f6f672e7afd66a58f00f765ed7036b5d2c3d",
+      "fields": {
+        "company_id": "quary"
+      }
+    },
+    {
+      "path": "D:\\哥大学习\\4511 industry project\\private-repo\\data\\metadata\\systematic_y_20261110\\issuer_batch_reviews.json",
+      "sha256": "10c374f9d04ce05bb558e47966a0a8040bc877c569d96c3e613a03db935817f5",
+      "fields": {
+        "company_id": "quary"
+      }
+    },
+    {
+      "path": "D:\\哥大学习\\4511 industry project\\private-repo\\data\\metadata\\systematic_y_20261110\\issuer_batch_reviews.json",
+      "sha256": "10c374f9d04ce05bb558e47966a0a8040bc877c569d96c3e613a03db935817f5",
+      "fields": {
+        "url": "https://www.quary.dev",
+        "date": "unknown",
+        "date_semantics": "N/A"
+      }
+    },
+    {
+      "path": "D:\\哥大学习\\4511 industry project\\private-repo\\data\\metadata\\systematic_y_20261110\\issuer_source_inventory.json",
+      "sha256": "e175ad6d233ef3b5f864ab545d9092e65c97e4c65e16ab98f1c113ac07722841",
+      "fields": {
+        "company_id": "quary",
+        "url": "https://www.quary.dev",
+        "prior_requested_url": "https://quary.dev"
+      }
+    },
+    {
+      "path": "D:\\哥大学习\\4511 industry project\\private-repo\\data\\metadata\\systematic_y_20261110\\source_followup_queue.json",
+      "sha256": "ee31207e16e58ea8bcf9d1971fa00f75c06e5405374ebd329d4a043c12d3dc9e",
+      "fields": {
+        "company_id": "quary",
+        "observed_domains": "quary.dev"
+      }
+    },
+    {
+      "path": "D:\\哥大学习\\4511 industry project\\private-repo\\data\\metadata\\website_rechecks_20261110\\observations.json",
+      "sha256": "32705a0cdb27f8b72cca09b2e1378e65b69d74490d0603332b4cb823ebdd2858",
+      "fields": {
+        "company_id": "quary",
+        "url": "https://quary.dev"
+      }
+    },
+    {
+      "path": "D:\\哥大学习\\4511 industry project\\private-repo\\data\\metadata\\website_rechecks_20261110\\observations.json",
+      "sha256": "32705a0cdb27f8b72cca09b2e1378e65b69d74490d0603332b4cb823ebdd2858",
+      "fields": {
+        "company_id": "quary",
+        "url": "https://quary.dev"
+      }
+    },
+    {
+      "path": "D:\\哥大学习\\4511 industry project\\private-repo\\data\\metadata\\website_rechecks_20261110\\observations.json",
+      "sha256": "32705a0cdb27f8b72cca09b2e1378e65b69d74490d0603332b4cb823ebdd2858",
+      "fields": {
+        "company_id": "quary",
+        "url": "https://quary.dev"
+      }
+    },
+    {
+      "path": "D:\\哥大学习\\4511 industry project\\private-repo\\data\\metadata\\y_company_pages_20261113\\company_page_checks.json",
+      "sha256": "a7e9c185040964b7c8e9fe16e4b47c703501798adfc218b55610bf2be013f7cc",
+      "fields": {
+        "company_id": "quary",
+        "candidate_pages": 0
+      }
+    },
+    {
+      "path": "D:\\哥大学习\\4511 industry project\\private-repo\\data\\metadata\\y_company_pages_20261113\\company_page_checks.json",
+      "sha256": "a7e9c185040964b7c8e9fe16e4b47c703501798adfc218b55610bf2be013f7cc",
+      "fields": {
+        "requested_url": "https://www.quary.dev"
+      }
+    },
+    {
+      "path": "D:\\哥大学习\\4511 industry project\\private-repo\\data\\metadata\\y_continuous_20261109\\acquisition_archive_reviews.json",
+      "sha256": "1aa413cd7293e40b89d4969be4753a8312e91bfc458f18c72eb1b77fb8f89610",
+      "fields": {
+        "company_id": "quary-status",
+        "domain": "tobikodata.com",
+        "path": "/blog/tobiko-acquires-quary",
+        "url": "https://web.archive.org/web/20251214144740id_/https://www.tobikodata.com/blog/tobiko-acquires-quary"
+      }
+    },
+    {
+      "path": "D:\\哥大学习\\4511 industry project\\private-repo\\data\\metadata\\y_continuous_20261109\\acquisition_archive_reviews.json",
+      "sha256": "1aa413cd7293e40b89d4969be4753a8312e91bfc458f18c72eb1b77fb8f89610",
+      "fields": {
+        "original_url": "https://www.tobikodata.com/blog/tobiko-acquires-quary",
+        "replay_url": "https://web.archive.org/web/20251214144740id_/https://www.tobikodata.com/blog/tobiko-acquires-quary",
+        "memento_datetime": "2025-12-14T14:47:40+00:00",
+        "availability_proof": "READABLE_REPLAY_MATCHING_MEMENTO",
+        "identity_proof": "CALLER_SUPPLIED_DOMAIN_ANCHOR_NOT_INDEPENDENT_OWNERSHIP_CHECK"
+      }
+    },
+    {
+      "path": "D:\\哥大学习\\4511 industry project\\private-repo\\data\\metadata\\y_continuous_20261109\\day_root_dispositions.json",
+      "sha256": "07038bef5e0649f414ebf0958e3fb16f23e06f6521a9e9c336c076e64f69ee56",
+      "fields": {
+        "company_id": "quary"
+      }
+    },
+    {
+      "path": "D:\\哥大学习\\4511 industry project\\private-repo\\data\\metadata\\y_evidence_expansion_20261113\\plugin_refresh_review.json",
+      "sha256": "5bdf1d29c00157cffd57613692900c01c157713d58c8d33da1f3b142153cdfc1",
+      "fields": {
+        "company_id": "quary"
+      }
+    },
+    {
+      "path": "D:\\哥大学习\\4511 industry project\\private-repo\\data\\metadata\\y_july_sweep_20261114\\batch_3_actual_audit.json",
+      "sha256": "449d099426c4ed23aea6ba54eda9d8e74b8ec6df6d3427c57c1208e6a6d88c0b",
+      "fields": {
+        "company_id": "quary"
+      }
+    },
+    {
+      "path": "D:\\哥大学习\\4511 industry project\\private-repo\\data\\metadata\\y_recovery_20261107\\absence_domain_candidates.json",
+      "sha256": "ca75e6039e617c5d5f1659955cc0df1622b8980d417c732b74085aed98816c77",
+      "fields": {
+        "company_id": "quary",
+        "candidate_count": 1
+      }
+    },
+    {
+      "path": "D:\\哥大学习\\4511 industry project\\private-repo\\data\\metadata\\y_recovery_20261107\\absence_domain_candidates.json",
+      "sha256": "ca75e6039e617c5d5f1659955cc0df1622b8980d417c732b74085aed98816c77",
+      "fields": {
+        "website_url": "https://www.quary.dev"
+      }
+    },
+    {
+      "path": "D:\\哥大学习\\4511 industry project\\private-repo\\data\\metadata\\y_recovery_20261107\\absence_targets.json",
+      "sha256": "9e6d2c50c50a64a977f58a64f644f6028ebf598003c23ed1e4c13c653ca40e68",
+      "fields": {
+        "company_id": "quary"
+      }
+    },
+    {
+      "path": "D:\\哥大学习\\4511 industry project\\private-repo\\data\\metadata\\y_webpass_20261113_batch3\\new_evidence.json",
+      "sha256": "cf1bea4ec0097b38c3e1476c08f356607c9338872bb4a3743a90e8913fe2458d",
+      "fields": {
+        "company_id": "quary"
+      }
+    },
+    {
+      "path": "D:\\哥大学习\\4511 industry project\\private-repo\\data\\metadata\\y_webpass_20261113_batch3\\tool_invocation_audit.json",
+      "sha256": "91cd37c5e7773d65b57193988340b334be3ba032c3a5af62c8c0cc1f5eb52261",
+      "fields": {
+        "company_id": "quary"
+      }
+    },
+    {
+      "path": "D:\\哥大学习\\4511 industry project\\private-repo\\data\\metadata\\noon_coverage_20261115\\batch_1\\proposed_evidence_ledger.json",
+      "sha256": "454d26fd7a727f9aaaab05df00c754cc27489a088b3847e4f380e69ac8992e69",
+      "fields": {
+        "company_id": "quary",
+        "sourceURL": "https://www.crunchbase.com/organization/quary (reused from y_july_sweep_20261114 funding ledger, row 23)",
+        "sourcepublicationdate": "UNKNOWN",
+        "eventdateifknown": "2025-01-15 (acquisition by Tobiko Data, already reviewed in prior_status)",
+        "dateprecision": "day (as reported)",
+        "noinventeddatesoramounts": "No new dates/amounts introduced; reused prior finding verbatim."
+      }
+    },
+    {
+      "path": "D:\\哥大学习\\4511 industry project\\private-repo\\data\\metadata\\night_20261115\\funding_batch_3\\classification_ledger.json",
+      "sha256": "30828bf9b72b30982d37cef7688c60bc0bd04c6cfc68fa3d1f89115ea5622872",
+      "fields": {
+        "company_id": "quary"
+      }
+    }
+  ],
+  "source_body_validated": false,
+  "archive_absence_proven": false,
+  "new_model_calls": 0,
+  "new_HTTP": 0,
+  "quality_gate_passed": false
+}

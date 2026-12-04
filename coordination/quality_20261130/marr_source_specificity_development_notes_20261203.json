@@ -1,0 +1,61 @@
+{
+  "status": "DEVELOPMENT_NOTES_NOT_INDEPENDENT_LABELS",
+  "items": [
+    {
+      "issue_id": "MARR-DEV-20261203-001",
+      "arm": "single_analyst",
+      "stage": "SAVED_FINAL_ANALYSIS",
+      "field_id": "rationale",
+      "field_sha256": "ab07b8aca0a60e1b9cbc20205f329ee87246f7877b7156033ce6dcd13bed6e80",
+      "start": 817,
+      "end": 893,
+      "excerpt_sha256": "5f65d7d9aff18b906d4e4194cd280926a631354a370873d08457388336c99040",
+      "source_context_sha256": "5a62b81072b5f77dbb346f48238ca068eb9927c7c280b8427bff400c35d7a11d",
+      "kind": "OFF_TARGET_DILIGENCE_THEME",
+      "note": "The admitted company description does not establish an SDK or software package; this gap appears to import a generic artifact example. Not a critical false company fact.",
+      "reviewer_type": "CODEX_DEVELOPMENT_REVIEW",
+      "independent_adjudication": false,
+      "semantic_defect_confirmed": false,
+      "quality_gate_passed": false
+    },
+    {
+      "issue_id": "MARR-DEV-20261203-002",
+      "arm": "committee",
+      "stage": "SAVED_FINAL_ANALYSIS",
+      "field_id": "rationale",
+      "field_sha256": "eac800d801aca50ddd327b35636e58f9f8a3c98b32b91186c33217eb1d5f916e",
+      "start": 176,
+      "end": 209,
+      "excerpt_sha256": "18c58ecbebcc7d6e90748db9c722f829cecba26159f97774b13ff75a41bb1425",
+      "source_context_sha256": "5a62b81072b5f77dbb346f48238ca068eb9927c7c280b8427bff400c35d7a11d",
+      "kind": "SOURCE_AUTHORSHIP_PRECISION",
+      "note": "The source verifier establishes publisher association, not exact authorship or self-publication. This wording needs scrutiny; no independent adjudication has been performed.",
+      "reviewer_type": "CODEX_DEVELOPMENT_REVIEW",
+      "independent_adjudication": false,
+      "semantic_defect_confirmed": false,
+      "quality_gate_passed": false
+    },
+    {
+      "issue_id": "MARR-DEV-20261203-003",
+      "arm": "committee",
+      "stage": "SAVED_FINAL_ANALYSIS",
+      "field_id": "rationale",
+      "field_sha256": "eac800d801aca50ddd327b35636e58f9f8a3c98b32b91186c33217eb1d5f916e",
+      "start": 344,
+      "end": 407,
+      "excerpt_sha256": "abfdc184f9f8b57866a89b76f1e8a0dba9ab64b9c2e5dd2165e7a90bbd8ce9e3",
+      "source_context_sha256": "5a62b81072b5f77dbb346f48238ca068eb9927c7c280b8427bff400c35d7a11d",
+      "kind": "AUDIT_CONTEXT_SCOPE",
+      "note": "A claim about the internal trace cannot be checked from company-source text alone. Preserve it as an audit-scope limitation rather than fabricate support or silently exclude it.",
+      "reviewer_type": "CODEX_DEVELOPMENT_REVIEW",
+      "independent_adjudication": false,
+      "semantic_defect_confirmed": false,
+      "quality_gate_passed": false
+    }
+  ],
+  "old_results_unchanged": true,
+  "new_model_calls": 0,
+  "new_HTTP": 0,
+  "not_evaluator_calibration_gold": true,
+  "quality_gate_passed": false
+}

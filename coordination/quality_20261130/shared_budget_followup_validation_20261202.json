@@ -1,0 +1,43 @@
+{
+  "status": "SHARED_ALLOCATION_AND_LATEST_PREFIX_VERIFIED_NO_REPORT_DISPATCH",
+  "campaign_budget_protocol_id": "QUALITY-PUBLIC-SOURCE-REFERENCE-20261202-004",
+  "campaign_budget_protocol_sha256": "cbc5a5967160d6bac64889ad4f642e3c8a2132d03d0556ad093dfc8e09f69e63",
+  "method_protocol_id": "QUALITY-SAVED-REPORT-AUDIT-20261202-003",
+  "method_data_and_prompts_unchanged": true,
+  "private_audit_bindings": "coordination/quality_20261130/saved_report_audit_v3_bindings_004.json",
+  "private_audit_bindings_sha256": "a4e12d39ab44ffae87c3d296577933f19fc0f4dba71ce13bcfbec85db92a97ef",
+  "required_checkpoint": {
+    "path": "coordination/quality_20261130/shared_budget_progress_20261202_public_reference.json",
+    "canonical_sha256": "57a4abe7cd51f93dbbcbe7d74bb2d17c7cb38ac2a01b6e3e8f71fdfd666f90e4"
+  },
+  "consumed_usage": {
+    "total_cli": 20,
+    "by_kind": {
+      "pair": 12,
+      "evaluator": 8,
+      "retrieval": 0
+    },
+    "http": 7,
+    "unfinished": [],
+    "violations": []
+  },
+  "aggregate_model_cap": 48,
+  "aggregate_source_cap": 8,
+  "current_category_caps": {
+    "pair": 28,
+    "evaluator": 20,
+    "retrieval": 0
+  },
+  "still_planned_private_audit_ceiling": 12,
+  "new_model_calls": 0,
+  "new_HTTP": 0,
+  "approval_status": "STILL_PENDING_NOT_INFERRED_FROM_ACTIVE_GOAL",
+  "tests": {
+    "revision_and_progress_gate": 9,
+    "automated_reference": 6,
+    "complete_saved_report_bundles": 4,
+    "failures": 0
+  },
+  "quality_gate_passed": false,
+  "Y_changed": false
+}

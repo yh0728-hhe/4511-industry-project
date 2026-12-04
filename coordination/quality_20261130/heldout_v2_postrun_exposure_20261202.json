@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-02",
+  "parent_case_manifest_unchanged": true,
+  "candidate_commit": "c353239",
+  "original_run_result": "coordination/quality_20261130/heldout_v2_result_20261202.json",
+  "events": [
+    {
+      "company_ref": "resonance",
+      "event": "POST_RUN_OUTPUT_REVIEW_AND_DEFECT_DRIVEN_CODE_CHANGE",
+      "frozen_v2_result_retained": true,
+      "fresh_holdout_for_future_candidate": false
+    },
+    {
+      "company_ref": "attunement",
+      "event": "POST_RUN_ABSTENTION_RESULTS_REVIEWED",
+      "frozen_v2_result_retained": true,
+      "fresh_holdout_for_future_candidate": false
+    }
+  ],
+  "policy": "Keep original two-case results; do not replace them retrospectively. Any subsequent independent retest needs a preselected fresh roster, protocol, source and budget bindings before outputs."
+}

@@ -1,0 +1,50 @@
+{
+  "status": "APPROVED_ALLOCATION_EXECUTED_QUALITY_NOT_PASSED",
+  "approval_quote": "同意调配6次，继续",
+  "allocation": {
+    "pair": 38,
+    "evaluator": 34,
+    "retrieval": 0
+  },
+  "caps": {
+    "CLI": 72,
+    "source_HTTP": 20
+  },
+  "new_actual_CLI": 4,
+  "new_charged_CLI": 6,
+  "current_charged_CLI": 58,
+  "current_actual_CLI": 51,
+  "current_source_HTTP": 13,
+  "units": [
+    {
+      "name": "original reference",
+      "actual": 1,
+      "charged": 2,
+      "result": "ERR_QUOTE_NOT_FOUND; sealed"
+    },
+    {
+      "name": "indexed reference and blind audit",
+      "actual": 2,
+      "charged": 2,
+      "result": "accepted source reference; 1 ANSWERABLE, 3 PARTIAL, 1 UNANSWERABLE"
+    },
+    {
+      "name": "baseline classification",
+      "actual": 1,
+      "charged": 2,
+      "result": "COMPACT_REVIEW_BINDING; source hash copied as report hash; sealed"
+    }
+  ],
+  "quality_gate_passed": false,
+  "accuracy": null,
+  "committee_review_executed": false,
+  "prospective_fix": "namespaced_review.py: qualified hash keys; old failed responses remain rejected; 6 offline tests passed; no live model validation",
+  "remaining_work": [
+    "Richer historical source material sufficient for at least three questions",
+    "Full semantic report review",
+    "Domain-specific evaluator calibration",
+    "Unexposed independent retest",
+    "Real AI-host research task and final release acceptance"
+  ],
+  "no_additional_evaluator_dispatch": true
+}

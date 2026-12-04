@@ -7,6 +7,7 @@ from types import SimpleNamespace
 import json
 import sys
 import unittest
+from unittest.mock import patch
 
 sys.path.insert(0,str(Path(__file__).parents[1]/'src'))
 from closed_loop.fixtures import request
@@ -46,6 +47,19 @@ class BackendTests(unittest.TestCase):
         value=decode_as(LeadPlanOutput,{'tasks':[{'role':'market','question':'market size','subject_id':None,'source_path':None}]})
         self.assertIsInstance(value.tasks[0],PlannedResearch)
         with self.assertRaises(ValueError):decode_as(LeadPlanOutput,{'tasks':[],'funding_total':10})
+
+    def test_typing_optional_and_union_match_builtin_union_schema(self):
+        from dataclasses import dataclass
+        from typing import Optional,Union
+        @dataclass
+        class LegacySchema:
+            verdict: Optional[str]
+            value: Union[str,int]
+        schema=schema_for(LegacySchema)
+        self.assertEqual(schema['properties']['verdict'],schema_for(str | None))
+        self.assertEqual(decode_as(LegacySchema,{'verdict':None,'value':3}),LegacySchema(None,3))
+        with self.assertRaises(ValueError):decode_as(LegacySchema,{'verdict':None,'value':True})
+        with self.assertRaises(ValueError):decode_as(LegacySchema,{'verdict':[], 'value':3})
 
     def test_fake_sdk_request_is_metered_and_capped(self):
         backend,sdk,money,budget=setup()
@@ -131,4 +145,17 @@ class BackendTests(unittest.TestCase):
             with self.assertRaisesRegex(BudgetStopped,'ALREADY_COMPLETED'):APISpendEnvelope('0.20',path)
 
 
-if __name__=='__main__':unittest.main()
+
+
+class LiveBackendCapBindingTests(unittest.TestCase):
+    def test_live_factory_binds_physical_cap_to_explicit_run_budget(self):
+        budget=CallBudget(request(max_model_calls=3))
+        fake_sdk=SimpleNamespace(OpenAI=lambda **kwargs: FakeSDK())
+        with patch.dict('os.environ', {'OPENAI_API_KEY':'fake-test-value'}), patch.dict(sys.modules, {'openai':fake_sdk}):
+            backend=create_live_backend(approved=True,limit_usd='0.20',call_budget=budget)
+        try:
+            self.assertEqual(backend.envelope.request_cap,3)
+        finally:
+            backend.envelope.close()
+
+if __name__=='__main__': unittest.main()

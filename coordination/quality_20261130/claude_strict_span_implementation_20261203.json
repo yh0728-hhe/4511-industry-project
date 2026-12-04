@@ -1,0 +1,22 @@
+{
+  "status": "CLAUDE_IMPLEMENTATION_INTEGRATED_WITH_CODEX_REVIEW",
+  "actual_outer_calls": 1,
+  "new_paid_requests": 0,
+  "source_HTTP": 0,
+  "purpose": "CLAUDE_PRIMARY_IMPLEMENTATION_STRICT_SPAN_SCHEMA",
+  "prompt_sha256": "b9bbf81ee1754ec4c08a3c38e1c3cddf6cff9dfa0891f9e728c023f13ac48372",
+  "returncode": 0,
+  "stderr_present": false,
+  "elapsed_seconds": 10.178,
+  "implementation": "src/closed_loop/strict_review_schema.py",
+  "codex_correction": "Corrected explanation of I=inference,R=recommendation,U=qualified unknown; accepted code dataclasses without changing prior model labels.",
+  "tests": {
+    "strict_schema": 3,
+    "namespaced": 11,
+    "full_suite": 1565,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 8
+  },
+  "quality_gate_passed": false
+}

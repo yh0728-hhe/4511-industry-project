@@ -1,0 +1,13 @@
+# Prospeo source-methodology root adjudication — 2026-11-18
+
+Receivedfe368c6 and read its full193-line report. Official direct root reads: EnrichCompany endpoint docs, linked CompanyObject schema, FundedIQ alternatives blog. No paid API/credentials/contact to providers or extra cohort search.
+
+Decision: retain allfour source-reported date admissions consistently: Topo,PromptArmor,MathDash/BreezLabs,Kabilah. Official financing153/240(63.75%), composite164/240(68.33%),76UNKNOWN; no label or date rewrite. Quality sensitivity excluding allfour remains financing149/composite160/240(66.67%), not official retraction.
+
+Important correction to external report: https://prospeo.io/api-docs/enrich-company links every field to https://prospeo.io/api-docs/company-object . That linked schema DOES define raised_at as the date the funding event occurred; it also explains latest_funding_date as most recent round date, and link as a publicCrunchbase event page. Do not repeat the blanket assertion that no official funding-date semantics exist. No actual per-company API response was requested, and no websiteFundingDate-to-APIraised_at mapping was established. API intended semantics is not independent verification of accuracy or exact legalclosing/announcement distinction.
+
+Official blog https://prospeo.io/s/fundediq-alternatives recommends readers obtain lists/rounds using CrunchbaseorRevli before usingProspeo for contact enrichment. This is workflow advice, NOT a declaration identifying the upstream supplier of the four directory rows. Field-specific Crunchbase link schema does not establish the missing links behind those actual rows. Their original-source provenance remainsUNKNOWN.
+
+External sample22rows/15companies with5target rows onMay3 retained as an external descriptive finding. Controls also contain repeated dates, rawRound numbers are not proven ordinals, and targets were selected for shared date. It establishes neither batch/default dating nor statistical prevalence. No reason to call these five dates independent transaction confirmations; shared source risk remains explicit. No universal public-article-link/primaryannouncement/confirmedclosing requirement added to approved provider policy. Reopen only on real row provenance, source correction or documented field mapping, not another broad scrape.
+
+Raw Muse report remains unchanged for traceability; this root addendum supersedes only the overbroad definition/supplier interpretations. TeamPR3 currently published snapshot remains accurate and requires no numerical refresh. Snapshot validator and source decision/label/hash checks pass; no new code change.

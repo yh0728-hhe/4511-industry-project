@@ -1,5 +1,52 @@
 # 4511 Industry Project — Startup Data Inventory
 
+## Start here / 閱讀指南
+
+**What this project is.** A historical backtest of Y Combinator Winter 2024 (W24): an AI-assisted research workflow is asked, as of Demo Day (cutoff **2024-04-04**), to assess each startup using only evidence available before that date, and its output is later compared with what happened in the following 24 months. The workflow is a **prototype under test**: the analysis-quality gate has **not passed**, and nothing here is an investment-accuracy claim.
+
+**Current status (2026-12-03).** Latest report: [`docs/updates/2026-12-03-bilingual-progress/report.html`](docs/updates/2026-12-03-bilingual-progress/report.html). The dated sections further down this page are an append-only history; the newest summary is always the latest entry in [`docs/updates/`](docs/updates/README.md).
+
+### Where to find things / 檔案在哪裡
+
+| I want to… | Go to | Open first |
+|---|---|---|
+| Read the latest progress report | [`docs/updates/`](docs/updates/README.md) | `2026-12-03-bilingual-progress/report.html` |
+| Get the outcome dataset (Y) | [`data/`](data/README.md) | `team_snapshot_20261118/composite_y.csv` (latest reviewed), [`results/verified/funding_y_v1/`](results/README.md) (frozen verified baseline) |
+| Get the input data (W24 cohort, crosswalks) | [`data/processed/`](data/README.md) | `w24_spreadsheet_2024-03-25.csv` |
+| Understand the method and decisions | [`docs/research_log/`](docs/README.md) | `2026-10-29_w24_backtest_design.md` |
+| Read or run the code | [`src/`](src/README.md), [`scripts/`](scripts/README.md) | `src/README.md` |
+| Check how the analysis is evaluated | [`coordination/`](coordination/README.md) | `quality_20261130/README_ZH.md`, `protocol.json` |
+| Run the tests | [`tests/`](tests/README.md) | see the command below |
+
+### Folder layout / 資料夾結構
+
+| Folder | Contents | Rule |
+|---|---|---|
+| `docs/` | Reports, research logs, design notes | Dated files are never overwritten; a new decision gets a new dated file |
+| `data/` | Input tables and dated outcome snapshots | Snapshots are frozen by date; check each folder's README for caveats |
+| `results/` | Verified outputs (`verified/`) and reviewed candidates (`candidates/`) | Only `verified/` may be cited as checked |
+| `src/` | Pipeline and workflow code | No credentials are read anywhere in `src/` |
+| `scripts/` | Command-line entry points that run code in `src/` | Dated script names belong to one recorded run |
+| `tests/` | Offline unit and integration tests | No network or paid model calls |
+| `coordination/` | Evaluation protocols, case splits, hashes and run receipts | Frozen files carry a `*_freeze.json` hash; do not edit them |
+| `experiments/` | Offline fixtures and exploratory runs | Not cited as results |
+
+### Naming and reading rules / 命名與閱讀規則
+
+- **Dates.** `YYYY-MM-DD` or `YYYYMMDD` in a file or folder name is the day it was produced. The newest date is the current version; older ones are kept for the record.
+- **UNKNOWN is not zero.** Missing outcome evidence is never a negative label. There are no verified financing negatives.
+- **Two funding dimensions stay separate:** public disclosure and SEC Form D filings are reported separately, never merged into one coverage number.
+- **Cutoff.** Anything the research workflow reads must have been available by 2024-04-04. Outcome data (Y) is never shown to the workflow.
+- **Tests prove wiring, not judgment.** Passing tests show mechanics and safeguards work; they say nothing about analysis quality.
+
+### Run the tests / 執行測試
+
+```
+python -m unittest discover -s tests -p "test_*.py"
+```
+
+Python 3.11+; standard library only for the offline suite. On 2026-12-03 this branch ran 1580 tests with 0 failures and 9 optional skips.
+
 ## Latest update — November 19, 2026
 
 The bounded historical research backend now performs metered model-selected link
@@ -130,3 +177,10 @@ The 24-month horizon stays 2024-04-04 → 2026-04-04. It is not observable direc
 Coverage and quality: [`docs/research_log/2026-10-29_raw_outcome_coverage.md`](docs/research_log/2026-10-29_raw_outcome_coverage.md)
 Sponsor update (open the file locally to view it rendered): [`docs/updates/W24_Historical_Backtest_Update.html`](docs/updates/W24_Historical_Backtest_Update.html)
 Decisions, corrections and uncertainty sets: [`docs/research_log/2026-10-29_y_methodology_decisions.md`](docs/research_log/2026-10-29_y_methodology_decisions.md)
+
+### 2026-12-03 — Code, verified Funding Y and December 3 report synced from the private development repo
+
+- **Report:** [`docs/updates/2026-12-03-bilingual-progress/report.html`](docs/updates/2026-12-03-bilingual-progress/report.html) (English with Traditional Chinese). The quality gate and the product-acceptance gate are both **not passed**; this is a prototype under test.
+- **Dataset:** [`results/verified/funding_y_v1/`](results/verified/funding_y_v1/) — 240 companies, 53 confirmed positive, 187 UNKNOWN. UNKNOWN is not zero, and there are no verified negatives. The 2026-11-18 composite-Y snapshot in `data/team_snapshot_20261118/` is unchanged.
+- **Code:** `src/`, `tests/` and `scripts/` updated to the private development branch, including the quality-acceptance tools (shared budget ledger, binding checks, reviewer packets). Offline suite on this branch: 1580 run, 0 failures, 9 optional skips. The tests check mechanics and safeguards; they are not evidence of analysis quality.
+- **Evaluation records:** `coordination/quality_20261130/` holds frozen protocols, case splits, hashes and receipts. Raw source text, billing records and personal speaking notes are not included.

@@ -1,0 +1,19 @@
+{
+  "status": "ISOLATED_MCP_PACKAGE_COMPATIBILITY_PASSED",
+  "archive_sha256": "2333ac5c538acaf11f1a8e956e8b46d4406bce95de6252b567f25340a8f6867f",
+  "source_commit": "e59d0b86d87b26a63c6ef42878c3fde9e2d237d9",
+  "payload_files": 115,
+  "runtime_files": 111,
+  "identity_rows": 240,
+  "selectable": 239,
+  "held": 1,
+  "module_origin_verified": true,
+  "model_calls": 0,
+  "company_HTTP": 0,
+  "quality_gate_passed": false,
+  "two_real_packaged_stdio_connections": true,
+  "unconfirmed_start_rejected": true,
+  "actual_research_jobs": 0,
+  "same_machine_only": true,
+  "Jeff_actual_host_verified": false
+}

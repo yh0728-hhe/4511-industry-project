@@ -1,0 +1,16 @@
+{
+  "failed_run_id": 46821983149,
+  "failed_job_id": 143257693825,
+  "tested_commit": "ea6f8f89b127f6862972d8be4d85872c7e2b6eec",
+  "failure": "Two synthetic candidate tests assumed checkout bytes equal the Windows-frozen production source bytes; Linux LF checkout differed.",
+  "fix": "Freeze actual copied bytes in the synthetic protocol only; explicitly test LF checkout and a subsequent deliberate single-file change. Production freezes and source byte hashing are unchanged.",
+  "targeted_tests": 14,
+  "failures": 0,
+  "new_model_calls": 0,
+  "new_source_HTTP": 0,
+  "remote_CI_after_fix": "PENDING_NEXT_PUSH_AND_RUN",
+  "quality_gate_passed": false,
+  "followup_failed_run_id": 46822251094,
+  "followup_failure": "Synthetic end-to-end reference still used the original global protocol hash rather than its rebased synthetic protocol hash; Windows hid this because original bytes matched.",
+  "followup_fix": "Bind synthetic reference to its own local protocol and always use LF source copies in the full-chain test, making the Linux failure reproducible on Windows."
+}

@@ -1,0 +1,37 @@
+{
+  "task_id": "CLAUDE-SOURCE-PREFLIGHT-20261122",
+  "status": "REVIEWED_AND_INTEGRATED",
+  "input_commit": "fe3757f",
+  "assignee": "actual local Claude Code CLI",
+  "started_utc": "2026-11-22T21:51:00.496792+00:00",
+  "deadline_utc": "2026-11-22T22:06:00.496806+00:00",
+  "max_invocations": 1,
+  "max_invocation_seconds": 420,
+  "external_http_allowed": 0,
+  "experiment_API_calls_allowed": 0,
+  "allowed_edit_paths": [
+    "src/closed_loop/source_preflight.py",
+    "tests/test_source_preflight.py"
+  ],
+  "scope": "Implement a small reusable core source-readiness preflight, NOT a UI/slide or model experiment.",
+  "requirements": [
+    "First read src/closed_loop/archive_transport.py, guards.py, contracts.py and research_backend.py. Do not read the rest of repo unless directly necessary. Implement ONLY the two allowed files.",
+    "Preflight uses an explicitly injected existing ArchivedWebsiteProvider, its exact RunRequest, TemporalGateway and CallBudget; validate contexts match. No implicit client, model, credential, Y or SDK. Calling helper is explicit; importing must make no requests.",
+    "Use archive_provider.search(ResearchRequest other, historical homepage preflight, same company). Admit each returned candidate through exact existing gateway. Preserve cached verified root/evidence; do not clone/reset budgets or create a second archive provider.",
+    "Return a small typed structured result with distinct states for admitted source, no admissible returned capture/body, HTTP403 access restriction, HTTP429 rate limit, and deadline/call-cap/transport failure. Inspect provider.attempts plus budget.stop_reason; do not label ordinary404/empty index as company absence. Prior admitted facts plus terminal restriction must remain BLOCKED for later model dispatch, not READY.",
+    "No false independent historical identity claim: domain ownership remains caller-anchored. Preflight must never itself call a model. Count HTTP/search deltas from shared budget; repeated explicit preflight on same provider must not re-request cached root. Do not clear stopped budget.",
+    "Tests must use actual archive/gateway/budget with injected HTTP only, validate no provider/model creation or requests on import, source cache reuse and first stop cause, contexts mismatch, no-source versus restricted distinction. No actual HTTP or model calls.",
+    "No edits to weekly_smoke, runtime, existing tests, Y, .git, controllers, CURRENT_STATE or docs. No shell/delegation/network/install/commit/push. Codex executes tests and integrates later. Stop and return report after these two files."
+  ],
+  "worker_pid": 8164,
+  "attempts": 1,
+  "worker_status": "EXIT_0",
+  "reviewer": "Codex root",
+  "finished_utc": "2026-11-22T22:01:14.132393+00:00",
+  "review_fixes": [
+    "Check deadline even for cached root",
+    "Explicit homepage-only lookup and valid source_path=/ semantics",
+    "HTTP shared-budget deltas and distinct transport state",
+    "Integrate into weekly smoke before model lead/committee construction"
+  ]
+}

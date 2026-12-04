@@ -1,0 +1,23 @@
+{
+  "status": "FROZEN_BEFORE_TWO_DEVELOPMENT_REFERENCE_CALLS",
+  "protocol_sha256": "1f0668cd1b4038fc4c8e040bab104a93095db6784e3d3daf7d295b3500074e62",
+  "fact_path": "results/scratch/workflow_20261130/drymerge_heading_development_20261203_001/fact.json",
+  "fact_sha256": "0376c0a450c2929c2c1ed7f2066b61aea2f30b6631fddfcf752d200f46749ad6",
+  "code_sha256": {
+    "scripts/run_drymerge_development_reference_20261203.py": "d05bde1549e3f5882ce20dfbd8202e52635542a5eb30f75c983809b641becd27",
+    "src/closed_loop/automated_reference.py": "8f783472e1e4cedb11d3241e23753aa8de95dc1a3f76d621c8a0ab773c78e6b4",
+    "src/closed_loop/ai_reference_validation.py": "cf280812443d34655aeb0dfaa2bbf1ab0d96df8643fe1cfa589bcdaaa3294c48",
+    "src/closed_loop/cli_backend.py": "a8558d3796330da0a0136fc9a9dcbc1749257bb75ea293d6b347962a571a08cf",
+    "src/closed_loop/openai_backend.py": "9adc14c5252271343547ff4a6c7d419b943d96df4aa9e834cb3e32226d2993d9",
+    "src/closed_loop/yc_profile_sections.py": "83dd36ee3127f1e1baf5045c7460b72f2c4a86c6c1ab93bc74641b83636aa5a6"
+  },
+  "scope": "Two new source-first development-reference calls after parser repair; never rerun original analysis, scores or original reference files. No evaluated reports, private code, Y or outside knowledge in model payload.",
+  "max_outer_CLI": 2,
+  "new_source_HTTP": 0,
+  "global_caps_unchanged": {
+    "CLI": 72,
+    "HTTP": 20
+  },
+  "fresh_holdout": false,
+  "quality_gate_passed": false
+}

@@ -1,0 +1,60 @@
+{
+  "status": "AUTO_REVIEW_REJECTED_NO_PROCESS_STARTED",
+  "requested_destination": "Existing local Claude CLI using current claude.ai subscription",
+  "requested_action": "Send the two already Claude-generated Resonance saved reports and the same public historical website content to Claude for source-entailment diagnosis.",
+  "reason": "Automatic approval review requires explicit authorization for these saved private-project reports. Do not bypass rejection.",
+  "actual_new_model_calls": 0,
+  "actual_new_source_HTTP": 0,
+  "ledger_usage_verified": {
+    "total_cli": 18,
+    "by_kind": {
+      "pair": 12,
+      "evaluator": 6,
+      "retrieval": 0
+    },
+    "http": 7,
+    "unfinished": [],
+    "violations": []
+  },
+  "protocol_sha256": "1911a2faea16433cbb7d3f5a6e0161f6df6dadc16db4574b87d671e260c40d38",
+  "report_sha256": "29a4a47683956bc8b08930255f25b80c2eecca66d87b846079ab6c27b19ef687",
+  "outbound_report_fields": [
+    "rationale",
+    "all essential_gaps"
+  ],
+  "other_outbound_content": [
+    "Same admitted public archived website text and provenance",
+    "Static Ragas decomposition and NLI prompts and schemas",
+    "Historical cutoff and opaque subject identifier"
+  ],
+  "not_in_payload": [
+    "credentials",
+    "private repository source files",
+    "Y labels",
+    "team communications",
+    "other company records"
+  ],
+  "call_ceiling": 12,
+  "paid_budget_expanded": false,
+  "reports": [
+    {
+      "arm": "committee",
+      "bundle_count": 2,
+      "total_text_characters": 4068,
+      "bundle_hashes": [
+        "669ea4b7cb82d787f0c73a9fee5216d21e83abac0095691097f3e9ca2ac1898c",
+        "80b26e48117b1353f8bb55a420ca6efb26913a0d60e635102beb49596ded1c62"
+      ]
+    },
+    {
+      "arm": "single_analyst",
+      "bundle_count": 2,
+      "total_text_characters": 2212,
+      "bundle_hashes": [
+        "8a53f15caa5fcb919360171f05746349226eeb80f261e4f049e33315a090e3b4",
+        "dbd80bdc7c97042e582580fdca4c26526a4dc646217e06bc47ae4b7f43b660a2"
+      ]
+    }
+  ],
+  "resume_policy": "Only after explicit user approval; same frozen units, verify no started marker and preserved ledger, no permission workaround."
+}

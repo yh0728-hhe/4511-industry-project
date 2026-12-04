@@ -1,0 +1,6 @@
+{
+  "protocol_id": "QUALITY-PUBLIC-NLI-20261202-005",
+  "canonical_sha256": "8f0b0b9bdbcc9a646970dd694c73141f405e7c83efcd5175fbc21492a780023e",
+  "original_case_manifest_sha256": "f63e2848742a3852cd032187230a31df40e84494e2452b556f38a03a56b9990f",
+  "quality_gate_passed": false
+}

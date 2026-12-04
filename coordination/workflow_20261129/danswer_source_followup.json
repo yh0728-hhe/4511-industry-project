@@ -1,0 +1,48 @@
+{
+  "status": "ALL_ORIGINAL_LEADS_CHECKED_NO_NEW_ADMITTED_FACTS",
+  "origin_protocol": "DANSWER-FORMAL-SEALED-BOOTSTRAP-LIVE-20261129-001",
+  "prior_source_check_limit": 1,
+  "new_dispatch_authorized_by_this_file": false,
+  "source_http_used_in_original_run": 1,
+  "candidates": [
+    {
+      "url": "https://medium.com/@bap_16778/8-open-source-startups-yc-invested-in-2024-52d0d399982a",
+      "status": "ATTEMPTED_NO_ELIGIBLE_RETURNED_CAPTURE",
+      "required_next_check": "Independent historical capture/date/company binding; source link alone is not evidence."
+    },
+    {
+      "url": "https://x.com/theaiengineerco/status/1747421546715431233",
+      "status": "LOOKED_UP_NO_ADMITTED_HISTORICAL_BODY",
+      "required_next_check": "Independent historical capture/date/company binding; source link alone is not evidence.",
+      "previous_status": "UNTRIED_SOURCE_VERIFICATION_CAP",
+      "last_check": "data/metadata/workflow_20261121/danswer_x_source_result_20261129.json",
+      "archive_absence_proven": false
+    },
+    {
+      "url": "https://www.teamazing.com/blog/onyx-ai-enterprise-review-2026/",
+      "status": "ATTEMPTED_NO_ELIGIBLE_RETURNED_CAPTURE",
+      "required_next_check": "Independent historical capture/date/company binding; source link alone is not evidence.",
+      "previous_status": "UNTRIED_SOURCE_VERIFICATION_CAP",
+      "last_check": "data/metadata/workflow_20261121/danswer_remaining_publishers_result_20261129.json",
+      "archive_absence_proven": false
+    },
+    {
+      "url": "https://github.com/opsway/danswer",
+      "status": "CURRENT_FORK_METADATA_POST_CUTOFF_NOT_HISTORICAL_SOURCE",
+      "required_next_check": "Independent historical capture/date/company binding; source link alone is not evidence.",
+      "previous_status": "UNTRIED_SOURCE_VERIFICATION_CAP",
+      "last_check": "data/metadata/workflow_20261121/danswer_opsway_metadata_result_20261129.json",
+      "prior_url_history": "UNKNOWN"
+    },
+    {
+      "url": "https://www.trickywombat.ai/onyx-alternatives",
+      "status": "ATTEMPTED_NO_ELIGIBLE_RETURNED_CAPTURE",
+      "required_next_check": "Independent historical capture/date/company binding; source link alone is not evidence.",
+      "previous_status": "UNTRIED_SOURCE_VERIFICATION_CAP",
+      "last_check": "data/metadata/workflow_20261121/danswer_remaining_publishers_result_20261129.json",
+      "archive_absence_proven": false
+    }
+  ],
+  "not_a_funding_queue": true,
+  "Y_changed": false
+}

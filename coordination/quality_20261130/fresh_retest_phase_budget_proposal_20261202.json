@@ -1,0 +1,34 @@
+{
+  "status": "PROPOSAL_ONLY_REQUIRES_EXPLICIT_USER_APPROVAL",
+  "scope": "Fresh Marr Labs and DryMerge retest; preserve original frozen cases/results/failures and current ledger",
+  "current_charged_cli": 24,
+  "current_source_HTTP": 7,
+  "original_cumulative_caps": {
+    "outer_CLI": 48,
+    "source_HTTP": 8
+  },
+  "proposed_cumulative_caps": {
+    "outer_CLI": 72,
+    "source_HTTP": 20
+  },
+  "max_new_calls_by_phase": {
+    "source_first_reference_and_separate_audit_2_cases": 4,
+    "fixed_evidence_baseline_and_workflow_2_pairs_max16_each": 32,
+    "typed_report_classification_and_separate_audit": 8,
+    "prebound_critical_scope_and_semantic_checks": 4
+  },
+  "max_new_outer_CLI": 48,
+  "max_new_source_HTTP": 13,
+  "source_plan": "Original declared domains and original YC profiles only, cutoff2024-04-04. Maximum2cases, index/replay/body receipts, bounded historical navigation. Reuse valid local proofs first.403/429 or first terminal failure stops affected attempt. No current-brand/domain substitution, no automatic retry, no source-success replacement.",
+  "source_gate": "Require proof-bound historical text and source-first references before company inference. Missing references remain missing, not invented. At least one sufficient-source case must meet original3-answerable-question criterion before a quality pass can be considered.",
+  "per_cli_seconds": 60,
+  "global_concurrency": 1,
+  "retries": false,
+  "monetary_policy": "Existing local Claude subscription only; no new credentials, account, service or paid API; requested call ceiling is a quota cap, not a dollar-price assertion.",
+  "new_phase_transfer_scope_proposed": "Public historical evidence plus newly generated reports for these2cases may be sent to separate Claude processes for classification/audit only after user approval. No private source code, Y, credentials or unrelated reports.",
+  "legacy_private_resonance_reports": "Excluded from this approval proposal; prior automatic rejection and pending consent remain. No legacy report dispatch or sealed-run replay.",
+  "protocol_policy": "Keep original48/8 and all results immutable. Only a separately frozen prospective phase, after approval, can revise cumulative caps. Preserve ledger events and thresholds. No retrospective cap change to disguise violations.",
+  "dispatch_authorized": false,
+  "Y_changed": false,
+  "quality_gate_passed": false
+}

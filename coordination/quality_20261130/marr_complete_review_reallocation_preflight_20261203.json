@@ -1,0 +1,41 @@
+{
+  "status": "ACTUAL_FROZEN_GATE_REFUSAL_CONFIRMED_ON_ISOLATED_LEDGER_COPY",
+  "parent_protocol_verified": true,
+  "parent_protocol_sha256": "1f0668cd1b4038fc4c8e040bab104a93095db6784e3d3daf7d295b3500074e62",
+  "ledger_sha256": "5ed0f3f61b7cbe7811a8b1eb1b5dbf031421a8e938e655bdeda4cb0e8e19fdec",
+  "ledger_bytes": 8847,
+  "original_ledger_unchanged": true,
+  "copy_ledger_unchanged_after_refusal": true,
+  "actual_refusal": "KIND_ALLOCATION_CAP",
+  "remaining_total_CLI": 20,
+  "remaining_evaluator_CLI": 0,
+  "prepared_input_checks": [
+    {
+      "arm": "single_analyst",
+      "verification": {
+        "status": "PREPARATION_HASHES_AND_CURRENT_INPUT_BINDINGS_VERIFIED_NOT_MODEL_QUALITY",
+        "field_count": 8,
+        "model_calls": 0,
+        "source_HTTP": 0,
+        "quality_gate_passed": false
+      }
+    },
+    {
+      "arm": "committee",
+      "verification": {
+        "status": "PREPARATION_HASHES_AND_CURRENT_INPUT_BINDINGS_VERIFIED_NOT_MODEL_QUALITY",
+        "field_count": 11,
+        "model_calls": 0,
+        "source_HTTP": 0,
+        "quality_gate_passed": false
+      }
+    }
+  ],
+  "proposal_sha256": "3a6b56baff19126e199a9d0a1c067061ab74d3fe870371f6d8e062e364b4bd2d",
+  "proposed_allocation_arithmetic_valid": true,
+  "approval_present": false,
+  "proposal_is_authorization": false,
+  "model_calls": 0,
+  "source_HTTP": 0,
+  "quality_gate_passed": false
+}

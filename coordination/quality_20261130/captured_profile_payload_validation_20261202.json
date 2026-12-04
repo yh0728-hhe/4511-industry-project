@@ -1,0 +1,103 @@
+{
+  "status": "EXPLICIT_CAPTURED_PROFILE_SOURCE_INTAKE_VERIFIED_NOT_QUALITY_PASS",
+  "case": "attunement",
+  "scope": "POST_RUN_DEVELOPMENT_ONLY_NOT_FRESH_HOLDOUT",
+  "source_result_path": "results/scratch/workflow_20261130/captured_payload_replay_20261202_001/result.json",
+  "source_result_sha256": "40d2cdd81e692cdcfcc399e59645410417392447fb4c63838247139a09f57a4f",
+  "context_sha256": "805d3cf15900de15ada48394fe76761cec66496ae7125b7d53377f39a314f83d",
+  "context_characters": 1085,
+  "source_id": "520d68bcea43efef86dc65afaae34b3b63ae573453a0ddccb7adb0811e19da56",
+  "fact_id": "ad9d534da3fbb8996d934ca3c39c8d0637ddd1a0df44b72df5474839deb3cdf8",
+  "source_topic": "ARCHIVED_YC_CAPTURED_COMPANY_PAYLOAD_V1",
+  "available_by": "2024-02-11T22:40:31+00:00",
+  "date_semantics": "CAPTURE_AVAILABILITY_NOT_CLAIM_OR_TRANSACTION_DATE",
+  "ordinary_visible_profile_route": "VISIBLE_PROFILE_ROUTE_STILL_REJECTS_UNRENDERED_SHELL",
+  "public_fields_projected": [
+    "company.name",
+    "company.website",
+    "company.one_liner",
+    "company.long_description",
+    "company.founders.full_name",
+    "company.founders.founder_bio"
+  ],
+  "excluded_field_values_not_projected_or_used": [
+    "currentUser",
+    "app_answers",
+    "ycdc_status",
+    "has_email",
+    "user_id",
+    "latest_yc_company",
+    "contact/social URLs",
+    "funding/outcome fields"
+  ],
+  "workflow_config_option": "sealed_profile_payload_bundle",
+  "workflow_smoke": {
+    "status": "SOURCE_TO_WORKFLOW_FIXTURE_VERIFIED_NOT_MODEL_QUALITY",
+    "fixture_backend": "NativeFixtureBackend",
+    "case": "attunement",
+    "fact_ids": [
+      "ad9d534da3fbb8996d934ca3c39c8d0637ddd1a0df44b72df5474839deb3cdf8"
+    ],
+    "bootstrap_source_format": "CAPTURED_PUBLISHER_DATA",
+    "bootstrap_local_replay_gets": 2,
+    "first_lead_received_source": true,
+    "result_decision": "MORE_DILIGENCE",
+    "direct_source_HTTP": 0,
+    "actual_model_calls": 0,
+    "fixture_logical_reservations": {
+      "used": {
+        "model": 13,
+        "search": 0
+      },
+      "caps": {
+        "model": 24,
+        "search": 12
+      },
+      "active": 0
+    },
+    "quality_gate_passed": false,
+    "Y_changed": false
+  },
+  "workflow_smoke_artifact": {
+    "path": "results/scratch/workflow_20261130/captured_payload_workflow_fixture_20261202_001/source_intake_summary.json",
+    "sha256": "32b89f39ac1bdcf633584657322dd801f03c238baaaad4cd16d14bb7bfcbc378"
+  },
+  "validation": {
+    "payload_tests": 18,
+    "discovery_workflow_tests": 25,
+    "job_service_tests": 7,
+    "full_offline_suite": 1380,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 2,
+    "full_suite_seconds": 23.15
+  },
+  "new_HTTP": 0,
+  "new_model_calls": 0,
+  "campaign_usage_unchanged": {
+    "total_cli": 18,
+    "by_kind": {
+      "pair": 12,
+      "evaluator": 6,
+      "retrieval": 0
+    },
+    "http": 7,
+    "unfinished": [],
+    "violations": []
+  },
+  "report_audit": {
+    "bindings": "coordination/quality_20261130/saved_report_audit_v3_bindings_003.json",
+    "bindings_sha256": "bcea582ef4af3212f62129055ec89fc6a36a5871e62d86ce936bb937ffe7e36f",
+    "approval_status": "PENDING_EXPLICIT_USER_REPLY",
+    "original_report_sha256": "29a4a47683956bc8b08930255f25b80c2eecca66d87b846079ab6c27b19ef687",
+    "source_scope_unchanged": true,
+    "executed": false
+  },
+  "old_rejections_and_run_outputs_overwritten": false,
+  "answerable_questions": null,
+  "independent_review_completed": false,
+  "claim_truth_verified": false,
+  "quality_gate_passed": false,
+  "Y_changed": false,
+  "next": "Reference answerability and quality scoring still need evaluation; this proves explicit source-format intake and source-to-workflow plumbing only. Do not reuse this exposed case as fresh independent retest."
+}

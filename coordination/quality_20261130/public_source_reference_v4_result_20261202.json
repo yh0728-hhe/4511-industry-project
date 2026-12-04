@@ -1,0 +1,175 @@
+{
+  "status": "AI_PUBLIC_SOURCE_REFERENCE_CROSSCHECKED",
+  "protocol_sha256": "cbc5a5967160d6bac64889ad4f642e3c8a2132d03d0556ad093dfc8e09f69e63",
+  "receipt": {
+    "case": "attunement",
+    "protocol_sha256": "cbc5a5967160d6bac64889ad4f642e3c8a2132d03d0556ad093dfc8e09f69e63",
+    "bindings_sha256": "a5e1bf6f8d5dea974089a553115fe7d1ec31886db8c99d330894788a14e5f445",
+    "public_context_sha256": "805d3cf15900de15ada48394fe76761cec66496ae7125b7d53377f39a314f83d",
+    "source_available_by": "2024-02-11T22:40:31+00:00",
+    "source_type": "PUBLIC_ARCHIVED_PUBLISHER_FIELDS",
+    "private_saved_reports_read_or_sent": false,
+    "private_repo_source_sent": false,
+    "Y_labels_read_or_sent": false,
+    "source_HTTP": 0,
+    "human_truth_verified": false,
+    "fresh_holdout": false,
+    "quality_gate_passed": false,
+    "Y_changed": false,
+    "status": "AI_PUBLIC_SOURCE_REFERENCE_CROSSCHECKED",
+    "answerability_counts": {
+      "ANSWERABLE": 2,
+      "PARTIAL": 1,
+      "UNANSWERABLE": 2
+    },
+    "audit_verdict_counts": {
+      "ACCEPT": 5,
+      "REJECT": 0,
+      "UNRESOLVED": 0
+    },
+    "actual_outer_CLI": 2,
+    "ledger_end_status": "COMPLETED",
+    "elapsed_seconds": 39.202,
+    "charged_usage": {
+      "total_cli": 20,
+      "by_kind": {
+        "pair": 12,
+        "evaluator": 8,
+        "retrieval": 0
+      },
+      "http": 7,
+      "unfinished": [],
+      "violations": []
+    }
+  },
+  "question_statuses": [
+    {
+      "question_id": "q1",
+      "answerability": "ANSWERABLE",
+      "attribution": "PUBLISHER_CLAIM"
+    },
+    {
+      "question_id": "q2",
+      "answerability": "PARTIAL",
+      "attribution": "PUBLISHER_CLAIM"
+    },
+    {
+      "question_id": "q3",
+      "answerability": "UNANSWERABLE",
+      "attribution": "NONE"
+    },
+    {
+      "question_id": "q4",
+      "answerability": "UNANSWERABLE",
+      "attribution": "NONE"
+    },
+    {
+      "question_id": "q5",
+      "answerability": "ANSWERABLE",
+      "attribution": "PUBLISHER_CLAIM"
+    }
+  ],
+  "audit_statuses": [
+    {
+      "question_id": "q1",
+      "verdict": "ACCEPT"
+    },
+    {
+      "question_id": "q2",
+      "verdict": "ACCEPT"
+    },
+    {
+      "question_id": "q3",
+      "verdict": "ACCEPT"
+    },
+    {
+      "question_id": "q4",
+      "verdict": "ACCEPT"
+    },
+    {
+      "question_id": "q5",
+      "verdict": "ACCEPT"
+    }
+  ],
+  "local_artifact_hashes": {
+    "audit_raw.json": {
+      "path": "results/scratch/workflow_20261130/public_source_reference_v4_20261202_001/audit_raw.json",
+      "sha256": "dc9b4da280802b169ac2c6528600a3cda14b5f5735ca67bcddf909ff247fddb9"
+    },
+    "blind_audit_check.json": {
+      "path": "results/scratch/workflow_20261130/public_source_reference_v4_20261202_001/blind_audit_check.json",
+      "sha256": "3266faec11f604b12ceed84891bd9e2e097c5d38193c8f63c04567ebc9110811"
+    },
+    "draft_raw.json": {
+      "path": "results/scratch/workflow_20261130/public_source_reference_v4_20261202_001/draft_raw.json",
+      "sha256": "40e1e6a6581549a810767eb372e5d4215129f0fad95f829d73c20b47409dd2de"
+    },
+    "mechanical_check.json": {
+      "path": "results/scratch/workflow_20261130/public_source_reference_v4_20261202_001/mechanical_check.json",
+      "sha256": "b7e18d5f140c64605e102e2d5fc30d0dbfb1590d29000d988a20d306ad95ab23"
+    },
+    "receipt.json": {
+      "path": "results/scratch/workflow_20261130/public_source_reference_v4_20261202_001/receipt.json",
+      "sha256": "f7d2fdd4eb7c58753508f0644be3032c63129de160596df06276540086778fae"
+    },
+    "started.json": {
+      "path": "results/scratch/workflow_20261130/public_source_reference_v4_20261202_001/started.json",
+      "sha256": "c40235c6aadcb2406db029a3b8c052e825ba538fb957262adb1bfa86ba4c30f7"
+    }
+  },
+  "model_observations": {
+    "audit": {
+      "wire_sha256": "56096fa647b4371537c74b1186569f45d249903a22d1c9ae4e477aa4d47e78cd",
+      "observations": [
+        {
+          "field": "message.model",
+          "value": "claude-sonnet-5"
+        },
+        {
+          "field": "modelUsage.key",
+          "value": "claude-haiku-4-5-20251001"
+        },
+        {
+          "field": "modelUsage.key",
+          "value": "claude-sonnet-5"
+        },
+        {
+          "field": "system.model",
+          "value": "claude-sonnet-5"
+        }
+      ]
+    },
+    "draft": {
+      "wire_sha256": "4a02c1d8f5f17c26ab5edf99d0d200d86e802337d6d9e1a070906f6e6de062fd",
+      "observations": [
+        {
+          "field": "message.model",
+          "value": "claude-sonnet-5"
+        },
+        {
+          "field": "modelUsage.key",
+          "value": "claude-haiku-4-5-20251001"
+        },
+        {
+          "field": "modelUsage.key",
+          "value": "claude-sonnet-5"
+        },
+        {
+          "field": "system.model",
+          "value": "claude-sonnet-5"
+        }
+      ]
+    }
+  },
+  "model_observation_limitation": "Field observations do not prove internal routing, exact weights or independent provider errors.",
+  "source_public_fields_only": true,
+  "actual_context_email_matches": 0,
+  "private_report_transfer_approval_still_absent": true,
+  "fully_answerable_questions": 2,
+  "partial_questions_not_counted_as_full": true,
+  "original_v2_sufficiency_or_results_rewritten": false,
+  "fresh_independent_retest": false,
+  "human_truth_verified": false,
+  "quality_gate_passed": false,
+  "Y_changed": false
+}

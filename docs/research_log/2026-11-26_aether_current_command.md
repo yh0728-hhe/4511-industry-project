@@ -1,0 +1,7 @@
+# Current guarded command: Aether Energy, one frozen case
+
+Protocol frozen in afbfdd0 before execution. Selected using identity-only cohort data, not outcomes. Initial inputs were declared company name/domain, mandate, cutoff and neutral metadata; no old source body/model output was supplied. The command exited0 in60.550seconds, using4actual model CLI attempts(2lead+2managed search) and5direct archive requests, within24/12/480 caps. Logical usage was model4/search7. It returned MORE_DILIGENCE / NO_ADMITTED_FACTS with one concrete product/customer evidence question.
+
+Both authorized research passes ran; after the first no-evidence pass, EMPTY_EVIDENCE_REVIEW was mechanical and consumed no extra committee dispatch. The four saved model inputs all contained the neutral identifier, with no literal aether-energy bookkeeping slug or Feldy marker observed. This literal input check does not exclude pretrained knowledge or establish historical domain ownership. No admissible source reached debate, so current source-rich/support/thesis behavior was not live-validated by this run.
+
+The saved-run consistency audit found no internal contradictions. No facts or citations were fabricated, no retry/fallback/cap reset occurred, and no Y/training was changed. Missing admissible historical evidence is not a verified financing negative, closure, or proof that no archival source exists. Legacy API cost approvals were not reused. Raw captures remain private and sealed; curated receipt guarded_command_aether_result_20261126.json.

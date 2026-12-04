@@ -1,0 +1,30 @@
+{
+  "status": "REAL_CLAUDE_CODE_MCP_HOST_HEALTH_CHECK_PASSED",
+  "host_version": "2.1.198 (Claude Code)",
+  "source_commit": "ebdb8ad1d011d5ee381f55ec2bc7906e40dc417b",
+  "isolated_configuration_entry_verified": true,
+  "no_credentials_copied": true,
+  "real_user_configuration_edited": false,
+  "host_setup_commands": 4,
+  "health_checks": [
+    {
+      "step": "list1",
+      "returncode": 0,
+      "seconds": 1.429
+    },
+    {
+      "step": "list2",
+      "returncode": 0,
+      "seconds": 1.409
+    }
+  ],
+  "two_fresh_sessions": true,
+  "owner_lock_released": true,
+  "actual_research_jobs": 0,
+  "model_inference_calls": 0,
+  "company_source_HTTP": 0,
+  "interactive_agent_tool_invocation_verified": false,
+  "Jeff_actual_host_verified": false,
+  "quality_gate_passed": false,
+  "harness_note": "Initial setup already succeeded; its output omitted a path, so the harness stopped. Confirmed exact config in the isolated file, then continued with the two as-yet-unexecuted health checks. Setup was not repeated."
+}

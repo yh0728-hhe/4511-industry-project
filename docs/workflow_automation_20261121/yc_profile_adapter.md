@@ -1,0 +1,13 @@
+# Optional archived YC static company profiles
+
+The guarded discovery command accepts `enable_yc_profiles: true` only together with `verify_publishers: true`. It defaults to false, changes the frozen prompt/plan identity when enabled, and adds no HTTP client, model service, retry, budget, or background controller.
+
+This supports exact HTTPS `www.ycombinator.com/companies/<lowercase-slug>` URLs and requires the indexed original URL to match exactly. Existing CDX, replay status/content type, Memento timestamp, cutoff, deadline and shared search reservations remain mandatory. Scheme/path variants are held, not inferred. Other generic publisher behavior remains unchanged.
+
+The static adapter requires one visible ShowPage root with the bounded UUID layout identifier, exactly one matching company h1, and a safe labelled official-domain link within that root. Styling alone is insufficient. Exactly one substantive div.prose inside a section must contain the whole company name. No concatenation of unrelated sections, body/script/hydration fallback, ambiguous/nested prose, navigation/hidden identity, or unsupported templates is accepted. Hidden handling covers excluded tags and explicit hidden/aria-hidden/inline-display attributes, not computed browser CSS. Limit:512KiB UTF8 body,4,096nodes,64depth,12,000contextchars. The existing output text cap may reject an otherwise valid profile; it never silently truncates the new profile evidence.
+
+The new ARCHIVED_YC_COMPANY_PROFILE_CONTEXT_V1 candidate has a separate content-bound source ID and a prefix specifying association-only scope. This is a historical publisher profile, not independently verified company claims, ownership, financing or an investment outcome. Generic full-body outlinks are not forwarded as if observed in the selected profile context.
+
+32new synthetic regressions cover opt-in, URL/date/body/gateway policy and formal runtime composition. The saved Alai capture from2024-02-23 produced329contextchars with0newHTTP/0models. It is a development fixture, not an independent holdout, new live-model run, or evidence of general extraction accuracy. Its original held probe remains unchanged. Protocol, hashes and separate result are under data/metadata/workflow_20261121/yc_profile_adapter_replay_*.
+
+Claude received only the independent interface requirements, without private source/company material. One90second no-tool CLI call timed out; no usable Claude draft or approval is claimed. Codex implemented the adapter and verified it. An initial synthetic fixture used an out-of-policy default research-pass limit; the fixture was corrected to the existing two-pass bound, with no production-limit change.

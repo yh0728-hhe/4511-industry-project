@@ -1,0 +1,79 @@
+{
+  "status": "HELDOUT_SOURCE_PREPARATION_PARTIAL_NOT_INDEPENDENT_TRUTH",
+  "date": "2026-12-02",
+  "source_phases": [
+    {
+      "path": "results\\scratch\\workflow_20261130\\heldout_yc_reference_20261202_001\\receipt.json",
+      "sha256": "d09b0c81f387d522842ecd4940c91366444f6bcd2364d66b1876814bfd8f24c0"
+    },
+    {
+      "path": "results\\scratch\\workflow_20261130\\heldout_site_reference_20261202_001\\receipt.json",
+      "sha256": "61e7cd1e1da3566ec9d2fb1085b0460769f02ad4eefecc591f4b7ccff49a1e86"
+    }
+  ],
+  "cases": [
+    {
+      "company_ref": "resonance",
+      "yc_status": "PROFILE_CONTEXT_UNKNOWN",
+      "yc_diagnostics": [
+        "PROFILE_PROSE_AMBIGUOUS"
+      ],
+      "official_status": "HISTORICAL_CONTEXT_FOR_REVIEW",
+      "sources": [
+        {
+          "source_id": "6a0f1863005738dff0502a1d8505e25db3e2916beebb14d168535065d74a1794",
+          "fact_id": "06e244f7213777f5949fa490971f8456bee5c0f5e6487766ea38fd419412597a",
+          "context_sha256": "003a57b4ab28e2fe7eb6b18f1a60141d7aa2463446670ec4aeacbbfcaa181a9f",
+          "available_by": "2024-03-01T22:32:41+00:00",
+          "source_url": "https://web.archive.org/web/20240301223241id_/https://www.useresonance.com/",
+          "context_chars": 3772,
+          "context_file": "results\\scratch\\workflow_20261130\\heldout_site_reference_20261202_001\\resonance\\source_context.txt",
+          "independently_reviewed": false
+        }
+      ],
+      "independent_review_complete": false,
+      "answerable_questions": null
+    },
+    {
+      "company_ref": "attunement",
+      "yc_status": "PROFILE_CONTEXT_UNKNOWN",
+      "yc_diagnostics": [
+        "PUBLISHER_BINDING_NOT_ESTABLISHED"
+      ],
+      "official_status": "HISTORICAL_CONTEXT_UNKNOWN",
+      "sources": [],
+      "independent_review_complete": false,
+      "answerable_questions": null
+    }
+  ],
+  "actual_source_HTTP": 7,
+  "charged_source_HTTP": 7,
+  "protocol_source_HTTP_cap": 8,
+  "remaining_source_HTTP": 1,
+  "reason_no_more_requests": "One remaining request cannot fit a new verified index+replay pair; no retries or case replacement.",
+  "models": 0,
+  "formal_evaluation_dispatched": false,
+  "independent_review_complete": false,
+  "E04_complete": false,
+  "quality_gate_passed": false,
+  "heldout_source_sent_to_model": false,
+  "heldout_used_for_prompt_tuning": false,
+  "raw_text_committed": false,
+  "worksheet_path": "results\\scratch\\workflow_20261130\\heldout_reviewer_packet_20261202_001\\HELDOUT_SOURCES_AND_BLANK_REFERENCE_20261202.md",
+  "worksheet_sha256": "13bca899a955571a0715dab66a1741bc3f76957ad52cd5cde1930884a38729f2",
+  "ledger_path": "results/scratch/workflow_20261130/quality_campaign_001/budget.jsonl",
+  "ledger_sha256": "6d5998d2f8d8d1c127a64e905f1e14d4ed1b2bd853acbe381623d0be5cbcd8e5",
+  "ledger_usage": {
+    "total_cli": 0,
+    "by_kind": {
+      "pair": 0,
+      "evaluator": 0,
+      "retrieval": 0
+    },
+    "http": 7,
+    "unfinished": [],
+    "violations": []
+  },
+  "development_pending_review": true,
+  "Y_changed": false
+}

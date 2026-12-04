@@ -1,0 +1,317 @@
+{
+  "requested_alias": "claude-sonnet-5",
+  "records": [
+    {
+      "wire_path": "results/scratch/workflow_20261130/heldout_v2_20261202_001/resonance/compare/backend_wire/call_001.stdout",
+      "wire_sha256": "25698d049ab3b80c6986335fecb0bde9879c4c991ec3c01c06b8e964f3445804",
+      "observations": [
+        {
+          "field": "message.model",
+          "value": "claude-sonnet-5"
+        },
+        {
+          "field": "modelUsage.key",
+          "value": "claude-haiku-4-5-20251001"
+        },
+        {
+          "field": "modelUsage.key",
+          "value": "claude-sonnet-5"
+        },
+        {
+          "field": "system.model",
+          "value": "claude-sonnet-5"
+        }
+      ]
+    },
+    {
+      "wire_path": "results/scratch/workflow_20261130/heldout_v2_20261202_001/resonance/compare/backend_wire/call_002.stdout",
+      "wire_sha256": "9b531143b1d6897f52e7b5858628af72bc303890a39ead7b639caaff42bf3c71",
+      "observations": [
+        {
+          "field": "message.model",
+          "value": "claude-sonnet-5"
+        },
+        {
+          "field": "modelUsage.key",
+          "value": "claude-haiku-4-5-20251001"
+        },
+        {
+          "field": "modelUsage.key",
+          "value": "claude-sonnet-5"
+        },
+        {
+          "field": "system.model",
+          "value": "claude-sonnet-5"
+        }
+      ]
+    },
+    {
+      "wire_path": "results/scratch/workflow_20261130/heldout_v2_20261202_001/resonance/compare/backend_wire/call_003.stdout",
+      "wire_sha256": "255a1b7e52a407de9e0021bf21619da8ce0e6041e27a9e900175ee7b8f58353e",
+      "observations": [
+        {
+          "field": "message.model",
+          "value": "claude-sonnet-5"
+        },
+        {
+          "field": "modelUsage.key",
+          "value": "claude-haiku-4-5-20251001"
+        },
+        {
+          "field": "modelUsage.key",
+          "value": "claude-sonnet-5"
+        },
+        {
+          "field": "system.model",
+          "value": "claude-sonnet-5"
+        }
+      ]
+    },
+    {
+      "wire_path": "results/scratch/workflow_20261130/heldout_v2_20261202_001/resonance/compare/backend_wire/call_004.stdout",
+      "wire_sha256": "0a69ef2ffb33c380fe2875f2bd47074967c1131821afb606033fb65e344970cd",
+      "observations": [
+        {
+          "field": "message.model",
+          "value": "claude-sonnet-5"
+        },
+        {
+          "field": "modelUsage.key",
+          "value": "claude-haiku-4-5-20251001"
+        },
+        {
+          "field": "modelUsage.key",
+          "value": "claude-sonnet-5"
+        },
+        {
+          "field": "system.model",
+          "value": "claude-sonnet-5"
+        }
+      ]
+    },
+    {
+      "wire_path": "results/scratch/workflow_20261130/heldout_v2_20261202_001/resonance/compare/backend_wire/call_005.stdout",
+      "wire_sha256": "cac45a620dc4d0a075bcbeb52dff5d8f8ccd9dd02fa11c9f8023176d0847cadd",
+      "observations": [
+        {
+          "field": "message.model",
+          "value": "claude-sonnet-5"
+        },
+        {
+          "field": "modelUsage.key",
+          "value": "claude-haiku-4-5-20251001"
+        },
+        {
+          "field": "modelUsage.key",
+          "value": "claude-sonnet-5"
+        },
+        {
+          "field": "system.model",
+          "value": "claude-sonnet-5"
+        }
+      ]
+    },
+    {
+      "wire_path": "results/scratch/workflow_20261130/heldout_v2_20261202_001/resonance/compare/backend_wire/call_006.stdout",
+      "wire_sha256": "1ee0b9f29da1c9da66ef51df184d79bdd1dcc0a08bc621754d7abd4cb509d3a9",
+      "observations": [
+        {
+          "field": "message.model",
+          "value": "claude-sonnet-5"
+        },
+        {
+          "field": "modelUsage.key",
+          "value": "claude-haiku-4-5-20251001"
+        },
+        {
+          "field": "modelUsage.key",
+          "value": "claude-sonnet-5"
+        },
+        {
+          "field": "system.model",
+          "value": "claude-sonnet-5"
+        }
+      ]
+    },
+    {
+      "wire_path": "results/scratch/workflow_20261130/heldout_v2_20261202_001/resonance/compare/backend_wire/call_007.stdout",
+      "wire_sha256": "371da421b1bfde1667d1ca1ce32028851b5db382a1d5f018b7baf77240f50dd5",
+      "observations": [
+        {
+          "field": "message.model",
+          "value": "claude-sonnet-5"
+        },
+        {
+          "field": "modelUsage.key",
+          "value": "claude-haiku-4-5-20251001"
+        },
+        {
+          "field": "modelUsage.key",
+          "value": "claude-sonnet-5"
+        },
+        {
+          "field": "system.model",
+          "value": "claude-sonnet-5"
+        }
+      ]
+    },
+    {
+      "wire_path": "results/scratch/workflow_20261130/heldout_v2_20261202_001/resonance/compare/backend_wire/call_008.stdout",
+      "wire_sha256": "cfa902940bfb9889972b16a0ab8a0aa4938b68a570b2658bc56c6ba38635b37b",
+      "observations": [
+        {
+          "field": "message.model",
+          "value": "claude-sonnet-5"
+        },
+        {
+          "field": "modelUsage.key",
+          "value": "claude-haiku-4-5-20251001"
+        },
+        {
+          "field": "modelUsage.key",
+          "value": "claude-sonnet-5"
+        },
+        {
+          "field": "system.model",
+          "value": "claude-sonnet-5"
+        }
+      ]
+    },
+    {
+      "wire_path": "results/scratch/workflow_20261130/heldout_v2_20261202_001/resonance/compare/backend_wire/call_009.stdout",
+      "wire_sha256": "3d1c10ba3a710a683057bd1b43ae8e53b9d9dd150952432b52975c1842739782",
+      "observations": [
+        {
+          "field": "message.model",
+          "value": "claude-sonnet-5"
+        },
+        {
+          "field": "modelUsage.key",
+          "value": "claude-haiku-4-5-20251001"
+        },
+        {
+          "field": "modelUsage.key",
+          "value": "claude-sonnet-5"
+        },
+        {
+          "field": "system.model",
+          "value": "claude-sonnet-5"
+        }
+      ]
+    },
+    {
+      "wire_path": "results/scratch/workflow_20261130/heldout_v2_20261202_001/resonance/compare/backend_wire/call_010.stdout",
+      "wire_sha256": "bd6080c9b1ff90c8c65fa6417bb5c066204f867c04aba876f792e2492d0b2b98",
+      "observations": [
+        {
+          "field": "message.model",
+          "value": "claude-sonnet-5"
+        },
+        {
+          "field": "modelUsage.key",
+          "value": "claude-haiku-4-5-20251001"
+        },
+        {
+          "field": "modelUsage.key",
+          "value": "claude-sonnet-5"
+        },
+        {
+          "field": "system.model",
+          "value": "claude-sonnet-5"
+        }
+      ]
+    },
+    {
+      "wire_path": "results/scratch/workflow_20261130/heldout_v2_20261202_001/resonance/compare/backend_wire/call_011.stdout",
+      "wire_sha256": "a00b4686a1ed2ee9315d8880e9b9e9d5700305207ee7ae7b30ab199f0785ca65",
+      "observations": [
+        {
+          "field": "message.model",
+          "value": "claude-sonnet-5"
+        },
+        {
+          "field": "modelUsage.key",
+          "value": "claude-haiku-4-5-20251001"
+        },
+        {
+          "field": "modelUsage.key",
+          "value": "claude-sonnet-5"
+        },
+        {
+          "field": "system.model",
+          "value": "claude-sonnet-5"
+        }
+      ]
+    },
+    {
+      "wire_path": "results/scratch/workflow_20261130/heldout_v2_20261202_001/resonance/compare/backend_wire/call_012.stdout",
+      "wire_sha256": "c98c9a8156ade64e333f2f42d155d78857a640a5602d87ebdd24428f76f0fab2",
+      "observations": [
+        {
+          "field": "message.model",
+          "value": "claude-sonnet-5"
+        },
+        {
+          "field": "modelUsage.key",
+          "value": "claude-haiku-4-5-20251001"
+        },
+        {
+          "field": "modelUsage.key",
+          "value": "claude-sonnet-5"
+        },
+        {
+          "field": "system.model",
+          "value": "claude-sonnet-5"
+        }
+      ]
+    },
+    {
+      "wire_path": "results/scratch/workflow_20261130/heldout_v2_20261202_001/resonance/reference/audit/backend_wire/call_001.stdout",
+      "wire_sha256": "2fc78769baa9175897e5fab86fb4ce37cd16dce45ee9c444f9625138ce45e7d5",
+      "observations": [
+        {
+          "field": "message.model",
+          "value": "claude-sonnet-5"
+        },
+        {
+          "field": "modelUsage.key",
+          "value": "claude-haiku-4-5-20251001"
+        },
+        {
+          "field": "modelUsage.key",
+          "value": "claude-sonnet-5"
+        },
+        {
+          "field": "system.model",
+          "value": "claude-sonnet-5"
+        }
+      ]
+    },
+    {
+      "wire_path": "results/scratch/workflow_20261130/heldout_v2_20261202_001/resonance/reference/draft/backend_wire/call_001.stdout",
+      "wire_sha256": "7db1ac0935dda465e7b88cf8a60e7630a1c0a5df3a261d23b3e64f11f68b508f",
+      "observations": [
+        {
+          "field": "message.model",
+          "value": "claude-sonnet-5"
+        },
+        {
+          "field": "modelUsage.key",
+          "value": "claude-haiku-4-5-20251001"
+        },
+        {
+          "field": "modelUsage.key",
+          "value": "claude-sonnet-5"
+        },
+        {
+          "field": "system.model",
+          "value": "claude-sonnet-5"
+        }
+      ]
+    }
+  ],
+  "interpretation": "Record envelope fields literally. A usage key does not by itself identify which model authored text or prove a client fallback. Exact provider routing and weights remain unknown.",
+  "new_calls": 0,
+  "human_truth_verified": false,
+  "quality_gate_passed": false
+}

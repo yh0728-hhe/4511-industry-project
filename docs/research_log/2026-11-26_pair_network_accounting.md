@@ -1,0 +1,5 @@
+# Separate source retrieval from model transport accounting
+
+Before freezing the verified publisher comparison, corrected paired_evaluation's legacy actual_network_calls=0. A pair performs no source HTTP retrieval, but its real CLI model transport still uses unobserved provider-managed network requests. New outputs use actual_network_calls=null, actual_source_http_requests=0 and managed_network_requests=UNKNOWN, with explicit source-only HTTP budget scope. Old sealed records are unchanged and their zero field must not be interpreted as total provider network traffic.
+
+One new regression; full offline readiness966tests(963pass,3skip). The next publisher-pair protocol is a new development experiment on cached source bytes, not a retry of the completed discovery run or an independent holdout. It fixes committee-first order, a shared24CLI/480second ceiling, no new source HTTP, and0automatic retries. Both failures and holds must be retained. No claim of equal cost or model quality is pre-registered.

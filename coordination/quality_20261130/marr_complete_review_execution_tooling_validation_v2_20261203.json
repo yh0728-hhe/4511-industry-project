@@ -1,0 +1,60 @@
+{
+  "status": "EXECUTION_TOOLING_VERIFIED_ALLOCATION_APPROVAL_PENDING",
+  "freeze_path": "coordination/quality_20261130/marr_complete_review_execution_freeze_v2_20261203.json",
+  "freeze_sha256": "6db4f716366162a8adb13577feab52fc6a303ebe0e68ecf0e2d1b9a0181c7834",
+  "runtime_source_files_bound": 115,
+  "offline_tests": {
+    "run": 1529,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 8,
+    "seconds": 26.404,
+    "log": "results/scratch/workflow_20261130/full_suite_20261203_development_execution_v2.log",
+    "sha256": "31516a4fb77ac859d293e55373891e887be09dc02f7487bb506e625e6e2cf074"
+  },
+  "targeted_execution_tests": 6,
+  "targeted_authorization_tests": 7,
+  "fixture_annotations_are_not_quality_labels": true,
+  "actual_production_no_approval_probe": {
+    "exit_code": 1,
+    "response": {
+      "status": "REALLOCATION_PREFLIGHT_REJECTED_NO_MODEL_CONSTRUCTED",
+      "model_calls": 0,
+      "source_HTTP": 0
+    }
+  },
+  "original_ledger_unchanged": true,
+  "ledger_sha256": "5ed0f3f61b7cbe7811a8b1eb1b5dbf031421a8e938e655bdeda4cb0e8e19fdec",
+  "usage": {
+    "total_cli": 52,
+    "by_kind": {
+      "pair": 24,
+      "evaluator": 28,
+      "retrieval": 0
+    },
+    "http": 13,
+    "unfinished": [],
+    "violations": []
+  },
+  "new_model_calls": 0,
+  "new_source_HTTP": 0,
+  "authorization_file_created": false,
+  "semantic_diagnostic_executed": false,
+  "whole_workflow_accuracy": null,
+  "quality_gate_passed": false,
+  "supersedes": "coordination/quality_20261130/marr_complete_review_execution_tooling_validation_20261203.json",
+  "interruption_recorded_as_aborted_and_propagated": true,
+  "old_freeze_and_results_preserved": true,
+  "remote_ci": {
+    "source_commit": "ba3af7bfeed5c3ab2218c09c5ceb6d1fdecddf04",
+    "run_id": 47160299685,
+    "conclusion": "success",
+    "jobs": {
+      "readiness": 144445576762,
+      "Windows_MCP": 144445576104,
+      "Ubuntu_MCP": 144445576691
+    },
+    "scope": "Offline readiness/runtime regression and official SDK transport; no semantic quality result",
+    "quality_gate_passed": false
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "source_commit": "ebdb8ad1d011d5ee381f55ec2bc7906e40dc417b",
+  "run_id": 47109999889,
+  "conclusion": "success",
+  "jobs": {
+    "readiness": 144265903956,
+    "Windows_MCP": 144265904374,
+    "Ubuntu_MCP": 144265904493
+  },
+  "scope": "Offline pipeline plus official SDK transport/session/config tests; not the complete local1475 suite or model quality",
+  "quality_gate_passed": false
+}

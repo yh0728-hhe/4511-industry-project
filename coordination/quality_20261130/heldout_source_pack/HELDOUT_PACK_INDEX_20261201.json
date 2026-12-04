@@ -1,0 +1,19 @@
+{
+ "status": "NOT_COLLECTED",
+ "cases": [
+  {
+   "case_id": "resonance",
+   "rows": [],
+   "reviewer_fields_blank": true,
+   "independent_review_complete": false
+  },
+  {
+   "case_id": "attunement",
+   "rows": [],
+   "reviewer_fields_blank": true,
+   "independent_review_complete": false
+  }
+ ],
+ "held_out_sources_inspected": false,
+ "new_source_http": 0
+}

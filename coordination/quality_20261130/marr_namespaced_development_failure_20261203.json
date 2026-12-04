@@ -1,0 +1,15 @@
+{
+  "status": "FAILED_SEALED_NO_RETRY",
+  "development_exposed": true,
+  "independent_holdout": false,
+  "whole_workflow_accuracy": null,
+  "quality_gate_passed": false,
+  "new_source_HTTP": 0,
+  "new_paid_requests": 0,
+  "plan_sha256": "14e5d1ca83b6e5416650b0f10eb1334eaf52dce2b5d26881240a76cf721ae69d",
+  "error_type": "ValueError",
+  "error_code": "COMPACT_NONFACTUAL_VERDICT",
+  "actual_outer_calls": 1,
+  "elapsed_seconds": 37.397,
+  "diagnosis": "Qualified-unknown spans used kind U and verdict U instead of null; hash binding passed. Strict union transport added prospectively; failed response not repaired or rescored."
+}

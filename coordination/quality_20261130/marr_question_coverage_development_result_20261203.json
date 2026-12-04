@@ -1,0 +1,45 @@
+{
+  "status": "DEVELOPMENT_DIAGNOSTIC_COMPLETED",
+  "quality_gate_passed": false,
+  "whole_workflow_accuracy": null,
+  "new_paid_requests": 0,
+  "new_source_HTTP": 0,
+  "development_exposed": true,
+  "summary": {
+    "status": "SUPPLIED_COMPLETE_REVIEW_DIAGNOSTIC_ONLY",
+    "span_audit": {
+      "status": "SUPPLIED_AUDIT_DIAGNOSTIC_ONLY",
+      "packet_sha256": "af4089cd3616a388e90baf242e2b7a5058ac2491748a82b25aba6eb4606bc38e",
+      "review_sha256": "1b02580dca8ba9b8295971c9e684a3a865be439023f8e49f7a4b1d2588ec60e5",
+      "auditor_id": "coverage-dev-auditor",
+      "judgment_counts": {
+        "AGREE": 17,
+        "DISAGREE": 0,
+        "UNRESOLVED": 0
+      },
+      "all_spans_audited": true,
+      "all_supplied_judgments_agree": true,
+      "conditional_factual_support_rate": 1.0,
+      "disputed_or_unresolved_spans": 0,
+      "reviewer_independence_authenticated": false,
+      "atomicity_verified": false,
+      "source_truth_verified": false,
+      "quality_gate_passed": false
+    },
+    "coverage_numerator": 1,
+    "coverage_denominator": 1,
+    "coverage_disputed": false,
+    "conditional_coverage_rate": 1.0,
+    "all_five_questions_audited": true,
+    "source_sufficiency_answerable_questions": 1,
+    "reference_independence_authenticated": false,
+    "semantic_truth_verified": false,
+    "whole_workflow_accuracy": null,
+    "quality_gate_passed": false
+  },
+  "actual_outer_calls": 3,
+  "elapsed_seconds": 129.699,
+  "supported_factual_segments": 4,
+  "asserted_factual_segments": 4,
+  "interpretation": "Development-only automated labels; atomicity and independent truth unverified. Original report coverage0/1,newprompt1/1,not an independent superiority claim."
+}

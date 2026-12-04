@@ -1,0 +1,13 @@
+{
+  "status": "RESUMED_BY_USER_GOAL",
+  "at": "2026-11-22T22:16:41.753865+00:00",
+  "reason": "User needs remaining tokens; no new model calls/tasks until explicit resume",
+  "latest_work": "CLI backend implemented by Claude and hardened;27targeted tests passed",
+  "not_done": [
+    "Full regression after latest CLI backend changes",
+    "Real typed CLI probe: startup rejected by automatic approval after user revoked authorization",
+    "CI/publication verification for this WIP"
+  ],
+  "resume": "Read this file and continuous_queue.json. Do not rerun old tasks or assume live probe started.",
+  "resumed_utc": "2026-11-23T18:52:40.723023+00:00"
+}

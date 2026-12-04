@@ -1,0 +1,32 @@
+{
+  "status": "INTEGRATED_METADATA_SCOPE_PREFLIGHT_VERIFIED_OFFLINE",
+  "code_sha256": "8ce1a8ccf0dfdb7afd5d30edfd17b5bf8c46e9c0e0696d37821bba03c9f34d3d",
+  "tests_sha256": "569cfb7e57301ee0d189b3bfca341ba4d416d8a9e1fc870e20007c406f038922",
+  "targeted_tests": 28,
+  "new_scope_tests": 7,
+  "full_offline_suite": {
+    "run": 1410,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 2
+  },
+  "checks": [
+    "Cited source available_by must be timezone-aware and not later than request cutoff",
+    "If a per-claim subject is declared, every cited row must have the same subject_id",
+    "Missing or conflicting subject/date stops before any provider call",
+    "Uncited future row is not included in cited-source scope",
+    "At-cutoff evidence remains eligible",
+    "No declared subject is explicitly NOT_CHECKED rather than verified"
+  ],
+  "scope_metadata_authenticated_here": false,
+  "natural_language_entity_resolution_verified": false,
+  "four_class_evaluator_validated": false,
+  "atomic_decomposition_recall_verified": false,
+  "prior_public_calibration": "Frozen e5dba71 result14/16 preserved, not rerun or claimed as a current-version score after checker changes",
+  "new_actual_model_calls": 0,
+  "new_source_HTTP": 0,
+  "campaign_charged_CLI": 24,
+  "campaign_source_HTTP": 7,
+  "quality_gate_passed": false,
+  "Y_changed": false
+}

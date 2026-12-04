@@ -1,0 +1,122 @@
+{
+  "as_of": "2026-11-22",
+  "timezone": "America/Port-au-Prince",
+  "source_commit": "24c72ec8e54adf0e7d42676536855eaf54bd11f7",
+  "snapshot_not_live": true,
+  "background_scheduler_enabled": false,
+  "current_background_worker": "NONE_VERIFIED",
+  "tasks": [
+    {
+      "id": "Y01",
+      "title": "综合 Y 数据审核",
+      "status": "已完成",
+      "evidence": "当前版本可复现；综合164/240，融资153/240，76家UNKNOWN。不是164家成功，UNKNOWN也不是失败。",
+      "next": "固定当前审核版本；只按新证据纠错或补充。",
+      "source": "https://github.com/YueYu-Rose/4511-industry-project/blob/auto/workflow-readiness-20261121/docs/workflow_automation_20261121/evaluation_gate.json"
+    },
+    {
+      "id": "W01",
+      "title": "研究后端接入",
+      "status": "已完成",
+      "evidence": "已整合历史网页导航、身份/日期准入、共享调用预算；保留已有specialist及thesis代码。",
+      "next": "代码接通；尚不等于实际外部来源可用。",
+      "source": "https://github.com/YueYu-Rose/4511-industry-project/blob/auto/workflow-readiness-20261121/data/metadata/workflow_20261121/integration_provenance.json"
+    },
+    {
+      "id": "W02",
+      "title": "核心链路联合调试",
+      "status": "已完成",
+      "evidence": "路由、归档解析、研究导航、委员会辩论及最终thesis联合执行，覆盖7种路径。HTTP与模型响应是注入的。",
+      "next": "这些是实际组件的集成验证，不能充当真实模型效果。",
+      "source": "https://github.com/YueYu-Rose/4511-industry-project/blob/auto/workflow-readiness-20261121/data/metadata/workflow_20261121/core_workflow_validation.json"
+    },
+    {
+      "id": "W03",
+      "title": "失败处理及引用修复",
+      "status": "已完成",
+      "evidence": "修复最终引用、记录保留、停止原因及403/429终止处理。Claude主写本轮代码和首批测试，Codex完成集成验收；Claude调用超时，未交最终报告。484项测试：481通过、3跳过。",
+      "next": "失败保留证据并返回MORE_DILIGENCE；不超预算继续调用。",
+      "source": "https://github.com/YueYu-Rose/4511-industry-project/blob/auto/workflow-readiness-20261121/data/metadata/workflow_20261121/claude_archive_stop_validation_20261122.json"
+    },
+    {
+      "id": "A01",
+      "title": "有限 Codex→Claude 交接",
+      "status": "已完成",
+      "evidence": "实际完成一次Codex起草、Claude审核；2次CLI调用。完成后resume没有重复派发。",
+      "next": "仅验证了有限任务交接；不是全天研究或额度恢复后的自动续跑。",
+      "source": "https://github.com/YueYu-Rose/4511-industry-project/blob/auto/workflow-readiness-20261121/data/metadata/workflow_20261121/controller_rehearsal.json"
+    },
+    {
+      "id": "E01",
+      "title": "评估器与实验规则",
+      "status": "已完成",
+      "evidence": "已实现引用配对、遗漏、弃答与失败计分；失败案例保留分母。Claude审阅已落实。",
+      "next": "评估工具已完成；人工gold仍需独立复核，效果实验尚未执行。",
+      "source": "https://github.com/YueYu-Rose/4511-industry-project/blob/auto/workflow-readiness-20261121/docs/workflow_automation_20261121/scorecard.md"
+    },
+    {
+      "id": "H01",
+      "title": "截止前身份与可读正文",
+      "status": "受阻塞",
+      "evidence": "Adagy/Aedilic/Aether仍无通过准入的截止前可读正文。当前可编辑页面的创建时间不能证明全文当年存在。",
+      "next": "拿到身份、日期、实际正文绑定的可采纳来源；否则保持UNKNOWN。",
+      "source": "https://github.com/YueYu-Rose/4511-industry-project/blob/auto/workflow-readiness-20261121/data/metadata/workflow_20261121/historical_gate_codex_review.json"
+    },
+    {
+      "id": "R01",
+      "title": "真实公司端到端运行",
+      "status": "受阻塞",
+      "evidence": "当前选定公司尚未完成“真实来源→真实模型→委员会→带引用结论”的新运行。不是已经跑通。",
+      "next": "先解决H01，再按明确调用/费用上限运行并保存真实日志。",
+      "source": "https://github.com/YueYu-Rose/4511-industry-project/blob/auto/workflow-readiness-20261121/data/metadata/workflow_20261121/core_workflow_validation.json"
+    },
+    {
+      "id": "E02",
+      "title": "基线与改进流程对比",
+      "status": "待开始",
+      "evidence": "对照协议已写，但材料/gold/prompts/模型版本尚未冻结，也没有模型提升数字。",
+      "next": "同材料、同模型、同预算，双方都允许UNKNOWN；冻结后保留全部失败案例。",
+      "source": "https://github.com/YueYu-Rose/4511-industry-project/blob/auto/workflow-readiness-20261121/docs/workflow_automation_20261121/comparison_protocol.json"
+    },
+    {
+      "id": "A02",
+      "title": "旅行期间无人值守",
+      "status": "待验证",
+      "evidence": "没有启用调度器或常驻服务；开机联网、防休眠、手机控制与审批尚未做联测。",
+      "next": "11/24前验证，否则旅行期间默认不自动运行。",
+      "source": "https://github.com/YueYu-Rose/4511-industry-project/blob/auto/workflow-readiness-20261121/docs/workflow_automation_20261121/bounded_controller.md"
+    },
+    {
+      "id": "A03",
+      "title": "额度恢复后自动续跑",
+      "status": "待验证",
+      "evidence": "目前遇到真实quota错误会保存WAITING_QUOTA并停止；没有验证自动恢复时间或自动重启。",
+      "next": "验证官方恢复语义及有界重试；不能猜测余额、切账号或无限重试。",
+      "source": "https://github.com/YueYu-Rose/4511-industry-project/blob/auto/workflow-readiness-20261121/docs/workflow_automation_20261121/bounded_controller.md"
+    },
+    {
+      "id": "M01",
+      "title": "Muse补查",
+      "status": "暂停",
+      "evidence": "上一批历史核验已由Codex审核；不让Muse反复跑同一批受限页面。",
+      "next": "仅在有具体新来源/未读页面任务时重新分派。",
+      "source": "https://github.com/YueYu-Rose/4511-industry-project/blob/auto/workflow-readiness-20261121/data/metadata/workflow_20261121/historical_gate_notes.md"
+    },
+    {
+      "id": "P01",
+      "title": "最终slides与展示内容",
+      "status": "暂停",
+      "evidence": "按你的要求暂停扩展展示demo；最终slides等你主动提出。此网页只用来查项目进度。",
+      "next": "核心workflow和实际实验优先。",
+      "source": "https://github.com/YueYu-Rose/4511-industry-project/blob/auto/workflow-readiness-20261121/CURRENT_STATE.md"
+    },
+    {
+      "id": "T01",
+      "title": "训练或微调模型",
+      "status": "暂不开展",
+      "evidence": "尚无合适的两类标签数据、可靠融资负例或固定holdout；coverage不能作为成功标签。",
+      "next": "先验证现成模型workflow，再根据实验缺口决定是否有必要训练。",
+      "source": "https://github.com/YueYu-Rose/4511-industry-project/blob/auto/workflow-readiness-20261121/docs/workflow_automation_20261121/evaluation_gate.json"
+    }
+  ]
+}

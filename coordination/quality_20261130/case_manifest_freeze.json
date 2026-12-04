@@ -1,0 +1,9 @@
+{
+  "sha256": "f63e2848742a3852cd032187230a31df40e84494e2452b556f38a03a56b9990f",
+  "case_manifest": "case_manifest.json",
+  "source_or_output_inspected_for_selection": false,
+  "case_ids": [
+    "resonance",
+    "attunement"
+  ]
+}

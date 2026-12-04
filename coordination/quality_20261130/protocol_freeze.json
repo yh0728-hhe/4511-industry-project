@@ -1,0 +1,9 @@
+{
+  "protocol_id": "QUALITY-ACCEPTANCE-20261130-001",
+  "canonical_sha256": "d1d97790c0a69e8308f3bf326d0027f10dd27c18a59f117ea78c82bb2be90b60",
+  "canonicalization": "UTF8 JSON sort_keys true compact separators ensure_ascii false; entire protocol.json object",
+  "company_evaluation_dispatched": false,
+  "case_bindings_ready": false,
+  "independent_references_ready": false,
+  "quality_gate_passed": false
+}

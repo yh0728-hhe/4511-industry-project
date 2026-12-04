@@ -1,0 +1,29 @@
+{
+  "task_id": "CLAUDE-CLI-HARDEN-20261122",
+  "status": "REVIEWED_VALIDATED",
+  "assignee": "actual local Claude Code CLI",
+  "started_utc": "2026-11-22T22:08:47.958836+00:00",
+  "deadline_utc": "2026-11-22T22:23:47.958847+00:00",
+  "max_invocations": 1,
+  "max_invocation_seconds": 420,
+  "allowed_edit_paths": [
+    "src/closed_loop/cli_backend.py",
+    "tests/test_cli_backend.py"
+  ],
+  "experiment_API_and_HTTP_allowed": 0,
+  "requirements": [
+    "Continue improving these two existing draft files. Prior14tests passed but reviewer found real defects. Read current files then edit only these two. No shell/network/delegation/model dispatch/Git; root executes tests.",
+    "Fix argv: --tools must receive an actual empty string, never literal empty. Preserve stdin prompt, explicit model and schema, safe-mode/dontAsk, no session persistence.",
+    "Reject nonzero returncode even if stdout looks like a successful envelope. Detect quota in a genuine is_error=true envelope via explicit quota subtype OR quota/usage-limit text in result; NEVER classify successful content mentioning quota as error.",
+    "All process/timeout/malformed/quota errors must terminally stop shared budget with sanitized cause, so a later direct generate or async sibling cannot launch again. Set stop_on_validation_error=True for NativeBinding semantic validation. Check budget before process cap to preserve first stop cause. No retries/fallback.",
+    "Use exclusive journal creation mode x (race-safe) instead of exists+touch; append and fsync durable metadata intent before executor. If journal write fails, stop without invoking executor; sanitize errors. Journal path existing must never reset count. One backend lock must guard concurrent dispatch/count/journal.",
+    "Default ProcessExecutor timeout: own process group; Windows taskkill /PID own_pid /T /F, POSIX killpg own group; reap parent. Do not silently ignore surviving child errors. Refuse nonpositive timeout before Popen. Check shared deadline after writing intent and before executor. Process count is conservative dispatch intent, not exact inner model requests or money.",
+    "Record actual token usage fields when present (strict nonnegative integer fields); UNKNOWN when absent. Never persist full stdout/stderr, prompts, responses or raw errors. No invoice/subscription-billing guarantees; auth is host environment.",
+    "Add regression tests for nonzero-success-looking stdout; repeated generate after failure zero new calls; actual argv empty-tool field; journal write failure zero dispatch; actual expired cached budget; genuine quota error text without special subtype; usage known vs UNKNOWN. Add a real sleeping Python CHILD process timeout test for ProcessExecutor only (not a model), but do not execute it yourself. Keep implementation compact and return honest tests NOT RUN report."
+  ],
+  "worker_pid": 31972,
+  "attempts": 1,
+  "worker_status": "EXIT_0",
+  "no_further_model_calls": true,
+  "reviewed_utc": "2026-11-23T19:41:22.090146+00:00"
+}

@@ -1,0 +1,11 @@
+# Shared snapshot portability fix and teammate13-company comparison — 2026-11-19
+
+Yi-Nung PR4 reviewed13 original provider-round dates with none resolved, and adds a separate TrueClaim firstparty investor disclosure. Compared all13 IDs with current private financing labels: all13 alreadyYES under existing source-as-reported/source-grace candidate policy. No new company coverage:153financing,164composite,76UNKNOWN. This is not adoption of the teammate's stricter date-precision rule or a claim exact dates are verified.
+
+IDs: agentic-labs-2, arcane, arini, artos, commodityai, haplotype-labs, marblism, overheard, polar, terrakotta, trueclaim, upsolve-ai, yarn-2.
+
+Root independently reads https://newsletter.kaya.vc/ceefarers-jun-2024/ dated2024-06-12 welcoming TrueClaim in Newinvestments with Barbora/Bobby and trytrueclaim.com. Add as independent firstparty investor publication-date evidence for alreadyYES TrueClaim. Do not equate this disclosure with the ambiguous2026round, infer actualclosing or copy attached USD2.1M articleheadline into an independently verified amount. Credit Yi-Nung for source discovery. Other12 supply no newly resolved original dates; inaccessible originals and Haplotype prewindow SEC firstsale do not negate separate provider records.
+
+Fix selected portable snapshot only: explicitLF CSV output/hash, narrow.gitattributes eol=lf, validator hashes LF-canonical content on eitherLF/CRLF checkout while retaining exact canonical manifest digest, bilingual opening totals consistent. UTF8 text only, no changes to company IDs orYlabels. Fresh Gitblob materialization and intentional tamper check required, not only working-tree validation. All unrelated untracked work preserved; teamPR3 updated in isolated branch, no mainmerge and no edits to teammatePR4.
+
+Completed validation: teamcommit3bd71fd exported directly from committed Git blobs (not workingtree) passesLF andCRLF cases; changedcontent rejected byhash; Chinese153/76 matchesEnglish andCSV.205fundingtests(2optional skips)+33outcometests pass. All240Ylabels unchanged. Privatefix6950b1f; preserved concurrentMusefollowup4b35ca2a7 via merge0c5bc72, not reviewed/admitted as part of this repair. TeamPR3 updated, mainnotmerged; teammatePR4 unchanged.

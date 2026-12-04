@@ -1,0 +1,11 @@
+# One fresh live acquisition → current analyst → acceptance check
+
+Protocol was frozen/pushed as289244b before HTTP/model execution. Selected alphabetically first previously admitted package project (Hatchet before Million), for integration verification, not performance selection. Exact code/spec/prompt/artifact/text hashes were checked; existing Claude.ai Pro routing confirmed with no explicit API override.
+
+Two actual public registry/file GETs returned200, and the downloaded artifact matched the pinned hash. Collector verified it; TemporalGateway admitted historical README with2024-04-04T16:05:00.538145Z availability. Before backend construction, one shared CallBudget showedsearch2/model0; after one structured CLI call,search2/model1. No reset, retry, fallback or changed source. Total17.135seconds. Source hash/candidate identity match earlier proof; new HTTP responses were genuinely fetched, not captured-data replay.
+
+Current v0.5 SingleAnalystBaseline and final text/packet guard accepted the response. Model proposed MORE_DILIGENCE with8essential gaps; final acceptance retained MORE_DILIGENCE and no thesis. Rationale explicitly limits SDK publication to artifact/URL presence and declines adoption/team-execution inference. That is a source-scoped observation, not certified semantic truth or proof of improved model quality. Current refinement overlay was not exercised by this one-pass path and remains offline-only.
+
+Offline audit reconstructed actual stdin prompt bytes from the gateway-admitted QA and protocol mandate; SHA256 matches the durable model dispatch journal. Both HTTP responses and the single model intent/result are accounted for. Raw artifact, provider payload and proposal remain private ignored scratch; only hashes/observations are committed. Existing sealed comparisons were neither overwritten nor replayed.
+
+This closes a limited fresh-acquisition-to-current-baseline integration gap. It is not a new full lead/research/committee experiment, a representative evaluation, or independent corporate-identity/business verification. No Y/rule change, training or paid API expansion. Internal inference count/invoice UNKNOWN. Broader source coverage and independent quality reference remain missing.

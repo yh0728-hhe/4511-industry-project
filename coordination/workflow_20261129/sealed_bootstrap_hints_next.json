@@ -1,0 +1,23 @@
+{
+  "status": "OFFLINE_IMPLEMENTATION_COMPLETED",
+  "task": "Propagate bounded observed paths from the already verified sealed-WARC bootstrap into the same research owner before the first lead, without source refetch or a new controller.",
+  "reason": "Online CommonCrawl verifier supplies hints, but sealed bootstrap still supplies context only. This is directly relevant to the existing real-source entry path.",
+  "constraints": [
+    "Consume only hints computed by strict loader from the same hash-checked bytes; do not trust operator-written hint lists.",
+    "Require source ID/capture/company binding and unchanged gateway admission before exposing paths.",
+    "Preserve exact-host policy, 16-hint bound, copies, target_content_verified=false and terminal-budget stop.",
+    "No re-reading mutable source files merely to derive hints after model construction.",
+    "Use existing archive verification for target paths; no CommonCrawl deep-path feature or implicit alias approval.",
+    "Keep sole navigation owner and frozen defaults; no additional budget/model run.",
+    "Do not restart terminal Danswer model run or CommonCrawl timeout probe.",
+    "Prefer Claude implementation from public APIs/requirements; do not send new private code without existing scope authorization."
+  ],
+  "current_private_tests": {
+    "total": 1313,
+    "passed": 1309,
+    "skipped": 4
+  },
+  "Y_changed": false,
+  "training": false,
+  "validation": "data/metadata/workflow_20261121/sealed_bootstrap_hints_validation_20261129.json"
+}

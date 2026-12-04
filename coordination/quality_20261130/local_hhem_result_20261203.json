@@ -1,0 +1,115 @@
+{
+  "status": "COMPLETE",
+  "protocol_sha256": "5991b8f5ff8c12f0e34a50f8c1e818d29176b8fe4aa3b5bb147c4f18c64fb1e5",
+  "receipt": {
+    "status": "SEALED_COMPLETE",
+    "protocol_sha256": "5991b8f5ff8c12f0e34a50f8c1e818d29176b8fe4aa3b5bb147c4f18c64fb1e5",
+    "predictions_sha256": "98026c6967f9c9ac4e43b1ce6af22bd3de036cd9465b1ad2cf7c977f67f7bc0c",
+    "scores_sha256": "79a73bac2b63b4fea754768008d7a1432d0d2e458c07f20dc1f0ffd98dcecd9b",
+    "completed": 32,
+    "failed": [],
+    "local_inference_pairs": 32,
+    "elapsed_seconds": 22.441,
+    "threshold": 0.5,
+    "weights_training": false,
+    "Claude_calls": 0,
+    "company_HTTP": 0,
+    "blocked_network_operations": 0,
+    "loading_info": {
+      "missing_keys": [],
+      "unexpected_keys": [],
+      "mismatched_keys": [],
+      "error_msgs": []
+    }
+  },
+  "results": {
+    "fresh": {
+      "status": "COMPLETE",
+      "expected": 16,
+      "graded": 16,
+      "missing_case_ids": [],
+      "correct": 15,
+      "accuracy": 0.9375,
+      "correct_over_all_expected": 0.9375,
+      "confusion": {
+        "true_supported": 8,
+        "false_supported": 1,
+        "true_not_supported": 7,
+        "false_not_supported": 0
+      },
+      "by_source": {
+        "15369": {
+          "expected": 4,
+          "graded": 4,
+          "correct": 4
+        },
+        "12291": {
+          "expected": 4,
+          "graded": 4,
+          "correct": 4
+        },
+        "15576": {
+          "expected": 4,
+          "graded": 4,
+          "correct": 4
+        },
+        "15269": {
+          "expected": 4,
+          "graded": 4,
+          "correct": 3
+        }
+      },
+      "quality_gate_passed": false,
+      "scope": "Balanced public binary whole-response NLI only; not startup analysis accuracy"
+    },
+    "development_v8": {
+      "status": "COMPLETE",
+      "expected": 16,
+      "graded": 16,
+      "missing_case_ids": [],
+      "correct": 12,
+      "accuracy": 0.75,
+      "correct_over_all_expected": 0.75,
+      "confusion": {
+        "true_supported": 8,
+        "false_supported": 4,
+        "true_not_supported": 4,
+        "false_not_supported": 0
+      },
+      "by_source": {
+        "12236": {
+          "expected": 4,
+          "graded": 4,
+          "correct": 3
+        },
+        "15539": {
+          "expected": 4,
+          "graded": 4,
+          "correct": 2
+        },
+        "15373": {
+          "expected": 4,
+          "graded": 4,
+          "correct": 4
+        },
+        "15498": {
+          "expected": 4,
+          "graded": 4,
+          "correct": 3
+        }
+      },
+      "quality_gate_passed": false,
+      "scope": "Balanced public binary whole-response NLI only; not startup analysis accuracy"
+    }
+  },
+  "model": "HHEM-2.1-Open",
+  "revision": "de9a5e6ba9ba49531a022dba17e35ffeb2a6fad8",
+  "threshold": 0.5,
+  "weights_training": false,
+  "quality_gate_passed": false,
+  "limitations": [
+    "Public RAGTruth upstream training exposure unknown",
+    "Development_v8 is exposed; not a new test",
+    "Binary whole-response support, not company accuracy"
+  ]
+}

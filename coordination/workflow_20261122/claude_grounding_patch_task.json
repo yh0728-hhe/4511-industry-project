@@ -1,0 +1,20 @@
+{
+  "task_id": "CLAUDE-GROUNDING-PATCH-20261123",
+  "status": "WORKER_FAILED_NO_RETRY",
+  "input_commit": "a890747",
+  "started_utc": "2026-11-23T20:04:27.014230+00:00",
+  "max_cli_invocations": 1,
+  "timeout_seconds": 240,
+  "allowed_edit_paths": [
+    "src/closed_loop/agent_prompts.py",
+    "src/closed_loop/cli_backend.py",
+    "tests/test_grounding_protocol.py"
+  ],
+  "requirements": [
+    "Edit only the three allowed files. Read current code and data/metadata/workflow_20261121/hatchet_package_runtime_20261123.json. No Bash/network/Git/delegation/model dispatch. Root runs tests. Keep changes compact.",
+    "Fix protocol guidance from observed real run: minimal README is not immature/pre-traction evidence; published SDK is not adoption, quality or execution-team proof; outbound link is not fetched target content; do not infer business category, founders or competitors from company name/model memory, including research-question presuppositions. Inferences must be labeled hypotheses and never counted as established facts. Valid citation IDs/argument scores do not certify semantic support. A mandate forcing two sides must not manufacture positive/negative facts. Preserve MORE_DILIGENCE for essential unknowns. Strengthen shared HISTORICAL_GUARD and evidence review; update VERSION. Do not change Y, vendor code or force decisions.",
+    "CLI currently flattens messages into stdin and inherits coding-assistant system behavior. Add an explicit STATIC public --system-prompt defining evidence-bound research role and the above guard, not default coding role. Keep all dynamic messages/evidence/context on stdin, never argv. No defaulttools, extra model calls, auth or filesystem behavior changes. Import shared public constant from agent_prompts; include it in prompt_fingerprint. No promise this eliminates memory/unsupported claims.",
+    "Add meaningful offline tests that actual NativeBinding messages in lead/critique/review/thesis routes contain shared guard and protocol/cache fingerprint changes with this static system constant. Test fake executor argv static system prompt present and dynamic sentinel remains stdin only, tool disabling unchanged. These are wiring/protocol tests, not model-quality evidence. No live tests. End with brief changed-files report and tests NOT RUN."
+  ],
+  "error_type": "TimeoutExpired"
+}
