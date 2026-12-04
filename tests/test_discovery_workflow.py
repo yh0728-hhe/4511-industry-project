@@ -62,7 +62,7 @@ class CommandTests(unittest.TestCase):
         def execute(**kwargs):
             req=kwargs['request'];budget=CallBudget(req);self.out.mkdir()
             backend=kwargs['backend_factory'](budget,self.out)
-            self.assertTrue(backend.stream_output);self.assertEqual(backend.effort,'low');self.assertEqual(backend.per_call_timeout_seconds,60)
+            self.assertTrue(backend.stream_output);self.assertEqual(backend.effort,'low');self.assertEqual(backend.per_call_timeout_seconds,120)
             agent=kwargs['discovery_factory'](ResearchRequest('product','Synthetic query',req.company.company_id),budget,self.out)
             self.assertNotIn('--effort',agent._build_argv());self.assertEqual(budget.used,{'model':0,'search':0})
             return dict(status='DISCOVERY_RUNTIME_EXECUTED',decision='MORE_DILIGENCE')
@@ -78,6 +78,13 @@ class CommandTests(unittest.TestCase):
             from closed_loop.guards import CallBudget
             agent=cli.make_discovery_factory(req,'fixture-cli')('task',CallBudget(req),Path(tmp))
         self.assertEqual(agent.per_call_timeout_seconds,90)
+
+    def test_analysis_backend_uses_120_second_per_call_limit(self):
+        req,_=cli._parse_config(config())
+        with tempfile.TemporaryDirectory() as tmp:
+            from closed_loop.guards import CallBudget
+            backend=cli.make_backend_factory(req,'fixture-cli')(CallBudget(req),Path(tmp))
+        self.assertEqual(backend.per_call_timeout_seconds,120)
 
     def test_official_root_seed_defaults_false_boolean_only_and_changes_prompt_version(self):
         req,extra=cli._parse_config(config());self.assertIs(extra['seed_official_root'],False)
@@ -170,7 +177,7 @@ class CommandTests(unittest.TestCase):
             seen.update(kwargs)
             backend=kwargs['backend_factory'](b,self.out)
             self.assertIs(backend.call_budget,b)
-            self.assertEqual(backend.per_call_timeout_seconds,60)
+            self.assertEqual(backend.per_call_timeout_seconds,120)
             t=ResearchRequest('research','Synthetic question',req.company.company_id)
             a=kwargs['discovery_factory'](t,b,self.out);z=kwargs['discovery_factory'](t,b,self.out)
             self.assertIs(a.request,req);self.assertIs(a.call_budget,b)

@@ -266,7 +266,7 @@ def make_backend_factory(request, executable, *, stream_output=False, effort=Non
         return ClaudeCliBackend(approved=True, executable_path=executable,
             model_id=request.model_version, call_budget=budget,
             max_process_count=request.max_model_calls, journal_path=root / 'dispatch.jsonl',
-            executor=executor, per_call_timeout_seconds=60, max_input_bytes=64000,
+            executor=executor, per_call_timeout_seconds=120, max_input_bytes=64000,
             stream_output=stream_output,effort=effort)
     return backend_factory
 
