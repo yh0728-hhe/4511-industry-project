@@ -168,7 +168,7 @@ def _parse_config(config):
 
     max_model_calls = _bounded_int(config, 'max_model_calls', 1, 24)
     max_search_reservations = _bounded_int(config, 'max_search_reservations', 1, 12)
-    max_seconds = _bounded_int(config, 'max_seconds', 1, 900)
+    max_seconds = _bounded_int(config, 'max_seconds', 1, 1800)
     max_research_passes = _bounded_int(config, 'max_research_passes', 1, 2)
     max_specialists = _bounded_int(config, 'max_specialists', 1, 2)
     max_sources = _bounded_int(config, 'max_sources', 1, 3)
@@ -266,7 +266,7 @@ def make_backend_factory(request, executable, *, stream_output=False, effort=Non
         return ClaudeCliBackend(approved=True, executable_path=executable,
             model_id=request.model_version, call_budget=budget,
             max_process_count=request.max_model_calls, journal_path=root / 'dispatch.jsonl',
-            executor=executor, per_call_timeout_seconds=120, max_input_bytes=64000,
+            executor=executor, per_call_timeout_seconds=180, max_input_bytes=64000,
             stream_output=stream_output,effort=effort)
     return backend_factory
 
@@ -284,7 +284,7 @@ def make_discovery_factory(request, executable, *, verify_packages=False, record
         executor = (recorder_factory or RecordingExecutor)(root / f'discovery_{idx:03d}_wire')
         return ManagedWebDiscoveryAgent(request, budget, approved=True,
             executable_path=executable, output_dir=sub_root, executor=executor,
-            per_call_timeout_seconds=90,package_leads=verify_packages,effort='low')
+            per_call_timeout_seconds=150,package_leads=verify_packages,effort='low')
     return discovery_factory
 
 

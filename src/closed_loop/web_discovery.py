@@ -90,7 +90,7 @@ class ManagedWebDiscoveryAgent:
             raise ValueError('budget must be bound to the same explicit request')
         if not isinstance(executable_path, str) or not executable_path.strip():
             raise ValueError('explicit CLI executable path required')
-        if type(per_call_timeout_seconds) is not int or not 1 <= per_call_timeout_seconds <= 90:
+        if type(per_call_timeout_seconds) is not int or not 1 <= per_call_timeout_seconds <= 180:
             raise ValueError('explicit per-call timeout in 1..90 seconds required')
         if type(package_leads) is not bool:
             raise ValueError('explicit package-lead capability boolean required')

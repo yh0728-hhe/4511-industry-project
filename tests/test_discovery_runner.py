@@ -85,14 +85,14 @@ class DiscoveryRunnerTests(unittest.TestCase):
         self.assertEqual(r['status'],'DISCOVERY_RUNTIME_EXECUTED')
         self.assertEqual(r['stop_reason'],'NO_ADMITTED_FACTS')
         self.assertEqual(self.http.calls,[])
-    def test_job_deadline_up_to_900_seconds_runs_and_longer_is_rejected(self):
+    def test_job_deadline_up_to_1800_seconds_runs_and_longer_is_rejected(self):
         from dataclasses import replace
         now=datetime.now(timezone.utc)
-        self.req=replace(self.req,deadline=now+timedelta(seconds=895))
+        self.req=replace(self.req,deadline=now+timedelta(seconds=1795))
         r=self.run_case()
         self.assertEqual(r['status'],'DISCOVERY_RUNTIME_EXECUTED')
         with self.assertRaises(ValueError):
-            self.run_case(request=replace(self.req,deadline=now+timedelta(seconds=960)),output_dir=self.root.parent/'run2')
+            self.run_case(request=replace(self.req,deadline=now+timedelta(seconds=1860)),output_dir=self.root.parent/'run2')
     def test_approval_before_side_effects(self):
         with self.assertRaises(PermissionError):self.run_case(approved=False)
         self.assertFalse(self.root.exists());self.assertFalse(self.seen);self.assertFalse(self.http.calls)

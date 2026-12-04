@@ -27,7 +27,7 @@ Ask your assistant:
 What happens when a job runs:
 - It researches only what was public before **2024-04-04** for one YC W24 company.
 - It runs on **your own Claude subscription**; there is no API key and nothing is paid through this tool.
-- A job usually takes 8–15 minutes (each step starts a separate Claude Code process). It stops itself after 15 minutes.
+- A job usually takes 10–20 minutes (each step starts a separate Claude Code process, slower when the computer is busy). It stops itself after 30 minutes.
 - Reports are saved under `~/.closed-loop-research/` (set `CLOSED_LOOP_RESEARCH_HOME` to change this).
 
 ## Reading results

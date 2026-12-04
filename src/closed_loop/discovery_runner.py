@@ -52,7 +52,7 @@ def execute_discovery_run(*,request,output_dir,backend_factory,discovery_factory
     if request.as_of.astimezone(timezone.utc).isoformat()!='2024-04-04T23:59:59+00:00':
         raise ValueError('project historical cutoff required')
     remaining=(request.deadline-datetime.now(timezone.utc)).total_seconds()
-    if (not 0<remaining<=900 or not 1<=request.max_model_calls<=24 or
+    if (not 0<remaining<=1800 or not 1<=request.max_model_calls<=24 or
         not 1<=request.max_search_calls<=12 or request.concurrency!=1 or
         not 1<=request.max_research_passes<=2):raise ValueError('bounded discovery request required')
     if type(max_specialists) is not int or not 1<=max_specialists<=2:
