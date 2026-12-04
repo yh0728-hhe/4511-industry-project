@@ -31,7 +31,22 @@ class JobServiceTests(unittest.TestCase):
         service=self.service()
         with patch('closed_loop.job_service._verify_subscription_auth',return_value=False),patch('closed_loop.job_service.execute_discovery_run') as engine:
             row=service.submit('example');self.assertTrue(service.wait(row['job_id'],5));engine.assert_not_called()
-        self.assertEqual(service.status(row['job_id'])['status'],'FAILED')
+        st=service.status(row['job_id'])
+        self.assertEqual(st['status'],'FAILED')
+        self.assertEqual(st['failure_reason'],'CLAUDE_LOGIN_NOT_VERIFIED');self.assertIn('sign in',st['hint'])
+    def test_api_routing_env_refusal_has_readable_reason(self):
+        service=self.service()
+        with patch('closed_loop.job_service._forbidden_env_present',return_value=True),patch('closed_loop.job_service.execute_discovery_run') as engine:
+            row=service.submit('example');self.assertTrue(service.wait(row['job_id'],5));engine.assert_not_called()
+        st=service.status(row['job_id'])
+        self.assertEqual((st['status'],st['failure_reason']),('FAILED','API_ROUTING_ENV_PRESENT'))
+        self.assertIn('ANTHROPIC_BASE_URL',st['hint'])
+    def test_internal_failure_reason_is_generic_and_success_has_none(self):
+        service=self.service()
+        with patch('closed_loop.job_service.execute_discovery_run',side_effect=ValueError('secret path C:/x')):
+            jid=service.submit('example')['job_id'];self.assertTrue(service.wait(jid,5))
+        st=service.status(jid)
+        self.assertEqual(st['failure_reason'],'RUN_FAILED');self.assertNotIn('secret',json.dumps(st))
     def test_completed_report_and_detachment(self):
         service=self.service();seen=[]
         def engine(**kw):
@@ -41,6 +56,7 @@ class JobServiceTests(unittest.TestCase):
         with patch('closed_loop.job_service.execute_discovery_run',side_effect=engine),patch('closed_loop.job_service.export_saved_report',side_effect=export):
             jid=service.submit('example')['job_id'];self.assertTrue(service.wait(jid,5))
         self.assertEqual(service.status(jid)['status'],'SUCCEEDED',service._failure_types)
+        self.assertNotIn('failure_reason',service.status(jid))
         result=service.report(jid);result['sources'].append('forged');self.assertEqual(service.report(jid)['sources'],[])
         self.assertEqual(seen[0]['request'].max_model_calls,24)
         self.assertEqual(seen[0]['request'].as_of.isoformat(),'2024-04-04T23:59:59+00:00')

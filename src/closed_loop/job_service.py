@@ -22,6 +22,17 @@ from .registry_process import IsolatedRegistryHTTPClient
 from .commoncrawl_transport import IsolatedCommonCrawlHTTPClient
 from .report_saved_run import export_saved_report
 
+# Fixed, user-readable failure reasons; never raw exception text.
+FAILURE_HINTS={
+    'API_ROUTING_ENV_PRESENT':'An API key or custom API endpoint variable (ANTHROPIC_API_KEY, ANTHROPIC_AUTH_TOKEN, ANTHROPIC_BASE_URL, Bedrock/Vertex) is set for this server. Remove it so research uses your Claude subscription, then restart the client.',
+    'CLAUDE_LOGIN_NOT_VERIFIED':'Claude Code is not signed in for this account. Run `claude` once in a terminal and sign in, then retry.',
+    'RUN_FAILED':'The run stopped with an internal error before a report was produced. Local files under the session folder hold the details.',
+}
+
+class _PreRunRefused(RuntimeError):
+    def __init__(self,code):super().__init__(code);self.code=code
+
+
 class ResearchJobService:
     def __init__(self, root, presets, *, executable, approved=False):
         if approved is not True:raise PermissionError('explicit existing CLI approval required')
@@ -33,7 +44,7 @@ class ResearchJobService:
             _parse_config(config)  # No auth, network or model activity.
         self._root=Path(root).absolute();self._registry=JobRegistry(self._root)
         self._executable=executable;self._lock=threading.RLock()
-        self._threads={};self._events={};self._reports={};self._closed=False;self._failure_types={}
+        self._threads={};self._events={};self._reports={};self._closed=False;self._failure_types={};self._failure_reasons={}
 
     def companies(self):
         return [{'company_ref':ref,'name':config['company']['name']} for ref,config in self._presets.items()]
@@ -52,7 +63,12 @@ class ResearchJobService:
             return row
 
     def status(self,job_id):
-        with self._lock:return self._registry.get(job_id)
+        with self._lock:
+            row=dict(self._registry.get(job_id))
+            if row.get('status')=='FAILED':
+                code=self._failure_reasons.get(job_id,'RUN_FAILED')
+                row.update(failure_reason=code,hint=FAILURE_HINTS[code])
+            return row
 
     def report(self,job_id):
         with self._lock:
@@ -106,7 +122,8 @@ class ResearchJobService:
                 if self._registry.get(jid)['status']=='CANCELLED':return
                 self._registry.claim(jid)
             if event.is_set():raise ExecutionCancelled()
-            if _forbidden_env_present() or not _verify_subscription_auth(self._executable):raise RuntimeError('auth not verified')
+            if _forbidden_env_present():raise _PreRunRefused('API_ROUTING_ENV_PRESENT')
+            if not _verify_subscription_auth(self._executable):raise _PreRunRefused('CLAUDE_LOGIN_NOT_VERIFIED')
             if event.is_set():raise ExecutionCancelled()
             request,extra=_parse_config(config)
             root=self._root/jid/'run'
@@ -134,6 +151,7 @@ class ResearchJobService:
         except BaseException as exc:
             # Sanitized internal diagnostic, never exception messages or tracebacks.
             self._failure_types[jid]=type(exc).__name__
+            self._failure_reasons[jid]=exc.code if isinstance(exc,_PreRunRefused) else 'RUN_FAILED'
         finally:
             with self._lock:
                 if uncertain_cleanup:

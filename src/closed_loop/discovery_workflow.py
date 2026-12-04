@@ -284,7 +284,7 @@ def make_discovery_factory(request, executable, *, verify_packages=False, record
         executor = (recorder_factory or RecordingExecutor)(root / f'discovery_{idx:03d}_wire')
         return ManagedWebDiscoveryAgent(request, budget, approved=True,
             executable_path=executable, output_dir=sub_root, executor=executor,
-            per_call_timeout_seconds=60,package_leads=verify_packages)
+            per_call_timeout_seconds=90,package_leads=verify_packages)
     return discovery_factory
 
 

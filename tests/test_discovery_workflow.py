@@ -72,6 +72,21 @@ class CommandTests(unittest.TestCase):
         with self.assertRaises(ValueError):cli.make_backend_factory(req,'fixture',effort='MAX')
         self.assertFalse(self.out.exists())
 
+    def test_discovery_factory_uses_90_second_per_call_limit(self):
+        req,_=cli._parse_config(config())
+        with tempfile.TemporaryDirectory() as tmp:
+            from closed_loop.guards import CallBudget
+            agent=cli.make_discovery_factory(req,'fixture-cli')('task',CallBudget(req),Path(tmp))
+        self.assertEqual(agent.per_call_timeout_seconds,90)
+
+    def test_official_root_seed_defaults_false_boolean_only_and_changes_prompt_version(self):
+        req,extra=cli._parse_config(config());self.assertIs(extra['seed_official_root'],False)
+        c=config();c['seed_official_root']=True;on,extra_on=cli._parse_config(c)
+        self.assertIs(extra_on['seed_official_root'],True);self.assertNotEqual(req.prompt_version,on.prompt_version)
+        for bad in ('true',1,None):
+            c=config();c['seed_official_root']=bad
+            with self.assertRaises(ValueError):cli._parse_config(c)
+
     def test_package_optin_defaults_false_and_boolean_subset_options_are_valid(self):
         _,extra=cli._parse_config(config());self.assertIs(extra['verify_packages'],False)
         for options in ({'verify_packages':True},{'preliminary_screen':True},
