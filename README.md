@@ -130,3 +130,10 @@ The 24-month horizon stays 2024-04-04 → 2026-04-04. It is not observable direc
 Coverage and quality: [`docs/research_log/2026-10-29_raw_outcome_coverage.md`](docs/research_log/2026-10-29_raw_outcome_coverage.md)
 Sponsor update (open the file locally to view it rendered): [`docs/updates/W24_Historical_Backtest_Update.html`](docs/updates/W24_Historical_Backtest_Update.html)
 Decisions, corrections and uncertainty sets: [`docs/research_log/2026-10-29_y_methodology_decisions.md`](docs/research_log/2026-10-29_y_methodology_decisions.md)
+
+### 2026-12-03 — Code, verified Funding Y and December 3 report synced from the private development repo
+
+- **Report:** [`docs/updates/2026-12-03-bilingual-progress/report.html`](docs/updates/2026-12-03-bilingual-progress/report.html) (English with Traditional Chinese). The quality gate and the product-acceptance gate are both **not passed**; this is a prototype under test.
+- **Dataset:** [`results/verified/funding_y_v1/`](results/verified/funding_y_v1/) — 240 companies, 53 confirmed positive, 187 UNKNOWN. UNKNOWN is not zero, and there are no verified negatives. The 2026-11-18 composite-Y snapshot in `data/team_snapshot_20261118/` is unchanged.
+- **Code:** `src/`, `tests/` and `scripts/` updated to the private development branch, including the quality-acceptance tools (shared budget ledger, binding checks, reviewer packets). Offline suite on this branch: 1580 run, 0 failures, 9 optional skips. The tests check mechanics and safeguards; they are not evidence of analysis quality.
+- **Evaluation records:** `coordination/quality_20261130/` holds frozen protocols, case splits, hashes and receipts. Raw source text, billing records and personal speaking notes are not included.

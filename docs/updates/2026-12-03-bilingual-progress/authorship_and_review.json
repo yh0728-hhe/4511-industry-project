@@ -1,0 +1,26 @@
+{
+  "author": "Claude Code",
+  "actual_outer_calls": 1,
+  "new_paid_api_requests": 0,
+  "source_HTTP": 0,
+  "prompt_sha256": "25aa12d33bfc6b185388f43dbf0b0765f5c5aa30cb6f3f1a0bead99c353cd9bc",
+  "returncode": 0,
+  "status": "CLAUDE_AUTHORED_CODEX_FACT_LANGUAGE_LAYOUT_REVIEWED",
+  "elapsed_seconds": 109.747,
+  "html_sha256": "788bdf29facc121ce7654c85bb9157debd4494136cdecfdefbe37cb1ac9b0691",
+  "corrections": [
+    "Removed invented email",
+    "Corrected company cases versus AI host clients",
+    "Traditional Chinese via local conversion and review",
+    "Corrected test-split and billing claims",
+    "Removed stray comment text and restored doctype",
+    "Replaced inaccurate diagram with workflow overview"
+  ],
+  "format": "English immediately followed by corresponding Traditional Chinese, following user reference",
+  "english_verbatim_script_words": 570,
+  "speaker_script_author": "Claude draft, Codex corrected numeric/semantic errors and edited for spoken delivery",
+  "script_sha256": "a31f18b677840394f289c31f53585dc4abc0ac118b146dda37d92b9b2808783e",
+  "supersedes_toggle_layout": true,
+  "speaking_script_in_html": false,
+  "report_audience": "Jeff; speaker script delivered separately to Rose"
+}

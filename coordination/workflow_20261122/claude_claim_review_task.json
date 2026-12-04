@@ -1,0 +1,33 @@
+{
+  "task_id": "CLAUDE-CLAIM-REVIEW-20261123",
+  "status": "REVIEWED_VALIDATED",
+  "input_commit": "045035e",
+  "started_utc": "2026-11-23T20:13:12.493606+00:00",
+  "max_cli_invocations": 1,
+  "timeout_seconds": 120,
+  "safe_mode": true,
+  "effort": "low",
+  "allowed_edit_paths": [
+    "src/closed_loop/claim_review.py",
+    "tests/test_claim_review.py"
+  ],
+  "requirements": [
+    "Implement now, only the two NEW allowed files. Pure Python stdlib. No Bash/network/Git/delegation or model calls. Root runs tests. Keep code <150 lines and tests compact. Do not read large files; task is self-contained.",
+    "Create summarize_claim_review(*,run_fingerprint,claims,admitted_fact_ids,review). This validates independently supplied claim annotations, NOT automatic entailment. No I/O and no default review. claims is nonempty list of exact dicts {claim_id,text,cited_fact_ids}; unique nonempty string IDs/text, cited_fact_ids list of unique nonempty strings all belonging to admitted_fact_ids. run_fingerprint is nonempty string. admitted_fact_ids list/tuple/set of unique nonempty strings. Reject invalid types including strings posing as collections.",
+    "review is exact dict {run_fingerprint,reviewer_id,items}; must match run fingerprint and nonempty reviewer identity. items is list of exact dicts {claim_id,claim_sha256,verdict,rationale}. Exactly one per input claim, no missing/extra/duplicate. claim_sha256 SHA256 of exact UTF8 claim text must match. verdict exactly SUPPORTED/UNSUPPORTED/UNRESOLVED; rationale nonempty string. SUPPORTED requires at least one admitted citation; this still does not prove entailment. Every invalid input raises sanitized ValueError INVALID_CLAIM_REVIEW, no raw details.",
+    "Return JSON-safe summary only: status SUPPORTED_BY_SUPPLIED_REVIEW if every supplied verdict SUPPORTED else REQUIRES_DILIGENCE; reviewer_id,run_fingerprint,claim_count,counts for all3verdicts,unsupported_claim_ids,unresolved_claim_ids,semantic_support_certified=False,automatic_entailment_check=False. Do not output full text/rationale, probabilities, predictive accuracy or alter Y. Docstring must state supplied reviewer annotations can be wrong and status is conditional, not independently certified truth.",
+    "Tests: valid all-supported; unsupported/unresolved blocks status; stale run hash; edited claim body hash; duplicate/missing/extra review; unavailable citation; no-citation supported reject; invalid types/unknown fields; no raw secret detail in exception. Use invented text only. No live tests. Finish with brief report, tests NOT RUN."
+  ],
+  "worker_exit_code": 0,
+  "elapsed_seconds": 45.58,
+  "reviewer": "Codex",
+  "reviewed_utc": "2026-11-23T20:15:59.000021+00:00",
+  "focused_tests_passed": 18,
+  "reviewer_changes": [
+    "Bind reviewed citations to the exact current claim citation list",
+    "Reject whitespace-only identity fields",
+    "Allow identical text with distinct claim IDs from different stages",
+    "Suppress raw exception chains",
+    "Use installed closed_loop namespace in tests"
+  ]
+}

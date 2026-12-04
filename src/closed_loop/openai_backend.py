@@ -10,7 +10,7 @@ import os
 from pathlib import Path
 import uuid
 from threading import Lock
-from typing import Literal,get_args,get_origin,get_type_hints
+from typing import Annotated,Literal,Union,get_args,get_origin,get_type_hints
 import types
 
 from .guards import BudgetStopped
@@ -22,7 +22,17 @@ INPUT_PER_MILLION=Decimal('0.15')
 OUTPUT_PER_MILLION=Decimal('0.60')
 
 
+def _bounded_string(kind):
+    args=get_args(kind)
+    if len(args)!=4 or args[0] is not str or args[1]!='length' or type(args[2]) is not int or type(args[3]) is not int or not 0<=args[2]<=args[3]<=1000000:
+        raise ValueError('unsupported bounded-string annotation')
+    return args[2],args[3]
+
+
 def schema_for(kind):
+    if get_origin(kind) is Annotated:
+        low,high=_bounded_string(kind)
+        return {'type':'string','minLength':low,'maxLength':high}
     if kind is str:return {'type':'string'}
     if kind is int:return {'type':'integer'}
     if kind is float:return {'type':'number'}
@@ -34,15 +44,19 @@ def schema_for(kind):
         if not choices or any(type(x) is not str for x in choices):raise ValueError('only string literal schemas supported')
         return {'type':'string','enum':list(choices)}
     if origin is list:return {'type':'array','items':schema_for(get_args(kind)[0])}
-    if origin is types.UnionType:return {'anyOf':[schema_for(x) for x in get_args(kind)]}
+    if origin in (types.UnionType,Union):return {'anyOf':[schema_for(x) for x in get_args(kind)]}
     if is_dataclass(kind):
-        hints=get_type_hints(kind)
+        hints=get_type_hints(kind,include_extras=True)
         properties={field.name:schema_for(hints[field.name]) for field in fields(kind)}
         return {'type':'object','properties':properties,'required':list(properties),'additionalProperties':False}
     raise ValueError('unsupported structured schema')
 
 
 def decode_as(kind,value):
+    if get_origin(kind) is Annotated:
+        low,high=_bounded_string(kind)
+        if type(value) is not str or not low<=len(value)<=high:raise ValueError('bounded string length mismatch')
+        return value
     origin=get_origin(kind)
     if origin is Literal:
         choices=get_args(kind)
@@ -52,13 +66,13 @@ def decode_as(kind,value):
     if origin is list:
         if not isinstance(value,list):raise ValueError('expected list')
         return [decode_as(get_args(kind)[0],x) for x in value]
-    if origin is types.UnionType:
+    if origin in (types.UnionType,Union):
         for option in get_args(kind):
             try:return decode_as(option,value)
             except (ValueError,TypeError):continue
         raise ValueError('union type mismatch')
     if is_dataclass(kind):
-        hints=get_type_hints(kind)
+        hints=get_type_hints(kind,include_extras=True)
         if not isinstance(value,dict) or set(value)!=set(hints):raise ValueError('response fields mismatch')
         return kind(**{name:decode_as(typ,value[name]) for name,typ in hints.items()})
     if kind is float and type(value) is int:return float(value)

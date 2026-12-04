@@ -1,0 +1,82 @@
+{
+  "status": "COMPLETE",
+  "expected": 16,
+  "graded": 16,
+  "missing_case_ids": [],
+  "correct": 14,
+  "accuracy": 0.875,
+  "correct_over_all_expected": 0.875,
+  "confusion": {
+    "true_supported": 7,
+    "false_supported": 1,
+    "true_not_supported": 7,
+    "false_not_supported": 1
+  },
+  "by_source": {
+    "12342": {
+      "expected": 4,
+      "graded": 4,
+      "correct": 3
+    },
+    "12218": {
+      "expected": 4,
+      "graded": 4,
+      "correct": 4
+    },
+    "15397": {
+      "expected": 4,
+      "graded": 4,
+      "correct": 4
+    },
+    "15533": {
+      "expected": 4,
+      "graded": 4,
+      "correct": 3
+    }
+  },
+  "quality_gate_passed": false,
+  "scope": "Balanced public binary whole-response NLI only; not startup analysis accuracy",
+  "protocol_sha256": "8f0b0b9bdbcc9a646970dd694c73141f405e7c83efcd5175fbc21492a780023e",
+  "prediction_sha256": "99cee0f98b5b45da57f03477d6e5534d6dff03a2ce69c110e1c5a5b530e98838",
+  "inputs_sha256": "cea39c879b3e571aeda8481d544e068d4791acc10c174aa1c61eb9b49bd9bceb",
+  "gold_sha256": "04c98f026135474732d0c1c5b3f9aee9ff4218e693cb56773c08b8c1561faf7e",
+  "elapsed_seconds": 56.451,
+  "actual_new_outer_CLI": 4,
+  "new_HTTP": 0,
+  "charged_usage": {
+    "total_cli": 24,
+    "by_kind": {
+      "pair": 12,
+      "evaluator": 12,
+      "retrieval": 0
+    },
+    "http": 7,
+    "unfinished": [],
+    "violations": []
+  },
+  "gold_first_opened_after_predictions_sealed": true,
+  "human_gold_source": "Pinned public RAGTruth QA annotations, binary empty/nonempty hallucination spans",
+  "group_count": 4,
+  "responses_per_group": 4,
+  "limitations": [
+    "Balanced not prevalence representative",
+    "Four source clusters, not sixteen independent companies",
+    "Whole responses, not atomic statement decomposition",
+    "Not four-class evaluator or startup analysis acceptance",
+    "Model pretraining exposure unknown"
+  ],
+  "disagreements": [
+    {
+      "case_id": "17104",
+      "source_id": "12342",
+      "human_label": 0,
+      "model_verdict": 1
+    },
+    {
+      "case_id": "15675",
+      "source_id": "15533",
+      "human_label": 1,
+      "model_verdict": 0
+    }
+  ]
+}

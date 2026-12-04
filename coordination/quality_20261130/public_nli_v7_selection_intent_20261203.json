@@ -1,0 +1,13 @@
+{
+  "status": "FROZEN_BEFORE_PUBLIC_CALIBRATION_SELECTION",
+  "purpose": "Current evaluator binary semantic check, not company quality or replacement report audit",
+  "selection": "Continue original public QA seeded ranking, exclude every source in prior public protocols including v5; take first2 eligible source groups with2supported/2unsupported human labels each, preserve seeded response order.",
+  "seed": "quality-nli-20261202-v1",
+  "groups": 2,
+  "responses": 8,
+  "max_model_calls": 2,
+  "new_source_HTTP": 0,
+  "allocation": "Remaining2 of approved4critical/semantic calls; cumulative72CLI/20HTTP unchanged.",
+  "human_gold_in_model_input": false,
+  "quality_gate_passed": false
+}

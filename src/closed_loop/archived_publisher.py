@@ -19,6 +19,7 @@ from .contracts import CompanySeed, ResearchRequest, digest
 from .guards import SourceCandidate, VerifiedRecord
 
 PUBLISHER_CONTEXT_TOPIC = 'ARCHIVED_EXTERNAL_PUBLISHER_CONTEXT'
+YC_PROFILE_TOPIC = 'ARCHIVED_YC_COMPANY_PROFILE_CONTEXT_V1'
 
 _HIDDEN_TAGS = ('script', 'style', 'noscript', 'template', 'svg')
 
@@ -107,15 +108,27 @@ class _ContextParser(VisibleText):
         for stack in self.active.values():
             for block in stack:block.append(data.strip())
 
-def _publisher_context(body,company_name,company_domain):
+def _publisher_context_result(body,company_name,company_domain):
+    """Existing context selection plus fixed diagnostics; no body fallback."""
     parser=_ContextParser();parser.feed(body.decode('utf-8',errors='strict'))
+    eligible=0;long_enough=0
     for wanted in ('article','main'):
         for tag,parts in parser.blocks:
             if tag!=wanted:continue
+            eligible+=1
             text=' '.join(' '.join(parts).split())
-            if len(text)>=80 and (_contains_whole_phrase(text,company_name) or company_domain in text):
-                return text
-    return None
+            if len(text)<80:continue
+            long_enough+=1
+            if _contains_whole_phrase(text,company_name) or company_domain in text:
+                return text,'CONTEXT_SELECTED'
+    if not eligible:return None,'NO_STATIC_ARTICLE_OR_MAIN'
+    if not long_enough:return None,'STATIC_CONTEXT_TOO_SHORT'
+    return None,'STATIC_CONTEXT_COMPANY_NOT_MATCHED'
+
+
+def _publisher_context(body,company_name,company_domain):
+    # Preserve existing callers, context bytes and acceptance behavior.
+    return _publisher_context_result(body,company_name,company_domain)[0]
 
 
 def _contains_whole_phrase(text, phrase):
@@ -130,6 +143,11 @@ class ArchivedPublisherVerifier(ArchivedWebsiteProvider):
     public, and only the task's own company (never a peer subject id) may be
     bound against a third-party publisher.
     """
+
+    def __init__(self,*args,enable_yc_profiles=False,**kwargs):
+        if type(enable_yc_profiles) is not bool:raise ValueError('explicit YC profile boolean required')
+        self.enable_yc_profiles=enable_yc_profiles
+        super().__init__(*args,**kwargs)
 
     @serialized
     def verify_discovered_url(self, task, url):
@@ -170,6 +188,9 @@ class ArchivedPublisherVerifier(ArchivedWebsiteProvider):
             # this component never pretends a publisher host is the company.
             self.attempts.append(dict(url_sha256=digest(url), status='OFFICIAL_DOMAIN_USE_FIRST_PARTY_VERIFIER'))
             return None
+        yc_profile=self.enable_yc_profiles and hostname=='www.ycombinator.com'
+        if yc_profile and re.fullmatch(r'https://www[.]ycombinator[.]com/companies/[a-z0-9][a-z0-9-]{0,199}',url) is None:
+            self.attempts.append(dict(status='YC_PROFILE_URL_UNSUPPORTED'));return None
         path = parsed.path or '/'
         full = path + ('?' + parsed.query if parsed.query else '')
         if (len(full) > 512 or any(part in ('.', '..') for part in path.split('/')) or
@@ -185,6 +206,8 @@ class ArchivedPublisherVerifier(ArchivedWebsiteProvider):
             if returned.hostname != hostname or (returned.path or '/') != path or returned.query != parsed.query:
                 self.attempts.append(dict(url_sha256=digest(url), status='DISCOVERED_CAPTURE_URL_MISMATCH'))
                 return None
+            if yc_profile and original!=url:
+                self.attempts.append(dict(status='YC_PROFILE_ORIGINAL_URL_MISMATCH'));return None
             requested = 'https://web.archive.org/web/' + ts + 'id_/' + original
             response = self._get(requested)
             if response is None or response.status != 200:
@@ -193,17 +216,27 @@ class ArchivedPublisherVerifier(ArchivedWebsiteProvider):
             if not self._binding_established(response, self.request.company.name, official_domain):
                 self.attempts.append(dict(url_sha256=digest(url), status='PUBLISHER_BINDING_NOT_ESTABLISHED'))
                 return None
-            context=_publisher_context(response.body,self.request.company.name,official_domain)
+            if yc_profile:
+                context,context_reason=self._yc_profile_context(response.body,self.request.company.name,official_domain)
+            else:
+                context,context_reason=_publisher_context_result(response.body,self.request.company.name,official_domain)
             if context is None:
-                self.attempts.append(dict(status='PUBLISHER_ARTICLE_CONTEXT_NOT_ESTABLISHED'))
+                self.attempts.append(dict(status='PUBLISHER_ARTICLE_CONTEXT_NOT_ESTABLISHED',
+                    diagnostic_code=context_reason))
                 return None
             base = super()._replay(task.company_id, capture, allow_reindex=False)
             if base is None:
                 return None
+            if yc_profile:return self._register_yc_profile_context(task.company_id,base,capture,context)
             return self._register_publisher_context(task.company_id, base, capture,context)
         except ArchiveRestricted:
             # Terminal for this run; caller must stop, never retry an alternate.
             return None
+
+    def _yc_profile_context(self,body,company_name,company_domain):
+        # Embedded data requires a distinct explicit verifier, never fallback.
+        from .yc_profile_context import extract_profile_context
+        return extract_profile_context(body,company_name,company_domain)
 
     def _binding_established(self, response, company_name, company_domain):
         try:
@@ -256,3 +289,25 @@ class ArchivedPublisherVerifier(ArchivedWebsiteProvider):
                 break
         return SourceCandidate(base_candidate.source_id, base_candidate.url, company_id,
             PUBLISHER_CONTEXT_TOPIC, text)
+
+    def _register_yc_profile_context(self,company_id,base_candidate,capture,context):
+        when,_ts,_original=capture
+        prefix=('Archived YC company profile; static headline/link association only, '
+                'not independently verified company claims or legal ownership: ')
+        if len(prefix)+len(context)>self.max_text_chars:
+            self.attempts.append(dict(status='YC_PROFILE_CONTEXT_TEXT_CAP_TOO_SMALL'));return None
+        text=prefix+context
+        source_id=digest(base_candidate.source_id+'|'+YC_PROFILE_TOPIC+'|'+digest(text))
+        self.gateway.register_verified_record(VerifiedRecord(source_id,base_candidate.url,company_id,
+            YC_PROFILE_TOPIC,digest(text),when,'READABLE_ARCHIVE',True,when,when))
+        # Generic full-body link observations are not profile-context observations.
+        self._links={key:link for key,link in self._links.items() if link.found_in_source_id!=base_candidate.source_id}
+        for receipt in self.receipts:
+            if receipt['source_id']==base_candidate.source_id:
+                receipt.update(context_source_id=source_id,context_topic=YC_PROFILE_TOPIC,
+                    context_extractor='yc-static-showpage-scoped-v2',
+                    context_scope='ONE_UNAMBIGUOUS_PROSE_OR_EXPLICIT_TYPED_SECTIONS',context_text_sha256=digest(text),
+                    identity_binding='SCOPED_EXACT_H1_AND_OFFICIAL_LABELLED_LINK',
+                    claim_truth='UNKNOWN',legal_ownership='UNKNOWN',editorial_independence='UNKNOWN')
+                break
+        return SourceCandidate(source_id,base_candidate.url,company_id,YC_PROFILE_TOPIC,text)

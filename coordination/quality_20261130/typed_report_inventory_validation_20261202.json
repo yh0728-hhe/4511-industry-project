@@ -1,0 +1,59 @@
+{
+  "status": "LOCAL_TYPED_REPORT_EXPORT_NO_MODEL_REPLAY",
+  "original_report_sha256": "29a4a47683956bc8b08930255f25b80c2eecca66d87b846079ab6c27b19ef687",
+  "arms": [
+    {
+      "arm": "committee",
+      "status": "REJECTED_INVALID_ORIGINAL_PACKET",
+      "error": "INVALID_ANALYSIS_PACKET",
+      "original_not_repaired": true,
+      "factual_support_rate": null
+    },
+    {
+      "arm": "single_analyst",
+      "status": "EXPORTED_BLANK_CLASSIFICATION",
+      "packet_sha256": "5d9c4d41dc0cfb99fdd8ca9cf7759b07dea24f9af9308fbdfbf48b93ab62d819",
+      "fields": 9,
+      "field_ids": [
+        "rationale",
+        "essential_gaps/0",
+        "essential_gaps/1",
+        "essential_gaps/2",
+        "essential_gaps/3",
+        "essential_gaps/4",
+        "essential_gaps/5",
+        "essential_gaps/6",
+        "essential_gaps/7"
+      ],
+      "classification_complete": false,
+      "factual_support_rate": null
+    }
+  ],
+  "new_model_calls": 0,
+  "new_HTTP": 0,
+  "private_reports_sent": false,
+  "source_code_sha256": {
+    "src/closed_loop/typed_claim_inventory.py": "b45e2f5f8e7fd824b7bcac83ad8d385c186c5796140b39c4e44cf4bf1acb14e5",
+    "src/closed_loop/saved_analysis_review.py": "b8d7f73ae58eeb70f86b871ad225875c8001cd8537c4733270104cf7ef6f7e7e"
+  },
+  "semantic_classification_complete": false,
+  "quality_gate_passed": false,
+  "Y_changed": false,
+  "full_offline_suite": {
+    "run": 1403,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 2
+  },
+  "targeted_tests": {
+    "typed_inventory": 7,
+    "saved_report_review": 14
+  },
+  "prior_public_nli_components_unchanged": {
+    "src/closed_loop/ragas_faithfulness.py": true,
+    "src/closed_loop/native_support.py": true,
+    "src/closed_loop/agent_prompts.py": true,
+    "src/closed_loop/cli_backend.py": true
+  },
+  "prior_binary_calibration_scope_not_expanded": true
+}

@@ -1,0 +1,1898 @@
+{
+  "prior_artifact_hashes": [
+    {
+      "path": "data/metadata/workflow_20261121/aether_cc_index_protocol_20261129.json",
+      "sha256": "ff5377d30de6a2985558039ea428d0dd04a6a3b9dd1a901897917a1b618f7a9e",
+      "matched_original_refs": [
+        "aether-energy"
+      ]
+    },
+    {
+      "path": "data/metadata/workflow_20261121/amber_full_profile_live_protocol_20261130.json",
+      "sha256": "1ff09e7e49a6fc2d53e801cc5c8ca0a480d21a344d7f1d7589dcfbb13308b286",
+      "matched_original_refs": []
+    },
+    {
+      "path": "data/metadata/workflow_20261121/amber_profile_lead_protocol_20261130.json",
+      "sha256": "24b54bbcfcae84ea531f0e135ef345e7716b7dcf685cbce5415946fbdd4f1d11",
+      "matched_original_refs": []
+    },
+    {
+      "path": "data/metadata/workflow_20261121/amber_sealed_profile_command_protocol_20261130.json",
+      "sha256": "6d6d19efde7562395c95ccf387a7366c06af10adb203394f70a766cc9c1f0253",
+      "matched_original_refs": []
+    },
+    {
+      "path": "data/metadata/workflow_20261121/amber_traction_followup_protocol_20261130.json",
+      "sha256": "04b8ff72c046ddb1417db5063564a25a93632be6096b5fb95ec0d574e9e22a0e",
+      "matched_original_refs": []
+    },
+    {
+      "path": "data/metadata/workflow_20261121/archive_deadline_claude_review_protocol_20261128.json",
+      "sha256": "88e929c5ebda376af63f94c3e1e1a19eb0393b45aef2d9256d50599692478048",
+      "matched_original_refs": []
+    },
+    {
+      "path": "data/metadata/workflow_20261121/archived_publisher_protocol_20261125.json",
+      "sha256": "c2df8d46394452fb7335a7f90dd1d0c414a72671f738cca11882b6a5aa7cf89a",
+      "matched_original_refs": [
+        "hatchet-2"
+      ]
+    },
+    {
+      "path": "data/metadata/workflow_20261121/budgeted_archive_probe_protocol_20261128.json",
+      "sha256": "7ad94fb71e4f8bbdc6317a46dff36676e3e74248d5bc7bb3bc3061bac507733e",
+      "matched_original_refs": [
+        "aidy",
+        "airfront"
+      ]
+    },
+    {
+      "path": "data/metadata/workflow_20261121/cached_decomposition_batch_protocol_20261125.json",
+      "sha256": "3558e7ccb57fe448e24f90fc846abc894d893bdf2ebb52b02ad639e3e521aad3",
+      "matched_original_refs": []
+    },
+    {
+      "path": "data/metadata/workflow_20261121/cached_triage_lead_bounds_protocol_20261125.json",
+      "sha256": "f971e2cde55dd9fbb975759f4bd3e6a78be324f1d02b6fb7fc42af185ebed754",
+      "matched_original_refs": []
+    },
+    {
+      "path": "data/metadata/workflow_20261121/captured_discovery_archive_protocol_20261124.json",
+      "sha256": "8cd3bf7121bbc21d1b19803dc75ce8a92c97e069193d57744ec20c45f24a5066",
+      "matched_original_refs": []
+    },
+    {
+      "path": "data/metadata/workflow_20261121/claude_bootstrap_hints_protocol_20261129.json",
+      "sha256": "214b1189b552c6995f446602b995cab9d8ce265f5da21f684db42084e7f2e600",
+      "matched_original_refs": []
+    },
+    {
+      "path": "data/metadata/workflow_20261121/claude_cc_request_policy_protocol_20261129.json",
+      "sha256": "c129efc4507668cb6628815d16b3a1e5afc88e6562bb4a5d0e0d9bac891b8dcf",
+      "matched_original_refs": []
+    },
+    {
+      "path": "data/metadata/workflow_20261121/claude_cc_verifier_protocol_20261129.json",
+      "sha256": "f79d4aa1be978ad7ec4acbd6a368fe60012d804b8b8787a41b0713630d05a9af",
+      "matched_original_refs": []
+    },
+    {
+      "path": "data/metadata/workflow_20261121/claude_cc_verifier_repair_protocol_20261129.json",
+      "sha256": "d7670350514f1ddf97533e5351a260a15e27b552292ea9e4440b9040cbcce40b",
+      "matched_original_refs": []
+    },
+    {
+      "path": "data/metadata/workflow_20261121/claude_cc_worker_protocol_20261129.json",
+      "sha256": "9c1f542448ab5e167b78ca76714a0115b09e5ec3a124817d110867aab0949e8b",
+      "matched_original_refs": []
+    },
+    {
+      "path": "data/metadata/workflow_20261121/claude_checkpoint_draft_protocol_20261128.json",
+      "sha256": "224d0929da7b6c4891f98bf84267cbaa19ec75bc5a63c3d19fc03b6eace931c1",
+      "matched_original_refs": []
+    },
+    {
+      "path": "data/metadata/workflow_20261121/claude_deferred_source_recorder_protocol_20261129.json",
+      "sha256": "f9fc4b3b8b40af8fc561a9e870e74a70ff712ac363fe332b490a4154866d405d",
+      "matched_original_refs": []
+    },
+    {
+      "path": "data/metadata/workflow_20261121/claude_linked_repository_protocol_20261129.json",
+      "sha256": "a084ee34048936baec2ad919c5d6d0d898f27ffc7de67614650ef634a8c1d69b",
+      "matched_original_refs": []
+    },
+    {
+      "path": "data/metadata/workflow_20261121/claude_plain_index_builder_protocol_20261129.json",
+      "sha256": "4ce2e5a0547b4ae5ef818c1bd2c664559fcb886df8ff2a712b14bf481f35468e",
+      "matched_original_refs": []
+    },
+    {
+      "path": "data/metadata/workflow_20261121/claude_readiness_protocol_20261128.json",
+      "sha256": "964c3ac1c6c28386bc1cb4c9b9fe6c6d99bb5fdd8aeed5ccff7f81132f3a699d",
+      "matched_original_refs": []
+    },
+    {
+      "path": "data/metadata/workflow_20261121/claude_stream_parser_protocol_20261128.json",
+      "sha256": "fa9067ac3dc8a49fd8d34230a926f6b92a4c281e3c907be1e9fbb10f212c3b50",
+      "matched_original_refs": []
+    },
+    {
+      "path": "data/metadata/workflow_20261121/claude_structured_diagnostic_protocol_20261128.json",
+      "sha256": "bcaea4bdac808f76e08719e447c778010396964ee73792e76acca3cebc8154e8",
+      "matched_original_refs": []
+    },
+    {
+      "path": "data/metadata/workflow_20261121/claude_warc_loader_protocol_20261129.json",
+      "sha256": "eedc4c1fd6903e275b7ab0d7ae5a41568489f9afb80deb25b0754e72c394de75",
+      "matched_original_refs": []
+    },
+    {
+      "path": "data/metadata/workflow_20261121/commoncrawl_probe_protocol_20261127.json",
+      "sha256": "30986ca907fff71b3f0ab4d8521ca2a20dc06014dd6ad620c3d568b420089b3d",
+      "matched_original_refs": [
+        "agenthub",
+        "agentic-labs-2"
+      ]
+    },
+    {
+      "path": "data/metadata/workflow_20261121/commoncrawl_record_protocol_20261127.json",
+      "sha256": "6912307496fbf9b688e49c0691b00d635b5688551f7272d82307d3e22148180a",
+      "matched_original_refs": []
+    },
+    {
+      "path": "data/metadata/workflow_20261121/commoncrawl_transport_live_protocol_20261129.json",
+      "sha256": "70c2356331763ef7bd767910ecadcc35b4a3276a847f50c1907c8351f601b83c",
+      "matched_original_refs": []
+    },
+    {
+      "path": "data/metadata/workflow_20261121/danswer_adoption_discovery_protocol_20261128.json",
+      "sha256": "a2e3d92a7ecd61fc3db65008b53e4ff12d95cde75b885b3a15dc14a6a623fa28",
+      "matched_original_refs": []
+    },
+    {
+      "path": "data/metadata/workflow_20261121/danswer_archive_protocol_20261128.json",
+      "sha256": "523182feeedaa066f22ea4f7da6d6ab13d1905e6eea9fcc933bce0b2a8647387",
+      "matched_original_refs": [
+        "danswer"
+      ]
+    },
+    {
+      "path": "data/metadata/workflow_20261121/danswer_bootstrap_live_protocol_20261129.json",
+      "sha256": "f46c0123e347859a43a4f6005ecc413090470f4875d64630adf3c5b2febae610",
+      "matched_original_refs": []
+    },
+    {
+      "path": "data/metadata/workflow_20261121/danswer_bootstrap_offline_protocol_20261129.json",
+      "sha256": "eed6a2f4e03ce718140fe55b1c1e9325140816b5a4c239d4315bddf557ed5824",
+      "matched_original_refs": []
+    },
+    {
+      "path": "data/metadata/workflow_20261121/danswer_competition_saved_protocol_20261128.json",
+      "sha256": "af58d08e36c09b0278bfafdf6133554ea9d0eafe6b3425e190a1552b7cf7cf9e",
+      "matched_original_refs": []
+    },
+    {
+      "path": "data/metadata/workflow_20261121/danswer_equal_allowance_protocol_20261128.json",
+      "sha256": "421c1b23e26843ebb0bc549d03d1ab8eabfbe8c1c90ce62e4f361a4c0ea5fa3c",
+      "matched_original_refs": []
+    },
+    {
+      "path": "data/metadata/workflow_20261121/danswer_lead_verify_protocol_20261128.json",
+      "sha256": "663f662b3bd8bf04bc6886d8844d4f1bd6cb57fa79b5c17522ecc1cbc2f6c446",
+      "matched_original_refs": []
+    },
+    {
+      "path": "data/metadata/workflow_20261121/danswer_linked_docs_protocol_20261128.json",
+      "sha256": "c47566012065f3fddf49fe17c8d96d17ebddfc4ab8be3e966553636935951f76",
+      "matched_original_refs": []
+    },
+    {
+      "path": "data/metadata/workflow_20261121/danswer_linked_repository_replay_protocol_20261129.json",
+      "sha256": "9413edc4976cba9638e9b941db01bf50d06e8f304cfbeee6b37bd461a7f5567c",
+      "matched_original_refs": []
+    },
+    {
+      "path": "data/metadata/workflow_20261121/danswer_observed_repository_lead_protocol_20261129.json",
+      "sha256": "414bcc2f2ed5ec1554f75dd55de027e13c7b9301fbeea49f5b4bd5c71430ead6",
+      "matched_original_refs": []
+    },
+    {
+      "path": "data/metadata/workflow_20261121/danswer_opsway_metadata_protocol_20261129.json",
+      "sha256": "adb9e0beaa1ab807438dca60fd2de29006d92aef0566fedb0d8e2ec29d036dd2",
+      "matched_original_refs": []
+    },
+    {
+      "path": "data/metadata/workflow_20261121/danswer_prior_untried_publishers_protocol_20261129.json",
+      "sha256": "12159a402d03777e42a4cbab10cbc34a59bbafb5f75019915fa2d975e7274c5a",
+      "matched_original_refs": []
+    },
+    {
+      "path": "data/metadata/workflow_20261121/danswer_remaining_publishers_protocol_20261129.json",
+      "sha256": "58072ffa78bc75d43c6531ec3486c83d651cf64fa5f33b3bdf8538c50e641937",
+      "matched_original_refs": []
+    },
+    {
+      "path": "data/metadata/workflow_20261121/danswer_specialist_replay_protocol_20261128.json",
+      "sha256": "6dd9a2651d89e116e05333070d1c4e56ba6e7369f643eac4dff9e4a43a11782f",
+      "matched_original_refs": []
+    },
+    {
+      "path": "data/metadata/workflow_20261121/danswer_two_source_analysis_protocol_20261129.json",
+      "sha256": "ec268b4ab5065c6bf72233334b66216b1f2c45a054310feaa4b464cca645a9f1",
+      "matched_original_refs": []
+    },
+    {
+      "path": "data/metadata/workflow_20261121/danswer_warc_lead_protocol_20261128.json",
+      "sha256": "8cf1243f51b57038c101b02293ffff94e75570fbc1369b8c89347ba7188d5189",
+      "matched_original_refs": []
+    },
+    {
+      "path": "data/metadata/workflow_20261121/danswer_warc_screen_protocol_20261128.json",
+      "sha256": "e5c45d2b11b41832a759292b10b8d4db2fb3fc62b3c7f1ff9bd689c9770aba08",
+      "matched_original_refs": []
+    },
+    {
+      "path": "data/metadata/workflow_20261121/danswer_x_source_protocol_20261129.json",
+      "sha256": "151b42d7f57a050f0dceafb21944a51735c068ccf6edffec575bb6510f44c246",
+      "matched_original_refs": []
+    },
+    {
+      "path": "data/metadata/workflow_20261121/declared_identity_homepages_protocol_20261129.json",
+      "sha256": "4e4c4cc052a050e28fe554edd1b721556da3fdf7658784f140797659e354fd66",
+      "matched_original_refs": [
+        "aedilic",
+        "aether-energy"
+      ]
+    },
+    {
+      "path": "data/metadata/workflow_20261121/discovery_runtime_bounds_protocol_20261124.json",
+      "sha256": "84b852ae079dc13c33bba9502596981a6cd83b8da7589d6ed293f8fe7d2318ec",
+      "matched_original_refs": [
+        "hatchet-2"
+      ]
+    },
+    {
+      "path": "data/metadata/workflow_20261121/external_nli_expansion_protocol_20261126.json",
+      "sha256": "fb524d9444ef5aa29c30a0fd302043018b49411be7f0eb505fea3988a44e4827",
+      "matched_original_refs": []
+    },
+    {
+      "path": "data/metadata/workflow_20261121/external_nli_protocol_20261124.json",
+      "sha256": "97cf1890555af402d8f61f1d8a7da8786edbfe1ae6bf97b5378d0387559aef71",
+      "matched_original_refs": []
+    },
+    {
+      "path": "data/metadata/workflow_20261121/followup_reference_protocol_20261126.json",
+      "sha256": "e3dd3249b409605b48f728d39951f3ffa8755f89c01538600f8cf37299822a7c",
+      "matched_original_refs": []
+    },
+    {
+      "path": "data/metadata/workflow_20261121/full_discovery_workflow_protocol_20261124.json",
+      "sha256": "57c4a7c995753f0529a9d696a6a66c8f623b1d116111dd2943545cfd7dea5dd0",
+      "matched_original_refs": [
+        "hatchet-2"
+      ]
+    },
+    {
+      "path": "data/metadata/workflow_20261121/full_discovery_workflow_regression_protocol_20261125.json",
+      "sha256": "fa596fe65c6e860948137cc47174b2d3c6988a734b8d69f78fe4dc902ca798ba",
+      "matched_original_refs": [
+        "hatchet-2"
+      ]
+    },
+    {
+      "path": "data/metadata/workflow_20261121/full_evidence_feedback_protocol_20261124.json",
+      "sha256": "ff73fdf97aaf0c3aae385f45f66308b46624dc6749a2be952fd423eb1c91b6ac",
+      "matched_original_refs": []
+    },
+    {
+      "path": "data/metadata/workflow_20261121/grounding_generation_protocol_20261123.json",
+      "sha256": "a53d8599e4f64432c55af160a027e337540f09c2997ef7d3af585f3e28b80ab4",
+      "matched_original_refs": []
+    },
+    {
+      "path": "data/metadata/workflow_20261121/grounding_protocol_validation_20261123.json",
+      "sha256": "ac5bec0229449dfd2c4e295076831305182c9df59452388260524aa82a00fdfd",
+      "matched_original_refs": []
+    },
+    {
+      "path": "data/metadata/workflow_20261121/guarded_command_aether_protocol_20261126.json",
+      "sha256": "e5e534219e761eed935b9f40d421c50c5d757533e72d950258e236a9dacb6f2e",
+      "matched_original_refs": []
+    },
+    {
+      "path": "data/metadata/workflow_20261121/guarded_command_protocol_20261125.json",
+      "sha256": "d6c9c9a60a1ff2ee4d8b5dc29f6446cb46972661781b248a7827b459efa92eb6",
+      "matched_original_refs": []
+    },
+    {
+      "path": "data/metadata/workflow_20261121/guarded_package_discovery_protocol_20261126.json",
+      "sha256": "e8ed0b84fcadc62c20ebbb36bb197509a1bacd9616dfd366e23b7d20c7eb991b",
+      "matched_original_refs": []
+    },
+    {
+      "path": "data/metadata/workflow_20261121/identity_package_probe_protocol_20261127.json",
+      "sha256": "f93c5d55017dc210f8c3f4fc3e7fead234e45056a476732037f3af409ed8ade0",
+      "matched_original_refs": [
+        "corefin",
+        "danswer"
+      ]
+    },
+    {
+      "path": "data/metadata/workflow_20261121/live_acquisition_analyst_protocol_20261124.json",
+      "sha256": "c8c82a06f96d621f343d6910ec9eb4470b608c9414fb1e4b4fd0ac59f22567be",
+      "matched_original_refs": [
+        "hatchet-2"
+      ]
+    },
+    {
+      "path": "data/metadata/workflow_20261121/managed_web_discovery_protocol_20261124.json",
+      "sha256": "409bbe37c5a0e9598a02056fd63325f96128aec4ef256b954ef052944ab6f028",
+      "matched_original_refs": []
+    },
+    {
+      "path": "data/metadata/workflow_20261121/nested_schema_constant_protocol_20261128.json",
+      "sha256": "731de53a02da9757142aecf0873eb0e982f0870bc71fe934a27bdf54fac0944f",
+      "matched_original_refs": []
+    },
+    {
+      "path": "data/metadata/workflow_20261121/new_identity_homepages_protocol_20261130.json",
+      "sha256": "988c52f45d05055d2874c23c6a5e5a68f95ad7cda008a942fd927a9d7944f65b",
+      "matched_original_refs": [
+        "alacrity",
+        "alai"
+      ]
+    },
+    {
+      "path": "data/metadata/workflow_20261121/new_yc_profile_cases_protocol_20261130.json",
+      "sha256": "fb0cac1ec7221574fc748a1923243dfec2f2b6d3da3bbf5e66ce110ea0a06c43",
+      "matched_original_refs": [
+        "amber-ai",
+        "anaphero"
+      ]
+    },
+    {
+      "path": "data/metadata/workflow_20261121/original_yc_profiles_protocol_20261130.json",
+      "sha256": "5956a1747b0acff674187e8f1713ce2c2bdea0d0e3998f40d0eda097ac984a39",
+      "matched_original_refs": [
+        "alacrity",
+        "alai"
+      ]
+    },
+    {
+      "path": "data/metadata/workflow_20261121/paired_evaluation_protocol_20261124.json",
+      "sha256": "6c9284ba0c632960d5fd2243a0aa92be88938bb7bf6e5aad6da3988db9cd7904",
+      "matched_original_refs": []
+    },
+    {
+      "path": "data/metadata/workflow_20261121/posthoc_argument_support_protocol_20261126.json",
+      "sha256": "30b3a1bc112998eaca37674fe1b54f5193d767bebefe98744fc5471a15265af9",
+      "matched_original_refs": [
+        "hatchet-2"
+      ]
+    },
+    {
+      "path": "data/metadata/workflow_20261121/profile_acquisition_saved_bytes_protocol_20261130.json",
+      "sha256": "9eca11904d89494bd32e39c84e6ecd7bb6ad6e9e91edae4bff3e5d779bef4bf1",
+      "matched_original_refs": []
+    },
+    {
+      "path": "data/metadata/workflow_20261121/protocol_dependency_validation_20261128.json",
+      "sha256": "a383690b189f7d41a8853ea5453a137141892d0c5719c72cf78d4d2be5d6534c",
+      "matched_original_refs": []
+    },
+    {
+      "path": "data/metadata/workflow_20261121/public_action_review_protocol_20261128.json",
+      "sha256": "c0e92904b003f67d318472b8ce29c87542e10abac531eb2dacc37cf7fa20d924",
+      "matched_original_refs": []
+    },
+    {
+      "path": "data/metadata/workflow_20261121/public_audit_review_protocol_20261129.json",
+      "sha256": "3727ed2193b05a1e68bddcd4ae4b7321d452577435e329b641e4d1459212b660",
+      "matched_original_refs": []
+    },
+    {
+      "path": "data/metadata/workflow_20261121/public_decision_gate_review_protocol_20261129.json",
+      "sha256": "cb2a6eca1c6615bb2ade64e11cbccfe3d1c7ff44f74c1560625f7034c426ca6e",
+      "matched_original_refs": []
+    },
+    {
+      "path": "data/metadata/workflow_20261121/public_specialist_wiring_protocol_20261128.json",
+      "sha256": "a293f59f5fae674ae51c80a7328beac0ffaefb6833c0c9d76143b7508ee64433",
+      "matched_original_refs": []
+    },
+    {
+      "path": "data/metadata/workflow_20261121/publisher_body_bound_protocol_20261125.json",
+      "sha256": "85de62a8e3d9d26f77c252d94f936ce139bca493fdb8232281261e11576f0863",
+      "matched_original_refs": []
+    },
+    {
+      "path": "data/metadata/workflow_20261121/ragas_mixed_claim_protocol_20261124.json",
+      "sha256": "ff4834e8ab007b48220c90c736f798c10dce3c032dada409bf83a7d495eb6dc5",
+      "matched_original_refs": []
+    },
+    {
+      "path": "data/metadata/workflow_20261121/ragas_stage_separation_protocol_20261124.json",
+      "sha256": "2ac07fd305a007cb5b31f29c98d1ed7950123214659f94402c5e7f071068f2d8",
+      "matched_original_refs": []
+    },
+    {
+      "path": "data/metadata/workflow_20261121/ragtruth_reference_protocol_20261126.json",
+      "sha256": "9e48fe650c57fda29bb67a860559cc6105a30b51dd1f8e1938229d32811e8651",
+      "matched_original_refs": []
+    },
+    {
+      "path": "data/metadata/workflow_20261121/report_claim_support_protocol_20261128.json",
+      "sha256": "98adc7aaff8d27f1266dc75b81ae885ec5d3edf4fc0bc3aadd23acc891f2a10b",
+      "matched_original_refs": []
+    },
+    {
+      "path": "data/metadata/workflow_20261121/saved_ragas_protocol_20261124.json",
+      "sha256": "23a0018314a6836998db340a16cf9896dc21aa35878ea311afdf1cf1a027da1b",
+      "matched_original_refs": []
+    },
+    {
+      "path": "data/metadata/workflow_20261121/scoped_registry_probe_protocol_20261126.json",
+      "sha256": "d0a281ede748d5283ef994aae2518bffd7c410f531550cb5310192fcd2f626f2",
+      "matched_original_refs": [
+        "zep-ai"
+      ]
+    },
+    {
+      "path": "data/metadata/workflow_20261121/sealed_real_archive_replay_protocol_20261128.json",
+      "sha256": "60932d1ced2f405ebe1578aefcaa9b736bcf6e601c5505f6f550b2a2d417ca6e",
+      "matched_original_refs": []
+    },
+    {
+      "path": "data/metadata/workflow_20261121/source_recorder_child_protocol_20261130.json",
+      "sha256": "9a123fe66bfb42884c280729d52e70a8db6f1a59be30b0f51c368dd1d86f914b",
+      "matched_original_refs": []
+    },
+    {
+      "path": "data/metadata/workflow_20261121/source_tls_protocol_20261128.json",
+      "sha256": "4fce817a8a1f911e51f1296880bb8a65c81ce607459dceb80770f7ee0c60dfce",
+      "matched_original_refs": []
+    },
+    {
+      "path": "data/metadata/workflow_20261121/triage_lead_feedback_limit_protocol_20261125.json",
+      "sha256": "3597e626a131a12c0600e4302c9542b9c91f81de2e1dafb5c4e99547f77591eb",
+      "matched_original_refs": []
+    },
+    {
+      "path": "data/metadata/workflow_20261121/triage_lead_feedback_protocol_20261125.json",
+      "sha256": "b64d5d274150e0cd85f30d7b0f55a912d5b7a78ad86c58a7198c992b3ece9ef3",
+      "matched_original_refs": []
+    },
+    {
+      "path": "data/metadata/workflow_20261121/verified_publisher_pair_protocol_20261126.json",
+      "sha256": "6d8a4dfb59e8b73de8c886303af0f96cdf2c292e0d865c3d3175f86601461554",
+      "matched_original_refs": [
+        "hatchet-2"
+      ]
+    },
+    {
+      "path": "data/metadata/workflow_20261121/whole_response_protocol_20261126.json",
+      "sha256": "866a6cb6723963b26f9a147c6d8baef441ae6c49b20c4a3b42d5b449cc80e1fd",
+      "matched_original_refs": []
+    },
+    {
+      "path": "data/metadata/workflow_20261121/yc_profile_adapter_replay_protocol_20261130.json",
+      "sha256": "70c4553b91f1837ac9da66761ad9b5aaf8ade5ca49e5aa7a3fbca2f24d065416",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/all-source-child-timeouts-20261129-036/plan.json",
+      "sha256": "c96d2fbfea5bc3ac35cc99025befab67d73402c42bfc0e8c24358c1c3d16d23e",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/analysis-acceptance-validation-001/plan.json",
+      "sha256": "c7e03099c77bae9d63ba4c880d719e6a1d050e94a3a2ba66d87144f95878d2a0",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/archive-bundle-20261127-009/plan.json",
+      "sha256": "ebcc7bb2863e3908be723831be83410895f1089a1a9cc2518af794c621280de7",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/archive-bundle-20261127-010/plan.json",
+      "sha256": "b0086fa060a978b7a631d7cae1ed5c792b46f104c6a2c4e4e4ba12e5bcecabb8",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/archive-hard-deadline-20261128-001/plan.json",
+      "sha256": "a523c011a2226b80cecd5084bd280c0a94f3901d38283da28a6105c78b3c061c",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/archive-hard-deadline-20261128-002/plan.json",
+      "sha256": "3278d0f31d81b674b6f5660df815b63438d6a3a0295e1b59075fb0c88d229e12",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/archive-hard-deadline-20261128-003/plan.json",
+      "sha256": "39edea879a1940843f93e76e195179db0a343da0e193f0ae381632fee041c0f9",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/archived-publisher-integration-20261125-001/plan.json",
+      "sha256": "4cf73c087e00fd4abe304a1950e98dd7465d9ff99612b9f3ae475736c8f0c3a0",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/argument-placeholder-20261124-001/plan.json",
+      "sha256": "10e1a2d88749c345516a09d37b131a5f1d0b63464e2c6e11fbf06cc8328c041e",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/bounded-controller-validation-001/plan.json",
+      "sha256": "6a8b0a9ab42cbc4ce4a5d2af26ab87e4bb8caabf7e59f402ce297baa37b3f69d",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/cc-historical-links-20261129-029/plan.json",
+      "sha256": "024912c266993da62304318bc85e7c18d5df9642529b9d52df8642131995591c",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/cc-isolated-transport-20261129-027/plan.json",
+      "sha256": "95de7aef6bd051bf89fe55a47fb9cfc1bd8d4cff9a9e61fca5e64824225e6872",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/cc-provider-integration-20261129-028/plan.json",
+      "sha256": "ddd85a2044da5b6c3668cd43988d7fe45452285a504212f3d68d2f79b9dca27b",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/cc-request-policy-20261129-026/plan.json",
+      "sha256": "327f5f27cdbdd1ecbdf3c68763eba97d3ed88eda2d6c19d7a2f3200640428679",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/claim-review-validation-001/plan.json",
+      "sha256": "39fcfc2a7f21788093c3177acf6399805502bf4f65edf1fcb625b201cac80fc9",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/claude-archive-stop-validation-001/plan.json",
+      "sha256": "aff41f4ce586075bb0678030d08dcd6bf0c344c66746ac43b40752c6f78c60bf",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/cli-backend-resume-validation-001/plan.json",
+      "sha256": "11ac577ca1bf4066d0af33abb117ecdc54ac2d26b7d8c14e171517778179b042",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/cli-quota-classification-20261126-001/plan.json",
+      "sha256": "5cba6af6c1b0da69d0a6aa234c9778eb4474a0f61a3f8977eecdce61e3782ebb",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/cli-quota-classification-20261126-002/plan.json",
+      "sha256": "8d44872a06102e45156f476bab09607035ce40b914b589554524a9e5ded283f2",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/cli-quota-classification-20261126-003/plan.json",
+      "sha256": "8d44872a06102e45156f476bab09607035ce40b914b589554524a9e5ded283f2",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/cli-stream-options-20261128-007/plan.json",
+      "sha256": "b905e08ed54c4cc140ed94c07c07ecbaa39c929144eb53ac187c0785f7adaebc",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/commoncrawl-planner-20261127-006/plan.json",
+      "sha256": "1c6ebb09c863aa2deb7db408b02f3588220ffd61697b0343484efb61b56d87cf",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/commoncrawl-record-20261127-007/plan.json",
+      "sha256": "bfd9ecdb5b4cefd43b4bc4707bf8350597da82d499fa9b8ac609665577b3f96a",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/commoncrawl-record-20261127-008/plan.json",
+      "sha256": "666873fd7778cf6b7a10b52a3ecbc36c4020dd45bdb4bb9ed8966731032cdfed",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/configured-analysis-stream-20261128-010/plan.json",
+      "sha256": "c0886f1159d09aea251c6f102a3230b7e22d63f9544160f607510b8e422e79bf",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/core-workflow-validation-001/plan.json",
+      "sha256": "6a0774f5c371a502a079cec9cea829da3b331b7731e7e8b4ffe11858ceca8168",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/core-workflow-validation-002/plan.json",
+      "sha256": "2e558c6511286e1b13162f55e3e984dfd36ca6867e88e8051c683236f43c974b",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/core-workflow-validation-003/plan.json",
+      "sha256": "7612492e1c8bb777e302a668dda7d96b2b3731d3883df42e69d7ce318e8aeaa4",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/core-workflow-validation-004/plan.json",
+      "sha256": "dcf59bf31fce479c0dfccae665683dcf96c6ab8bab0a5e764f65e9ea56378231",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/core-workflow-validation-005/plan.json",
+      "sha256": "dcf59bf31fce479c0dfccae665683dcf96c6ab8bab0a5e764f65e9ea56378231",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/discovered-package-capability-20261126-001/plan.json",
+      "sha256": "e57ddd73c97a4cacddf6ae7c153ffb625c3e96b8932f8a0d56f6af8198527562",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/discovered-package-capability-20261126-002/plan.json",
+      "sha256": "4661926927c7337b88265df40dec8c1b7e695a6a7d79b76d17a5470891e31541",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/discovered-package-integration-20261126-001/plan.json",
+      "sha256": "1846f9aad1d11a96871ddf41dd0a05150b42f1e87d650abc9e93bdfc0fd3adbe",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/discovery-archive-bridge-20261124-001/plan.json",
+      "sha256": "9e69b505d817b70897e5a6741dba748ac84730e1cc6ca70a949671eb4db27b11",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/discovery-command-no-facts-20261125-001/plan.json",
+      "sha256": "69b44979174adc3cf2f7701907f7f0e1bcb9cdbed5103d317de07f8b2e3ae834",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/discovery-runner-20261124-001/plan.json",
+      "sha256": "6a5d2645585cb3f04ea6380f3586163dc943f89f3891b0c203e67fd2c05aeb92",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/discovery-source-priority-20261124-001/plan.json",
+      "sha256": "ef47cc0051cd6c7f872f87151a8e6faa6959e1aefa811fe8815881cf16325a95",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/equal-allowance-20261127-001/plan.json",
+      "sha256": "4bf3ed89bfd6d6fbf3f1c7d3cf287ec4610b3408ca1570123b87a871f054088b",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/equal-allowance-audit-20261128-017/plan.json",
+      "sha256": "6f435532e7c53fc532010b70fd1d2d472b8acd0b5a2ec0bef48449062528c308",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/equal-allowance-review-20261127-002/plan.json",
+      "sha256": "9c07af876641de0ea6fa39a25b7c6930f405ad97b95f77745ffc4865903f99b9",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/evidence-feedback-20261124-001/plan.json",
+      "sha256": "7d30dfec49c99ed75ed523c90d322094618b9bd692c37c96077c4a8754712303",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/evidence-gap-triage-20261125-001/plan.json",
+      "sha256": "f463c5caeae147b50564c0c24053c8f7d92ba36916f79f0c308ba743ab75d268",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/final-offline-001/plan.json",
+      "sha256": "244bdb1d5d6e13dcc62daa28c7a3c82b774cb66391d2da0e19bf045d71221771",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/final-offline-002/plan.json",
+      "sha256": "cdb0b2c9b27662737fddbf31ccbfe6cee3c0780f44425e7ab2fd19b909030577",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/final-offline-003/plan.json",
+      "sha256": "f6cbb2ecaa907eafa020162091ad65b0991779e899cb5a4da5f57a9082942b22",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/final-offline-004/plan.json",
+      "sha256": "b8a235573a4cdf3211f28c56f6226d9711a8014cb3b9abf94134480f5e12013a",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/finite-process-timeout-20261128-004/plan.json",
+      "sha256": "02cf1c89d07d75fadbcb942b8496a8d81d210b24ee1f6bfa8e2ad2cab959617d",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/first-stop-reporting-20261126-001/plan.json",
+      "sha256": "f6d5c376007a2e90c848586b0e8acd93afbfd11370b1674381df9eb51d86a8a0",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/grounding-protocol-validation-001/plan.json",
+      "sha256": "6f10ac78bf0a6c36d10477734363d44b4f722ba6af9035f18aa4463d9b6d4bb2",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/hint-navigation-triage-limit-20261125-001/plan.json",
+      "sha256": "121fe6f80986747e7897fcc3a9fcc9a651d5a357e9b90cc121406045bd0227a2",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/identity-presentation-20261125-001/plan.json",
+      "sha256": "2f80384d1b3dec5a5658c6a7ea037df1d545d75fec8579e5003cd638cc9d0783",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/identity-presentation-20261125-002/plan.json",
+      "sha256": "1336efab57dc24b31c16b9af1688fba0504fb7520b1a6d8e7d3dae7ce635baee",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/identity-review-hardening-20261125-001/plan.json",
+      "sha256": "4c781bec01c74461247b8e29fb7faba225b01e4f59d348c825b4facf1d89457b",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/integrated-offline-001/plan.json",
+      "sha256": "aae21aced79d314a9975ddbc528027f369da9c35c2562d794bca34a93f7c98a4",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/integrated-offline-002/plan.json",
+      "sha256": "f06bf6ea5748f3bba2d79e80bb0133c8d32febff63c6917d7526c1996b5d8f7e",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/integrated-offline-003/plan.json",
+      "sha256": "7c92c4a3a03ad2b5d476ee1928576241cab3f058f359921cbeb47a2cf38159b3",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/job-console-20261130-048/plan.json",
+      "sha256": "09dcfdd25db383d783d8bea0660f59055b665774f1f1797a8a6b3d08506a6ece",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/job-registry-20261130-046/plan.json",
+      "sha256": "a0048c9ced518e97afd18866866d33a7de9e896b2b6c9ba11882c0e46ce0a432",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/job-service-20261130-047/plan.json",
+      "sha256": "c2ed5f457529f07f876252cecaf367f65f7525fcde5e6e3daf66f38bea4ef31a",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/lead-question-bounds-20261125-001/plan.json",
+      "sha256": "8c7b35ed6256fb34238bc5e5adb7a8acfc3dd8f842c9dcaa6b35f60d3ae6caec",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/linked-repository-association-20261129-032/plan.json",
+      "sha256": "7dfb0696aad1cd4947740d077592314616cf74eb376b1026419da9ab3e0af0a3",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/local-source-inventory-20261128-013/plan.json",
+      "sha256": "af601b424598ded66ae2e4afb26acca4b2738e1b0600db0023d84ac142abc934",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/local-token-contract-20261126-001/plan.json",
+      "sha256": "80931a4002a96eed74309da9fe765ed7fac06f0882c0d3476eec43457fc4cb27",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/managed-discovery-adapter-20261124-001/plan.json",
+      "sha256": "3f9b45f26960102cab0a894d17ebd56cade1f398107ab512e2eea39fa56c1be8",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/managed-timeout-classification-20261126-001/plan.json",
+      "sha256": "cd7fa68a05aec2370948017001d8fdd5363e3a2987f4e9236fd34731eb4f4581",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/navigation-owner-20261128-012/plan.json",
+      "sha256": "04a2bd66a2ebfc2556a83cc5847d34d6319401479180f45bdecb56e98ae67a9d",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/nonnested-headline-binding-20261128-016/plan.json",
+      "sha256": "b003d1f7a2abc8c4f0317c018997debef01d0a78dd66fd5f821aa2af691c63ec",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/npm-source-validation-001/plan.json",
+      "sha256": "9fcef4f2721fc4663304b314e75cc5ec94b422998ca60eea589e1314f30949f3",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/odr-role-reuse-20261124-001/plan.json",
+      "sha256": "a6f2d7adc5e5b8d2cbb29657589829557aa70c246c9713874523ad2ebfe23b3f",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/output-format-validation-001/plan.json",
+      "sha256": "64e8e7085f05a76fc407b41d0d87b9c10e5c678a56daa713cdda2b110f7a55ce",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/package-runner-validation-001/plan.json",
+      "sha256": "2c275044ed1a6f06f9f36a6d5e630394a0d95a4498788fb8f18ee15af394bd95",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/package-source-validation-001/plan.json",
+      "sha256": "d3885810223aa9aae893a272bfcd9776bf9c2af6ca42ef6e9fca80582ec0dd56",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/package-workflow-cli-20261124-001/plan.json",
+      "sha256": "8e206fead7feddc2008ef29ab51c6890c340007ad949328bcc8f0e37a610ca43",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/package-workflow-final-20261124-001/plan.json",
+      "sha256": "23039d9c4c71f6dce9d8d18cd15543f0e1509c0915acd66ce80e10849d9dc9e5",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/package-workflow-status-20261124-001/plan.json",
+      "sha256": "d900db3d84f1fbb60bfaf6142603190cc5ce7e96497c3e749d53fe28878c25c4",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/pair-network-accounting-20261126-001/plan.json",
+      "sha256": "24c4ffc7b279ff698383f93e7c9feeed59884c96b2eeefd88cde64f23ddd6106",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/pair-usage-audit-20261127-003/plan.json",
+      "sha256": "1d184b177b58790a4f920b85fd54f9a11fb00615003593426ad25b8ee68ebebd",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/pair-usage-audit-20261127-004/plan.json",
+      "sha256": "bde908dcfa91c2702528cf0e73ff49d27f4a10e25c807acf363c5b3ee4f0c5b9",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/pair-usage-audit-20261127-005/plan.json",
+      "sha256": "5361415bab18e59b43e982e1135514467d5255a1476dcaa3fb2394dbf514819a",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/paired-evaluation-validation-001/plan.json",
+      "sha256": "f33ccfb2d57b7a3491e7779734def570c20924cbb75d75261fe8644656147173",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/paired-order-20261126-001/plan.json",
+      "sha256": "c44d55856eb05a3b8a89117d2d4f29fed0bb08c72c93a92c1385afa1caf975eb",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/partial-usage-audit-20261128-018/plan.json",
+      "sha256": "f2268ce87998257534ad70c258485d3cfc033612ea04f3c8e2b421f0ee15b52b",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/portable-review-error-20261129-022/plan.json",
+      "sha256": "4b81c4fd9d6f0b20b7abfd832ff752ee61accf00b512596cabdd7fabce6d7049",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/presentation-validation-001/plan.json",
+      "sha256": "35b987f08cdf5df7439416310343e851c5e6da739f3408ebad4528f695c7ed2d",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/presentation-validation-002/plan.json",
+      "sha256": "1b95ecc15856e7ec838f3434e95b4d1a7b6e7aabaad7440cd312b724d2e69ff4",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/profile-acquisition-command-20261130-042/plan.json",
+      "sha256": "3ab3ca367b508c8619c2d180e6aa88e7be34db157227c55c386bec0ea47b59ca",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/progressive-committee-20261126-001/plan.json",
+      "sha256": "02ed2e5ef02ebe2033b2a4cbabc42d75e5dcf83c210898845722e90bc60e93f6",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/progressive-missing-gaps-20261126-001/plan.json",
+      "sha256": "9a87b70da96da945b26fdeee8aba2e74a0aceaddc971ca94224ad423acf99c81",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/progressive-optin-20261126-001/plan.json",
+      "sha256": "cd3de797125a3a15d14878dd579ccdb4f15afbc9601bb08ebb21584d8f7150e5",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/protocol-dependencies-20261128-011/plan.json",
+      "sha256": "1e54d5e9c1181355b4bbfd450ba5977e06667c0f8d7e0fe1e4c72b2f571d8390",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/publisher-body-specialist-bounds-20261125-001/plan.json",
+      "sha256": "c0ef19a1d89be20a517d0be902ee8b9ed4b8a0383763015bc83c147ebd65501e",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/publisher-context-diagnostics-20261130-037/plan.json",
+      "sha256": "6d79b85a544d7bbbdf200c3aa6a0764a087647f6255e161a772a71595b49deaf",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/publisher-semantic-context-20261125-001/plan.json",
+      "sha256": "0b4bf08d4f971dd5da6d56589ddeba25583fc16e8150196aeaefd653849c7952",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/ragas-batching-trace-20261125-001/plan.json",
+      "sha256": "a5204e9190c64572b9174aec87cd3f21acd914ed6167cad7a02577800cb414eb",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/ragas-copy-binding-20261124-001/plan.json",
+      "sha256": "28aaa9e1b30233adcb409d5b66accadfee7468054e2cc76f3ea640bc8012ea2c",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/ragas-reuse-20261124-001/plan.json",
+      "sha256": "670ccb8ec648de17f8b90fb643e4ecf42c75a7da2c1bb23dcf3c09fc728a1ef2",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/ragas-saved-review-20261124-001/plan.json",
+      "sha256": "af386f47bc6b38b5afdda6c013bae93c6ed8ade1559ebcc517b797bbc13060c0",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/ragas-stage-separation-20261124-001/plan.json",
+      "sha256": "0f0a4584615ebf6a0b0ae63e6e018e08fcf5b87a3132ab257bf88eee24e9d23a",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/ragtruth-reference-harness-20261126-001/plan.json",
+      "sha256": "fdb517a3c18d680d1b8cd73e5380e84d576a4e3fab5a7699264b4e76280824a7",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/ragtruth-reference-harness-20261126-002/plan.json",
+      "sha256": "d697791e7dac8a93c88d0eb40c54b53749eabc433d285709043ef81e82e96708",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/ragtruth-reference-reproduction-20261126-001/plan.json",
+      "sha256": "76f6f784f6cba81c605c04d59bcacccede9b95f49ee8cf422fc47e4b4c34db72",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/registry-collector-validation-001/plan.json",
+      "sha256": "78b9b28ec1a3bdd26a02a1f82c4e6bad7dbfb4f7d2730de1d1d5f5c3e9874b98",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/registry-process-isolation-20261126-001/plan.json",
+      "sha256": "5b00b5eb8702715874faecad7aabe5ba5aecf3e73ffd7de994034b9ca9dc60ec",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/report-shared-url-policy-20261130-045/plan.json",
+      "sha256": "4f1eb303edacb139d6f8ad9e8bcaf8392bebcaa70f339d66768d9c292f836643",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/repository-observed-navigation-20261129-033/plan.json",
+      "sha256": "2bb78c0bd64700e5a6642479597805f1255eb3d6aaa125de974ef92ae04b9c47",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/review-recursion-20261129-021/plan.json",
+      "sha256": "3e41c8699617ba09bd5c5f8a9eeb5e84b5170dcbfd64825334dc1ca1d2f461a9",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/saved-review-validation-001/plan.json",
+      "sha256": "9ceceb4e0e85178e56b8acf7e8465b500931a42280a254e500f5263a86dc4dac",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/saved-run-audit-20261126-001/plan.json",
+      "sha256": "5a7d045bb492535665c265cbae612a6c04ef069ec1857ebfce1349918b7216b7",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/scoped-npm-support-20261126-001/plan.json",
+      "sha256": "aae443b1791ab9b1f5908d8ec4f6a24fc3651f7d3280b217d81fada7682f285d",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/scoped-npm-support-20261126-002/plan.json",
+      "sha256": "ace39a9e946af98945e47fb9dd95f44b2f120687112a17e458c31032470fa7b4",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/scorecard-validation-001/plan.json",
+      "sha256": "33edd5f0f637cb16b3baf54154002e43d41d28652f2f607b62c02536e655035a",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/scorecard-validation-002/plan.json",
+      "sha256": "ee72916c0ba181c648e6896afadfa6928856d0a82d04fcb19f78e9cd63d5124d",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/sealed-archive-replay-20261128-005/plan.json",
+      "sha256": "09264e33136a676a2ad508ea802cf87f294e085ab7c995ea0dc1207168f25b83",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/sealed-bootstrap-hints-20261129-030/plan.json",
+      "sha256": "b5161a6ae76a5002b3e658968e8a96d8b88d7d9cac71495e6ce56a983771739f",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/sealed-profile-bootstrap-20261130-041/plan.json",
+      "sha256": "dc2364031a5005801ab2beed870f84fb6ae2112ee53a3dde5f8e086027641400",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/sealed-warc-bootstrap-20261129-023/plan.json",
+      "sha256": "af93602abd1e2b442ab83b4d99b0e2074f03922d5f9e7bb37c42510eaaa0b078",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/sealed-warc-final-20261129-025/plan.json",
+      "sha256": "d08657af605dbd3aab55a42810c00175cf2500a73111621a7ecc81c858b9bc20",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/sealed-warc-review-export-20261129-024/plan.json",
+      "sha256": "1811354f9042749290eddc2353b67079f4428410b91443e6c6553915bad943fa",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/serial-audit-20261129-020/plan.json",
+      "sha256": "9759f75934558253c1fde1259618bede39cd1a15dd46fb8d9e115c94ff9eea31",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/single-headline-binding-20261128-014/plan.json",
+      "sha256": "1098366b985e8ba3058923e6f79e58ab82be6a6279139995c2b252bab2b3f9c0",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/source-child-timeout-policy-20261129-035/plan.json",
+      "sha256": "0082722c37a72e7207aabbf1074be1509bfee5071dd23ae917ae372fc6e3451f",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/source-disjoint-reference-20261126-001/plan.json",
+      "sha256": "088440ec59664b5d6d8a935bccf7a9c0a3eca1d77a144e46bc4297d0832b5442",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/source-hold-diagnostics-20261129-031/plan.json",
+      "sha256": "5eb0b0c26f7af60a4f8bbff384681348bcec344548ee220220f04c1c82e6c591",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/source-preflight-validation-001/plan.json",
+      "sha256": "abba4579c42bcf574a8921c738f19a95879d6d7146814d65be3b1731526aaf5f",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/source-process-diagnostics-20261129-034/plan.json",
+      "sha256": "b88afaaca71255bfb616ce4de869ddd8c52a385620a3f8beff35d5dd7a5ad7f7",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/source-snapshot-seal-20261128-006/plan.json",
+      "sha256": "5fde3433718ee8cd95c9697cea3ab5c118800d54a77421ba8460aa6865c70263",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/specialist-action-contract-20261128-008/plan.json",
+      "sha256": "d195689eda0e6fc5df33a644cacd89df8fc5fb6dd04f6467fc4144b6cf02dbbe",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/specialist-wire-regression-20261128-009/plan.json",
+      "sha256": "74b5ccb120032bc137217cf6ccc91eeba3bdbfe8790aa29185126e5b4d4a3b62",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/sponsor-report-readable-status-20261130-044/plan.json",
+      "sha256": "0f9b2825491fa98d66c994c5b0bc3adcf953b32569d93dc97e4ab32bfd037176",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/sponsor-research-report-20261130-043/plan.json",
+      "sha256": "bd1781bd72afda3e872019bc091139ffa5f7d64b144eff32ecb6f93a70a0c988",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/terminal-audit-hardening-20261128-019/plan.json",
+      "sha256": "ca7f1e05b53f2f5c17b4b805a0f8ca0897c957ee12cdc5d25ef4e25cd4f1e722",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/timeout-diagnostics-20261126-001/plan.json",
+      "sha256": "b1e2a33c6b70bf659f788efe815b31a32156cfa576c8ecae6fce160c2101c7a8",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/unicode-headline-binding-20261128-015/plan.json",
+      "sha256": "5aec359415ffb1b0e690ef8c34dc92440cb50e7543f5794dba77467bd4740870",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/unresolved-support-20261126-001/plan.json",
+      "sha256": "46c11ff55762fcf241ef24f53f0a4f03f0b480ce378d816253753a72a526f026",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/verified-evidence-pair-20261126-001/plan.json",
+      "sha256": "1f061e8cc131e5e1e7ed61660b66e93b622d7f4c9b050162b9a432b0b8117ff3",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/verified-evidence-pair-20261126-002/plan.json",
+      "sha256": "ec132bc97b94cbda5d67307c6d12a62768a73e418df27ada30978c7dd5b387a4",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/verified-evidence-pair-20261126-003/plan.json",
+      "sha256": "f2e49c66caaf8149829472d22701c563b992f3a32640a83e3a1aa2bc22acd7ac",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/whole-response-reference-20261126-001/plan.json",
+      "sha256": "459b1d6f3858609fe129c4e75a5186d3276f4fb81804d259b5d196f231fe9616",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/yc-profile-adapter-20261130-038/plan.json",
+      "sha256": "90e10e23f52d53594e405d8e5e6f0e7a9cfd4a7cdd27c908202d3ecfbc1fca52",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/yc-profile-policy-fingerprint-20261130-039/plan.json",
+      "sha256": "719f8399ab9bae273c283414e9485668160f590649e0e8c05c5a31edc4b9028f",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261121/yc-profile-policy-fingerprint-20261130-040/plan.json",
+      "sha256": "65a5a6b25ba23db5c093e4a9c49d6a82842953e2189d872a52044d43a84320f9",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261122/typed_cli_live_probe_001/plan.json",
+      "sha256": "d87b1d8b3e006305fd7211b788f2aaefd3deb3122a6e23da701ebc9bedf1ee3e",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261123/claude_read_diagnostic_001/plan.json",
+      "sha256": "708163bb18450097ea1b2534659f94c5eee7a55f341a1d44ee69a7adedcde58e",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261123/grounding_generation_probe_001/protocol.json",
+      "sha256": "a53d8599e4f64432c55af160a027e337540f09c2997ef7d3af585f3e28b80ab4",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261123/hatchet_package_live_001/plan.json",
+      "sha256": "b13252b3d1d22f6db6e5aa3925e0d47d7a47ba0fbf5b2b8acff0ce6d48f8ae76",
+      "matched_original_refs": [
+        "hatchet-2"
+      ]
+    },
+    {
+      "path": "results/scratch/workflow_20261123/lantern_registry_acquisition_001/plan.json",
+      "sha256": "274d45d53a4bc106155ca8d21284b81beed00f5bce725981b781ac2c642a3303",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261123/pypi_source_probe_001/plan.json",
+      "sha256": "01d75d175cfc8b4f5369f961599dd72228a96ea9d0894ae7af40e2bda1b1310c",
+      "matched_original_refs": [
+        "corefin",
+        "danswer",
+        "hatchet-2"
+      ]
+    },
+    {
+      "path": "results/scratch/workflow_20261123/richer_package_probe_001/plan.json",
+      "sha256": "f0568c4008903c3348114bd34a1c49fc1fc987f01349f266bf0b608c5e741b08",
+      "matched_original_refs": [
+        "lantern-2",
+        "million-js"
+      ]
+    },
+    {
+      "path": "results/scratch/workflow_20261124/clean_checkout_313d01f/results/candidates/workflow_readiness_20261121/plan.json",
+      "sha256": "b8a235573a4cdf3211f28c56f6226d9711a8014cb3b9abf94134480f5e12013a",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261124/clean_checkout_313d01f/results/scratch/workflow_20261121/clean-current-20261124-001/plan.json",
+      "sha256": "23039d9c4c71f6dce9d8d18cd15543f0e1509c0915acd66ce80e10849d9dc9e5",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261124/clean_checkout_aa0c593/results/candidates/workflow_readiness_20261121/plan.json",
+      "sha256": "b8a235573a4cdf3211f28c56f6226d9711a8014cb3b9abf94134480f5e12013a",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261124/clean_checkout_aa0c593/results/scratch/workflow_20261121/clean-checkout-aa0c593-001/plan.json",
+      "sha256": "64e8e7085f05a76fc407b41d0d87b9c10e5c678a56daa713cdda2b110f7a55ce",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261124/discovery_runtime_bounds_live_001/plan.json",
+      "sha256": "f211463c8c6c17ead689071a842fda67133563132418187fc17bde7251766c1a",
+      "matched_original_refs": [
+        "hatchet-2"
+      ]
+    },
+    {
+      "path": "results/scratch/workflow_20261124/full_discovery_workflow_live_001/plan.json",
+      "sha256": "42e9feab98bd7f8fb41f0c3487d00acc8fce7fe19a1c0f4cd6a31ce0552f6957",
+      "matched_original_refs": [
+        "hatchet-2"
+      ]
+    },
+    {
+      "path": "results/scratch/workflow_20261124/full_evidence_feedback_live_001/plan.json",
+      "sha256": "03a657604ec210b2b258a3911de8cd61404500be3529010833efbbac99081c0c",
+      "matched_original_refs": [
+        "hatchet-2"
+      ]
+    },
+    {
+      "path": "results/scratch/workflow_20261124/million_fixed_pair_001/plan.json",
+      "sha256": "94fa9c311b812038ae99b4914a5317794ea40b636d1aa3c46686fbe157695f07",
+      "matched_original_refs": [
+        "million-js"
+      ]
+    },
+    {
+      "path": "results/scratch/workflow_20261124/package_workflow_captured_outputs_001/analysis/plan.json",
+      "sha256": "63cb983c2d159fae339c3743dc92809b499a5a036d6770daf21a083a9af5fd98",
+      "matched_original_refs": [
+        "hatchet-2"
+      ]
+    },
+    {
+      "path": "results/scratch/workflow_20261124/package_workflow_captured_outputs_001/config_snapshot.json",
+      "sha256": "98409d597305427c6c1ebc96a85fc2a3121baa8d756bd488bd450e8ce9f9621b",
+      "matched_original_refs": [
+        "hatchet-2"
+      ]
+    },
+    {
+      "path": "results/scratch/workflow_20261124/package_workflow_captured_outputs_002/analysis/plan.json",
+      "sha256": "da49825e1fb99d7e895550c91f721ea1e9f02b92424133d4174497b09e0135ab",
+      "matched_original_refs": [
+        "hatchet-2"
+      ]
+    },
+    {
+      "path": "results/scratch/workflow_20261124/package_workflow_captured_outputs_002/config_snapshot.json",
+      "sha256": "d77f66631d7d52a80347f5415f784ce12f2ed289273d127baf81f8a2bcafe72b",
+      "matched_original_refs": [
+        "hatchet-2"
+      ]
+    },
+    {
+      "path": "results/scratch/workflow_20261125/full_discovery_workflow_regression_live_001/plan.json",
+      "sha256": "3d493b2ff18f71970451484a6f0ed9961ead81a42dec28b38d872ddd27eb758e",
+      "matched_original_refs": [
+        "hatchet-2"
+      ]
+    },
+    {
+      "path": "results/scratch/workflow_20261125/guarded_command_live_adagy_001/config_snapshot.json",
+      "sha256": "e3ecb6c687b48aebbeb10f07739f9a5398fd83166b5ae0ecc5e546d091ebc22b",
+      "matched_original_refs": [
+        "adagy-robotics"
+      ]
+    },
+    {
+      "path": "results/scratch/workflow_20261125/guarded_command_live_adagy_001/plan.json",
+      "sha256": "5fa3e2f29614e0f7701065d9f719b7ef91f384bdf1cca357b24f1658316c8cd6",
+      "matched_original_refs": [
+        "adagy-robotics"
+      ]
+    },
+    {
+      "path": "results/scratch/workflow_20261126/clean_export_001/snapshot/results/candidates/workflow_readiness_20261121/plan.json",
+      "sha256": "b8a235573a4cdf3211f28c56f6226d9711a8014cb3b9abf94134480f5e12013a",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261126/clean_export_001/snapshot/results/scratch/workflow_20261121/clean-export-20261126-001/plan.json",
+      "sha256": "459b1d6f3858609fe129c4e75a5186d3276f4fb81804d259b5d196f231fe9616",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261126/external_nli_expansion_dry_complete_001/plan.json",
+      "sha256": "b687c9e61dbf9a02c307c8d2aa8dd6ff2501febc21be46dfd32481bce565547e",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261126/external_nli_expansion_dry_stopped_001/plan.json",
+      "sha256": "51653706b6312672657c8ace6a13833c44c3c06ed0c095b6760aa275e1f3e4fe",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261126/external_nli_expansion_live_001/plan.json",
+      "sha256": "782c13cb32432e3cf03a816f08dab416ad8c324ae84f0db3a572e5175f6f5479",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261126/followup_reference_live_001/plan.json",
+      "sha256": "d3889f2c124b429818cd1116e5367dc941d2056d048036ff3d9868dfe8cc6fba",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261126/guarded_command_live_aether_001/config_snapshot.json",
+      "sha256": "8f9989182bb95a42a6ca77345552b284a8d191c18ab4963c6ec62e95b22c4bd8",
+      "matched_original_refs": [
+        "aether-energy"
+      ]
+    },
+    {
+      "path": "results/scratch/workflow_20261126/guarded_command_live_aether_001/plan.json",
+      "sha256": "bb8355a2bf251994dc744b9d5ab305b4549130ad4e567536a81acb29f6a19240",
+      "matched_original_refs": [
+        "aether-energy"
+      ]
+    },
+    {
+      "path": "results/scratch/workflow_20261126/guarded_package_discovery_live_001/config_snapshot.json",
+      "sha256": "f0a968c85f3a31fbb2bf48653fbff11506c5747469af9fa19b5ee326aa5b3fad",
+      "matched_original_refs": [
+        "hatchet-2"
+      ]
+    },
+    {
+      "path": "results/scratch/workflow_20261126/guarded_package_discovery_live_001/plan.json",
+      "sha256": "360050cfee6efe91ea5c0368ed52fc32ac885af475082d2cca1688014baea0db",
+      "matched_original_refs": [
+        "hatchet-2"
+      ]
+    },
+    {
+      "path": "results/scratch/workflow_20261126/posthoc_argument_support_live_001/plan.json",
+      "sha256": "334aaf1b707a8f909f2564eccdaa48d48382359d2cf9f1d95e7c42df9424095b",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261126/ragtruth_reference_live_001/plan.json",
+      "sha256": "5fc2ce1d92ab219cb2d51ca1d5b4aa42ea1742d8c52392361cf481b1e946bfa8",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261126/verified_pair_capture_replay_001/analysis/plan.json",
+      "sha256": "2b8f1327d2c68c405d68d3e2b03e4023cc141709c700fec3d1af139211e2c10f",
+      "matched_original_refs": [
+        "hatchet-2"
+      ]
+    },
+    {
+      "path": "results/scratch/workflow_20261126/verified_publisher_pair_live_001/plan.json",
+      "sha256": "b3fa93275c37b69288d5c596fc6b50cf43b2028ba6cff3457500d81df58367f4",
+      "matched_original_refs": [
+        "hatchet-2"
+      ]
+    },
+    {
+      "path": "results/scratch/workflow_20261126/whole_response_reference_live_001/plan.json",
+      "sha256": "431196653a24828932756e039c7112d2f4c84441c49dc3e3cdc48b06cca468f4",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261128/archive_deadline_claude_review_001/protocol.json",
+      "sha256": "88e929c5ebda376af63f94c3e1e1a19eb0393b45aef2d9256d50599692478048",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261128/budgeted_archive_probe_001/protocol.json",
+      "sha256": "7ad94fb71e4f8bbdc6317a46dff36676e3e74248d5bc7bb3bc3061bac507733e",
+      "matched_original_refs": [
+        "aidy",
+        "airfront"
+      ]
+    },
+    {
+      "path": "results/scratch/workflow_20261128/claude_checkpoint_draft_001/protocol.json",
+      "sha256": "224d0929da7b6c4891f98bf84267cbaa19ec75bc5a63c3d19fc03b6eace931c1",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261128/claude_readiness_001/protocol.json",
+      "sha256": "964c3ac1c6c28386bc1cb4c9b9fe6c6d99bb5fdd8aeed5ccff7f81132f3a699d",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261128/claude_stream_parser_implementation_001/protocol.json",
+      "sha256": "fa9067ac3dc8a49fd8d34230a926f6b92a4c281e3c907be1e9fbb10f212c3b50",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261128/claude_structured_diagnostic_001/protocol.json",
+      "sha256": "bcaea4bdac808f76e08719e447c778010396964ee73792e76acca3cebc8154e8",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261128/cloud_archive_download_001/bundle/protocol.json",
+      "sha256": "51ff6795c978c390e0cd993bbfb4e9452a84623846332b33c06cabe9721a7be3",
+      "matched_original_refs": [
+        "agenthub"
+      ]
+    },
+    {
+      "path": "results/scratch/workflow_20261128/cloud_archive_download_002/bundle/protocol.json",
+      "sha256": "6f45d5c93d178072b3e5c4f8237a659f52b1ef3e637257a89a1bc5d1fdbcc0f5",
+      "matched_original_refs": [
+        "danswer"
+      ]
+    },
+    {
+      "path": "results/scratch/workflow_20261128/danswer_adoption_discovery_001/protocol.json",
+      "sha256": "a2e3d92a7ecd61fc3db65008b53e4ff12d95cde75b885b3a15dc14a6a623fa28",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261128/danswer_archive_001/protocol.json",
+      "sha256": "523182feeedaa066f22ea4f7da6d6ab13d1905e6eea9fcc933bce0b2a8647387",
+      "matched_original_refs": [
+        "danswer"
+      ]
+    },
+    {
+      "path": "results/scratch/workflow_20261128/danswer_competition_saved_001/protocol.json",
+      "sha256": "af58d08e36c09b0278bfafdf6133554ea9d0eafe6b3425e190a1552b7cf7cf9e",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261128/danswer_equal_allowance_real_001/pair/plan.json",
+      "sha256": "62e9c649a41b7f59ca5275dc2f16051b19a68a4d61bb46adcb7276639be42843",
+      "matched_original_refs": [
+        "danswer"
+      ]
+    },
+    {
+      "path": "results/scratch/workflow_20261128/danswer_equal_allowance_real_001/protocol.json",
+      "sha256": "421c1b23e26843ebb0bc549d03d1ab8eabfbe8c1c90ce62e4f361a4c0ea5fa3c",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261128/danswer_lead_verify_001/protocol.json",
+      "sha256": "663f662b3bd8bf04bc6886d8844d4f1bd6cb57fa79b5c17522ecc1cbc2f6c446",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261128/danswer_linked_docs_001/protocol.json",
+      "sha256": "c47566012065f3fddf49fe17c8d96d17ebddfc4ab8be3e966553636935951f76",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261128/danswer_specialist_replay_001/protocol.json",
+      "sha256": "6dd9a2651d89e116e05333070d1c4e56ba6e7369f643eac4dff9e4a43a11782f",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261128/danswer_warc_lead_001/protocol.json",
+      "sha256": "8cf1243f51b57038c101b02293ffff94e75570fbc1369b8c89347ba7188d5189",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261128/danswer_warc_screen_001/protocol.json",
+      "sha256": "e5c45d2b11b41832a759292b10b8d4db2fb3fc62b3c7f1ff9bd689c9770aba08",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261128/dns_diagnostic_001/protocol.json",
+      "sha256": "ba2ab22f5914dc9a64931c2ea1783c581524c3388c2a4efdf05daecf18c7419b",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261128/nested_schema_constant_001/protocol.json",
+      "sha256": "731de53a02da9757142aecf0873eb0e982f0870bc71fe934a27bdf54fac0944f",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261128/public_action_review_001/protocol.json",
+      "sha256": "c0e92904b003f67d318472b8ce29c87542e10abac531eb2dacc37cf7fa20d924",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261128/public_specialist_wiring_proposal_001/protocol.json",
+      "sha256": "a293f59f5fae674ae51c80a7328beac0ffaefb6833c0c9d76143b7508ee64433",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261128/sealed_real_archive_replay_001/protocol.json",
+      "sha256": "60932d1ced2f405ebe1578aefcaa9b736bcf6e601c5505f6f550b2a2d417ca6e",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261128/tls_diagnostic_001/protocol.json",
+      "sha256": "4fce817a8a1f911e51f1296880bb8a65c81ce607459dceb80770f7ee0c60dfce",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261129/claude_bootstrap_hints_001/protocol.json",
+      "sha256": "214b1189b552c6995f446602b995cab9d8ce265f5da21f684db42084e7f2e600",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261129/claude_deferred_source_recorder_001/protocol.json",
+      "sha256": "f9fc4b3b8b40af8fc561a9e870e74a70ff712ac363fe332b490a4154866d405d",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261129/claude_linked_repository_001/protocol.json",
+      "sha256": "a084ee34048936baec2ad919c5d6d0d898f27ffc7de67614650ef634a8c1d69b",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261129/commoncrawl_transport_live_001/protocol.json",
+      "sha256": "70c2356331763ef7bd767910ecadcc35b4a3276a847f50c1907c8351f601b83c",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261129/danswer_bootstrap_live_001/config.json",
+      "sha256": "80ef2a767e0addbc72e16f05e8f8aa73ff72c4a462b68f0b3910e4f5fa283b4b",
+      "matched_original_refs": [
+        "danswer"
+      ]
+    },
+    {
+      "path": "results/scratch/workflow_20261129/danswer_bootstrap_live_001/run/config_snapshot.json",
+      "sha256": "bb6a1680d91de2148436a22ca82a60f0745cef02b5c24ae2950ae2730945883d",
+      "matched_original_refs": [
+        "danswer"
+      ]
+    },
+    {
+      "path": "results/scratch/workflow_20261129/danswer_bootstrap_live_001/run/plan.json",
+      "sha256": "9be2871df01d17d96d008ed794ad033239bc6db1c72f2c24689daea0fe8938d1",
+      "matched_original_refs": [
+        "danswer"
+      ]
+    },
+    {
+      "path": "results/scratch/workflow_20261129/danswer_bootstrap_offline_001/run/plan.json",
+      "sha256": "4082674fcdf4538ca24043477c0b710ea1a65655efb841454ca9648086ed48ee",
+      "matched_original_refs": [
+        "danswer"
+      ]
+    },
+    {
+      "path": "results/scratch/workflow_20261129/danswer_linked_repository_replay_001/config.json",
+      "sha256": "dda02ed5bc96f0db9c1d09cba36b889d04561af0c0efd56e0153d43df794e3a4",
+      "matched_original_refs": [
+        "danswer"
+      ]
+    },
+    {
+      "path": "results/scratch/workflow_20261129/danswer_linked_repository_replay_001/protocol.json",
+      "sha256": "9413edc4976cba9638e9b941db01bf50d06e8f304cfbeee6b37bd461a7f5567c",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261129/danswer_linked_repository_replay_001/run/plan.json",
+      "sha256": "cdd2477140577ab777a207a864f05ffdd325785c96f0f7b84811929e3fd54b35",
+      "matched_original_refs": [
+        "danswer"
+      ]
+    },
+    {
+      "path": "results/scratch/workflow_20261129/danswer_observed_repository_lead_live_001/config.json",
+      "sha256": "f7e7847be1eee430b8e5dad64ecdc14a587117b601840bfcfdd4fdd0eb3e8ce6",
+      "matched_original_refs": [
+        "danswer"
+      ]
+    },
+    {
+      "path": "results/scratch/workflow_20261129/danswer_observed_repository_lead_live_001/protocol.json",
+      "sha256": "d3761f418c343d40773f50e2618ecf0b162331f10d474446bd91827097dae91c",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261129/danswer_prior_untried_publishers_001/protocol.json",
+      "sha256": "12159a402d03777e42a4cbab10cbc34a59bbafb5f75019915fa2d975e7274c5a",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261129/danswer_remaining_publishers_001/protocol.json",
+      "sha256": "58072ffa78bc75d43c6531ec3486c83d651cf64fa5f33b3bdf8538c50e641937",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261129/danswer_two_source_analysis_live_001/config.json",
+      "sha256": "f7e7847be1eee430b8e5dad64ecdc14a587117b601840bfcfdd4fdd0eb3e8ce6",
+      "matched_original_refs": [
+        "danswer"
+      ]
+    },
+    {
+      "path": "results/scratch/workflow_20261129/danswer_two_source_analysis_live_001/protocol.json",
+      "sha256": "84a50fb31908bf63cd3872b27b1a0f2b9feea8f181c83fdf8b18440454500ecc",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261129/danswer_x_source_001/protocol.json",
+      "sha256": "8699a42c1bdc98298af7b6af0d037c346d4a48c76c3a4f54e2bc2114ba6513aa",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261129/declared_identity_homepages_001/protocol.json",
+      "sha256": "4e4c4cc052a050e28fe554edd1b721556da3fdf7658784f140797659e354fd66",
+      "matched_original_refs": [
+        "aedilic",
+        "aether-energy"
+      ]
+    },
+    {
+      "path": "results/scratch/workflow_20261130/alai_profile_adapter_replay_001/protocol.json",
+      "sha256": "70c4553b91f1837ac9da66761ad9b5aaf8ade5ca49e5aa7a3fbca2f24d065416",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261130/amber_full_profile_workflow_live_001/config.json",
+      "sha256": "ef5329a5a4464c99587032d081fd1734e5af00a19fbd1609ab7d4eef37c87b33",
+      "matched_original_refs": [
+        "amber-ai"
+      ]
+    },
+    {
+      "path": "results/scratch/workflow_20261130/amber_full_profile_workflow_live_001/protocol.json",
+      "sha256": "1ff09e7e49a6fc2d53e801cc5c8ca0a480d21a344d7f1d7589dcfbb13308b286",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261130/amber_full_profile_workflow_live_001/run/plan.json",
+      "sha256": "cfc87abc30869befa10329fc9af1f0a29ebed5cc797fbc92b0365be55c8df37b",
+      "matched_original_refs": [
+        "amber-ai"
+      ]
+    },
+    {
+      "path": "results/scratch/workflow_20261130/amber_profile_lead_live_001/config.json",
+      "sha256": "5292dc3395a7b040b23abfb423c667c913ce81aa7786a02e521bd81075cde2dd",
+      "matched_original_refs": [
+        "amber-ai"
+      ]
+    },
+    {
+      "path": "results/scratch/workflow_20261130/amber_profile_lead_live_001/protocol.json",
+      "sha256": "24b54bbcfcae84ea531f0e135ef345e7716b7dcf685cbce5415946fbdd4f1d11",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261130/amber_sealed_profile_command_replay_001/config.json",
+      "sha256": "be6669996467f067525478c69fa4f83dc8fd89dbbee9a5fafd08604b6036bcf1",
+      "matched_original_refs": [
+        "amber-ai"
+      ]
+    },
+    {
+      "path": "results/scratch/workflow_20261130/amber_sealed_profile_command_replay_001/protocol.json",
+      "sha256": "6d6d19efde7562395c95ccf387a7366c06af10adb203394f70a766cc9c1f0253",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261130/amber_sealed_profile_command_replay_001/run/config_snapshot.json",
+      "sha256": "f66d6de28d2a765cb283550f069493689334d0127b04c0f8327709c307cdfd26",
+      "matched_original_refs": [
+        "amber-ai"
+      ]
+    },
+    {
+      "path": "results/scratch/workflow_20261130/amber_sealed_profile_command_replay_001/run/plan.json",
+      "sha256": "7511c043393941d88379eacc94fbed4d7b075259034dc81edb6e86366ff17d02",
+      "matched_original_refs": [
+        "amber-ai"
+      ]
+    },
+    {
+      "path": "results/scratch/workflow_20261130/amber_traction_followup_live_001/config.json",
+      "sha256": "323ba4b98033a2326cba49de03cccc1c0ab767cd4887246efd8bb2fdafeeccde",
+      "matched_original_refs": [
+        "amber-ai"
+      ]
+    },
+    {
+      "path": "results/scratch/workflow_20261130/amber_traction_followup_live_001/protocol.json",
+      "sha256": "8e5441b26d83780be0c7566494212c394027142eebab5b655a3a8ce20ea9ce49",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261130/amber_traction_followup_live_002/config.json",
+      "sha256": "323ba4b98033a2326cba49de03cccc1c0ab767cd4887246efd8bb2fdafeeccde",
+      "matched_original_refs": [
+        "amber-ai"
+      ]
+    },
+    {
+      "path": "results/scratch/workflow_20261130/amber_traction_followup_live_002/protocol.json",
+      "sha256": "04b8ff72c046ddb1417db5063564a25a93632be6096b5fb95ec0d574e9e22a0e",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261130/claude_cancellable_executor_001/config.json",
+      "sha256": "44cc691c1c50fc090323d597c53a651777fa0c681eead13d4efe7e8be0284a7e",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261130/claude_context_diagnostics_001/protocol.json",
+      "sha256": "a9b5ffb56047d5b031a3c5e641435a654285e4673beb80625ae1475fb3e8979f",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261130/claude_historical_identity_parser_001/config.json",
+      "sha256": "44cc691c1c50fc090323d597c53a651777fa0c681eead13d4efe7e8be0284a7e",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261130/claude_job_registry_001/config.json",
+      "sha256": "44cc691c1c50fc090323d597c53a651777fa0c681eead13d4efe7e8be0284a7e",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261130/claude_mcp_adapter_001/config.json",
+      "sha256": "44cc691c1c50fc090323d597c53a651777fa0c681eead13d4efe7e8be0284a7e",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261130/claude_profile_bootstrap_config_001/config.json",
+      "sha256": "2ad925d4d7a6a080edaa2922cc124cf3d9d84343993ad288eed1bd768e7cef06",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261130/claude_profile_bootstrap_config_001/protocol.json",
+      "sha256": "004b495a3f2c4d294646a43fc4cfcbfac76ea46a9098d660be6dc6558783e26a",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261130/claude_profile_parser_001/protocol.json",
+      "sha256": "e2bbd29be59dbedd69bd45388290d7b64fb3092693031dec5077e60deabca26a",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261130/claude_profile_response_recorder_001/config.json",
+      "sha256": "acbefd73d2fa87b45c10334da4c8efcb768353087dce1c6de38627e1da19b43a",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261130/claude_profile_response_recorder_001/protocol.json",
+      "sha256": "26c029737cc71987c248f2558ddf996c44b0bf99709711eaf1629f34788b569c",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261130/claude_profile_response_recorder_refinement_001/config.json",
+      "sha256": "acbefd73d2fa87b45c10334da4c8efcb768353087dce1c6de38627e1da19b43a",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261130/claude_profile_response_recorder_refinement_001/protocol.json",
+      "sha256": "bcb1f239971a71c2fbb86b33403d2536e92462c87ee285c3cd3e5b593b723709",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261130/claude_research_report_renderer_001/config.json",
+      "sha256": "44cc691c1c50fc090323d597c53a651777fa0c681eead13d4efe7e8be0284a7e",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261130/claude_research_report_renderer_001/protocol.json",
+      "sha256": "edd729cc630ffcfaa5ebbf33bf07c7380577c7e835289454f9cd34b89d34770f",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261130/claude_review_metrics_001/config.json",
+      "sha256": "44cc691c1c50fc090323d597c53a651777fa0c681eead13d4efe7e8be0284a7e",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261130/new_identity_homepages_001/protocol.json",
+      "sha256": "988c52f45d05055d2874c23c6a5e5a68f95ad7cda008a942fd927a9d7944f65b",
+      "matched_original_refs": [
+        "alacrity",
+        "alai"
+      ]
+    },
+    {
+      "path": "results/scratch/workflow_20261130/new_yc_profile_cases_001/protocol.json",
+      "sha256": "fb0cac1ec7221574fc748a1923243dfec2f2b6d3da3bbf5e66ce110ea0a06c43",
+      "matched_original_refs": [
+        "amber-ai",
+        "anaphero"
+      ]
+    },
+    {
+      "path": "results/scratch/workflow_20261130/original_yc_profiles_001/protocol.json",
+      "sha256": "5956a1747b0acff674187e8f1713ce2c2bdea0d0e3998f40d0eda097ac984a39",
+      "matched_original_refs": [
+        "alacrity",
+        "alai"
+      ]
+    },
+    {
+      "path": "results/scratch/workflow_20261130/profile_acquisition_saved_bytes_001/config.json",
+      "sha256": "149ec8f1d982d7ef221fbc891ddeb43a52e7fc1b6ef6918d399fc7941298b7ab",
+      "matched_original_refs": [
+        "amber-ai"
+      ]
+    },
+    {
+      "path": "results/scratch/workflow_20261130/profile_acquisition_saved_bytes_001/protocol.json",
+      "sha256": "9eca11904d89494bd32e39c84e6ecd7bb6ad6e9e91edae4bff3e5d779bef4bf1",
+      "matched_original_refs": []
+    },
+    {
+      "path": "results/scratch/workflow_20261130/source_recorder_child_001/protocol.json",
+      "sha256": "9a123fe66bfb42884c280729d52e70a8db6f1a59be30b0f51c368dd1d86f914b",
+      "matched_original_refs": []
+    }
+  ],
+  "excluded_refs": [
+    "adagy-robotics",
+    "aedilic",
+    "aether-energy",
+    "agenthub",
+    "agentic-labs-2",
+    "aidy",
+    "airfront",
+    "alacrity",
+    "alai",
+    "amber-ai",
+    "anaphero",
+    "corefin",
+    "danswer",
+    "hatchet-2",
+    "lantern-2",
+    "million-js",
+    "zep-ai"
+  ],
+  "candidate_audit": [
+    {
+      "company_ref": "resonance",
+      "reason": "NO_MATCH_IN_CHECKED_RECORDS",
+      "input_hits": []
+    },
+    {
+      "company_ref": "attunement",
+      "reason": "NO_MATCH_IN_CHECKED_RECORDS",
+      "input_hits": []
+    }
+  ],
+  "input_paths_checked": 184,
+  "errors": []
+}

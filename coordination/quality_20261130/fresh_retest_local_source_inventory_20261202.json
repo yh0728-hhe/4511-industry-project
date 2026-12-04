@@ -1,0 +1,231 @@
+{
+  "status": "BOUNDED_LOCAL_METADATA_INVENTORY",
+  "case_manifest_sha256": "7720864e10846b223af1511feacdd0916521ac3477ab8f7c5877ca7e047cbf1c",
+  "metadata_files_checked": 3204,
+  "over_1MB_skipped": 7,
+  "metadata_matches": [
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261126/clean_export_001/snapshot/data/metadata/survival_no_funding_20261107/company_identity_anchors.json",
+      "sha256": "6ef818b3c59582862a5f140c6b708c0cfbe7bd2e5498765f329b92547ba98a30",
+      "matched_cases": [
+        "marr-labs"
+      ]
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261126/clean_export_001/snapshot/data/metadata/survival_no_funding_20261107/dated_activity_leads.json",
+      "sha256": "ae644222042cbfe3ae996851967e803c5a01f2576568cc1727e44c86b7b5d32e",
+      "matched_cases": [
+        "marr-labs"
+      ]
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261126/clean_export_001/snapshot/data/metadata/survival_no_funding_20261107/public_observations.json",
+      "sha256": "8233998a4ca80d9adbbc3b0a5f97bdd6dba162765825b0a7c125b4c1d8760d68",
+      "matched_cases": [
+        "marr-labs"
+      ]
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261126/clean_export_001/snapshot/data/metadata/survival_no_funding_20261107/yc_activity_parsed_inputs.json",
+      "sha256": "d5ec9dcf36e895a12c307b33416ca251cd2903556cf5a47fa6d723c27a630605",
+      "matched_cases": [
+        "marr-labs"
+      ]
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261126/clean_export_001/snapshot/data/metadata/systematic_y_20261110/batch-2-reviewed.json",
+      "sha256": "529430dd205e07e1b483c0f7eaf8f6f672e7afd66a58f00f765ed7036b5d2c3d",
+      "matched_cases": [
+        "marr-labs"
+      ]
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261126/clean_export_001/snapshot/data/metadata/systematic_y_20261110/issuer_batch_reviews.json",
+      "sha256": "10c374f9d04ce05bb558e47966a0a8040bc877c569d96c3e613a03db935817f5",
+      "matched_cases": [
+        "marr-labs"
+      ]
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261126/clean_export_001/snapshot/data/metadata/systematic_y_20261110/issuer_source_inventory.json",
+      "sha256": "e175ad6d233ef3b5f864ab545d9092e65c97e4c65e16ab98f1c113ac07722841",
+      "matched_cases": [
+        "marr-labs"
+      ]
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261126/clean_export_001/snapshot/data/metadata/y_company_pages_20261113/company_page_checks.json",
+      "sha256": "a7e9c185040964b7c8e9fe16e4b47c703501798adfc218b55610bf2be013f7cc",
+      "matched_cases": [
+        "marr-labs"
+      ]
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261126/clean_export_001/snapshot/data/metadata/y_recovery_20261107/absence_domain_candidates.json",
+      "sha256": "ca75e6039e617c5d5f1659955cc0df1622b8980d417c732b74085aed98816c77",
+      "matched_cases": [
+        "marr-labs"
+      ]
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261124/clean_checkout_aa0c593/data/metadata/survival_no_funding_20261107/company_identity_anchors.json",
+      "sha256": "6ef818b3c59582862a5f140c6b708c0cfbe7bd2e5498765f329b92547ba98a30",
+      "matched_cases": [
+        "marr-labs"
+      ]
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261124/clean_checkout_aa0c593/data/metadata/survival_no_funding_20261107/dated_activity_leads.json",
+      "sha256": "ae644222042cbfe3ae996851967e803c5a01f2576568cc1727e44c86b7b5d32e",
+      "matched_cases": [
+        "marr-labs"
+      ]
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261124/clean_checkout_aa0c593/data/metadata/survival_no_funding_20261107/public_observations.json",
+      "sha256": "8233998a4ca80d9adbbc3b0a5f97bdd6dba162765825b0a7c125b4c1d8760d68",
+      "matched_cases": [
+        "marr-labs"
+      ]
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261124/clean_checkout_aa0c593/data/metadata/survival_no_funding_20261107/yc_activity_parsed_inputs.json",
+      "sha256": "d5ec9dcf36e895a12c307b33416ca251cd2903556cf5a47fa6d723c27a630605",
+      "matched_cases": [
+        "marr-labs"
+      ]
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261124/clean_checkout_aa0c593/data/metadata/systematic_y_20261110/batch-2-reviewed.json",
+      "sha256": "529430dd205e07e1b483c0f7eaf8f6f672e7afd66a58f00f765ed7036b5d2c3d",
+      "matched_cases": [
+        "marr-labs"
+      ]
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261124/clean_checkout_aa0c593/data/metadata/systematic_y_20261110/issuer_batch_reviews.json",
+      "sha256": "10c374f9d04ce05bb558e47966a0a8040bc877c569d96c3e613a03db935817f5",
+      "matched_cases": [
+        "marr-labs"
+      ]
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261124/clean_checkout_aa0c593/data/metadata/systematic_y_20261110/issuer_source_inventory.json",
+      "sha256": "e175ad6d233ef3b5f864ab545d9092e65c97e4c65e16ab98f1c113ac07722841",
+      "matched_cases": [
+        "marr-labs"
+      ]
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261124/clean_checkout_aa0c593/data/metadata/y_company_pages_20261113/company_page_checks.json",
+      "sha256": "a7e9c185040964b7c8e9fe16e4b47c703501798adfc218b55610bf2be013f7cc",
+      "matched_cases": [
+        "marr-labs"
+      ]
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261124/clean_checkout_aa0c593/data/metadata/y_recovery_20261107/absence_domain_candidates.json",
+      "sha256": "ca75e6039e617c5d5f1659955cc0df1622b8980d417c732b74085aed98816c77",
+      "matched_cases": [
+        "marr-labs"
+      ]
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261124/clean_checkout_313d01f/data/metadata/survival_no_funding_20261107/company_identity_anchors.json",
+      "sha256": "6ef818b3c59582862a5f140c6b708c0cfbe7bd2e5498765f329b92547ba98a30",
+      "matched_cases": [
+        "marr-labs"
+      ]
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261124/clean_checkout_313d01f/data/metadata/survival_no_funding_20261107/dated_activity_leads.json",
+      "sha256": "ae644222042cbfe3ae996851967e803c5a01f2576568cc1727e44c86b7b5d32e",
+      "matched_cases": [
+        "marr-labs"
+      ]
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261124/clean_checkout_313d01f/data/metadata/survival_no_funding_20261107/public_observations.json",
+      "sha256": "8233998a4ca80d9adbbc3b0a5f97bdd6dba162765825b0a7c125b4c1d8760d68",
+      "matched_cases": [
+        "marr-labs"
+      ]
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261124/clean_checkout_313d01f/data/metadata/survival_no_funding_20261107/yc_activity_parsed_inputs.json",
+      "sha256": "d5ec9dcf36e895a12c307b33416ca251cd2903556cf5a47fa6d723c27a630605",
+      "matched_cases": [
+        "marr-labs"
+      ]
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261124/clean_checkout_313d01f/data/metadata/systematic_y_20261110/batch-2-reviewed.json",
+      "sha256": "529430dd205e07e1b483c0f7eaf8f6f672e7afd66a58f00f765ed7036b5d2c3d",
+      "matched_cases": [
+        "marr-labs"
+      ]
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261124/clean_checkout_313d01f/data/metadata/systematic_y_20261110/issuer_batch_reviews.json",
+      "sha256": "10c374f9d04ce05bb558e47966a0a8040bc877c569d96c3e613a03db935817f5",
+      "matched_cases": [
+        "marr-labs"
+      ]
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261124/clean_checkout_313d01f/data/metadata/systematic_y_20261110/issuer_source_inventory.json",
+      "sha256": "e175ad6d233ef3b5f864ab545d9092e65c97e4c65e16ab98f1c113ac07722841",
+      "matched_cases": [
+        "marr-labs"
+      ]
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261124/clean_checkout_313d01f/data/metadata/y_company_pages_20261113/company_page_checks.json",
+      "sha256": "a7e9c185040964b7c8e9fe16e4b47c703501798adfc218b55610bf2be013f7cc",
+      "matched_cases": [
+        "marr-labs"
+      ]
+    },
+    {
+      "root": "legacy-cache",
+      "path": "results/scratch/workflow_20261124/clean_checkout_313d01f/data/metadata/y_recovery_20261107/absence_domain_candidates.json",
+      "sha256": "ca75e6039e617c5d5f1659955cc0df1622b8980d417c732b74085aed98816c77",
+      "matched_cases": [
+        "marr-labs"
+      ]
+    }
+  ],
+  "parse_errors": [],
+  "source_body_or_proof_validated": false,
+  "archive_absence_proven": false,
+  "source_availability": "UNKNOWN",
+  "new_HTTP": 0,
+  "new_model_calls": 0,
+  "limitations": "No named cache files found earlier; URL metadata scan excludes body/text/prompt fields and large files. No claim of exhaustive archive absence or corpus recall."
+}

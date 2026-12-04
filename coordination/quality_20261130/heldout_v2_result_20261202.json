@@ -1,0 +1,374 @@
+{
+  "protocol_id": "QUALITY-AUTOMATED-REVIEW-20261202-002",
+  "candidate_sha256": "2e9e96588cd64c894409c4133da732c74425c37d826f8359b16dd4456568c46f",
+  "cases": {
+    "resonance": {
+      "phases": {
+        "reference": {
+          "receipt": {
+            "case": "resonance",
+            "phase": "reference",
+            "candidate_sha256": "2e9e96588cd64c894409c4133da732c74425c37d826f8359b16dd4456568c46f",
+            "protocol_sha256": "ea30f678591d9699fa1a3eb9095aba385de720d4d2e558981f801e766d701e01",
+            "reference_answers_in_report_inputs": false,
+            "source_http": 0,
+            "Y_changed": false,
+            "training": false,
+            "human_truth_verified": false,
+            "quality_gate_passed": false,
+            "requested_model": "claude-sonnet-5",
+            "source_count": 1,
+            "retries": false,
+            "status": "AI_REFERENCE_CROSSCHECKED",
+            "answerability_counts": {
+              "ANSWERABLE": 2,
+              "PARTIAL": 0,
+              "UNANSWERABLE": 3
+            },
+            "audit_verdict_counts": {
+              "ACCEPT": 5,
+              "REJECT": 0,
+              "UNRESOLVED": 0
+            },
+            "actual_outer_cli": 2,
+            "ledger_end_status": "COMPLETED",
+            "charged_usage": {
+              "total_cli": 6,
+              "by_kind": {
+                "pair": 0,
+                "evaluator": 6,
+                "retrieval": 0
+              },
+              "http": 7,
+              "unfinished": [],
+              "violations": []
+            },
+            "elapsed_seconds": 25.072
+          },
+          "artifacts": {
+            "audit_raw.json": {
+              "path": "results/scratch/workflow_20261130/heldout_v2_20261202_001/resonance/reference/audit_raw.json",
+              "sha256": "35b504403013ba78281b13216a62d693e4233d90a197a031071a76459e2b0760"
+            },
+            "blind_audit_check.json": {
+              "path": "results/scratch/workflow_20261130/heldout_v2_20261202_001/resonance/reference/blind_audit_check.json",
+              "sha256": "6616519d571e12b46f6781ab40b963111874c5a7438aec329f54e0397e00a3ef"
+            },
+            "draft_mechanical_check.json": {
+              "path": "results/scratch/workflow_20261130/heldout_v2_20261202_001/resonance/reference/draft_mechanical_check.json",
+              "sha256": "36788603b1a2dd11424452c246e63821c93d302529511fea2963582d7ecf4edf"
+            },
+            "draft_raw.json": {
+              "path": "results/scratch/workflow_20261130/heldout_v2_20261202_001/resonance/reference/draft_raw.json",
+              "sha256": "5c9df89bb2f52a618eeaaa4cff91a24fa42364de005fbc86e5653e2150629687"
+            },
+            "receipt.json": {
+              "path": "results/scratch/workflow_20261130/heldout_v2_20261202_001/resonance/reference/receipt.json",
+              "sha256": "7644c9803f96ec8098b5ccc9b21d2a882d579e0d87b7959b73d456abcd6f19e0"
+            },
+            "started.json": {
+              "path": "results/scratch/workflow_20261130/heldout_v2_20261202_001/resonance/reference/started.json",
+              "sha256": "32ca22f13f3a59f28350bfdf28d3ac873e187a0e129329fac46d81da082d648f"
+            }
+          }
+        },
+        "compare": {
+          "receipt": {
+            "case": "resonance",
+            "phase": "compare",
+            "candidate_sha256": "2e9e96588cd64c894409c4133da732c74425c37d826f8359b16dd4456568c46f",
+            "protocol_sha256": "ea30f678591d9699fa1a3eb9095aba385de720d4d2e558981f801e766d701e01",
+            "reference_answers_in_report_inputs": false,
+            "source_http": 0,
+            "Y_changed": false,
+            "training": false,
+            "human_truth_verified": false,
+            "quality_gate_passed": false,
+            "requested_model": "claude-sonnet-5",
+            "source_count": 1,
+            "retries": false,
+            "status": "PAIRED_EXECUTION_RECORDED_NOT_A_QUALITY_RESULT",
+            "arm_statuses": [
+              {
+                "arm": "committee",
+                "status": "EXECUTED_REVIEW_PENDING",
+                "model_reservations": 11
+              },
+              {
+                "arm": "single_analyst",
+                "status": "EXECUTED_REVIEW_PENDING",
+                "model_reservations": 1
+              }
+            ],
+            "reference_receipt_sha256": "7644c9803f96ec8098b5ccc9b21d2a882d579e0d87b7959b73d456abcd6f19e0",
+            "both_arms_same_evidence": true,
+            "report_evidence_sha256": "eb27d562ee58bcba19f1bfc52634423834f113d4e75534f27876a2387e3b7d05",
+            "actual_outer_cli": 12,
+            "ledger_end_status": "COMPLETED",
+            "charged_usage": {
+              "total_cli": 18,
+              "by_kind": {
+                "pair": 12,
+                "evaluator": 6,
+                "retrieval": 0
+              },
+              "http": 7,
+              "unfinished": [],
+              "violations": []
+            },
+            "elapsed_seconds": 162.604
+          },
+          "artifacts": {
+            "arms.json": {
+              "path": "results/scratch/workflow_20261130/heldout_v2_20261202_001/resonance/compare/arms.json",
+              "sha256": "d701cd5d65f4e4c3842e3f05b6b4ac17990325a1bc83ee2e6aada3c481e55e41"
+            },
+            "committee_draft_trace.json": {
+              "path": "results/scratch/workflow_20261130/heldout_v2_20261202_001/resonance/compare/committee_draft_trace.json",
+              "sha256": "ca3f4dc8729048b895ed8683a396a3d6388877d2da945dc1578f94502f7e6f2f"
+            },
+            "plan.json": {
+              "path": "results/scratch/workflow_20261130/heldout_v2_20261202_001/resonance/compare/plan.json",
+              "sha256": "a355c2c4be17e26b16a71247e4f7bc7f36260dc109f98db5c6597a86478e4ce0"
+            },
+            "receipt.json": {
+              "path": "results/scratch/workflow_20261130/heldout_v2_20261202_001/resonance/compare/receipt.json",
+              "sha256": "1a67b7810d8821ff340c27116079b5551be71096539b66d575da745734f9eedb"
+            },
+            "result.json": {
+              "path": "results/scratch/workflow_20261130/heldout_v2_20261202_001/resonance/compare/result.json",
+              "sha256": "29a4a47683956bc8b08930255f25b80c2eecca66d87b846079ab6c27b19ef687"
+            },
+            "single_analyst_raw.json": {
+              "path": "results/scratch/workflow_20261130/heldout_v2_20261202_001/resonance/compare/single_analyst_raw.json",
+              "sha256": "7e54ba22906ac8ced43bb5f18946dbae2ec5d06e521582155a8338097ab07fa4"
+            }
+          }
+        }
+      },
+      "arm_summary": [
+        {
+          "arm": "committee",
+          "decision": "MORE_DILIGENCE",
+          "status": "EXECUTED_REVIEW_PENDING",
+          "calls": 11,
+          "elapsed_seconds": 148.364,
+          "acceptance_state": "NO_SUBSTANTIVE_PROPOSAL",
+          "trailing_rationale_tag": true
+        },
+        {
+          "arm": "single_analyst",
+          "decision": "MORE_DILIGENCE",
+          "status": "EXECUTED_REVIEW_PENDING",
+          "calls": 1,
+          "elapsed_seconds": 14.159,
+          "acceptance_state": "NO_SUBSTANTIVE_PROPOSAL",
+          "trailing_rationale_tag": false
+        }
+      ]
+    },
+    "attunement": {
+      "phases": {
+        "reference": {
+          "receipt": {
+            "case": "attunement",
+            "phase": "reference",
+            "candidate_sha256": "2e9e96588cd64c894409c4133da732c74425c37d826f8359b16dd4456568c46f",
+            "protocol_sha256": "ea30f678591d9699fa1a3eb9095aba385de720d4d2e558981f801e766d701e01",
+            "reference_answers_in_report_inputs": false,
+            "source_http": 0,
+            "Y_changed": false,
+            "training": false,
+            "human_truth_verified": false,
+            "quality_gate_passed": false,
+            "requested_model": "claude-sonnet-5",
+            "source_count": 0,
+            "retries": false,
+            "status": "NO_ADMITTED_SOURCE_REFERENCE_UNAVAILABLE",
+            "answerable_questions": null,
+            "explanation": "No admitted historical source. Not proof of absence, closure or financing negative.",
+            "actual_outer_cli": 0,
+            "ledger_end_status": "COMPLETED",
+            "charged_usage": {
+              "total_cli": 4,
+              "by_kind": {
+                "pair": 0,
+                "evaluator": 4,
+                "retrieval": 0
+              },
+              "http": 7,
+              "unfinished": [],
+              "violations": []
+            },
+            "elapsed_seconds": 0.01
+          },
+          "artifacts": {
+            "receipt.json": {
+              "path": "results/scratch/workflow_20261130/heldout_v2_20261202_001/attunement/reference/receipt.json",
+              "sha256": "b9f32389ab18de2970cad7f1ed5ba9662b19f8e251fb85da49ff7c01533a3ea1"
+            },
+            "started.json": {
+              "path": "results/scratch/workflow_20261130/heldout_v2_20261202_001/attunement/reference/started.json",
+              "sha256": "49d9235bf65b6827b85f699aeb5a680cd9257c71defd68962cac33f973dd7b2b"
+            }
+          }
+        },
+        "compare": {
+          "receipt": {
+            "case": "attunement",
+            "phase": "compare",
+            "candidate_sha256": "2e9e96588cd64c894409c4133da732c74425c37d826f8359b16dd4456568c46f",
+            "protocol_sha256": "ea30f678591d9699fa1a3eb9095aba385de720d4d2e558981f801e766d701e01",
+            "reference_answers_in_report_inputs": false,
+            "source_http": 0,
+            "Y_changed": false,
+            "training": false,
+            "human_truth_verified": false,
+            "quality_gate_passed": false,
+            "requested_model": "claude-sonnet-5",
+            "source_count": 0,
+            "retries": false,
+            "status": "PAIRED_EXECUTION_RECORDED_NOT_A_QUALITY_RESULT",
+            "arm_statuses": [
+              {
+                "arm": "single_analyst",
+                "status": "EXECUTED_REVIEW_PENDING",
+                "model_reservations": 0
+              },
+              {
+                "arm": "committee",
+                "status": "EXECUTED_REVIEW_PENDING",
+                "model_reservations": 0
+              }
+            ],
+            "reference_receipt_sha256": "b9f32389ab18de2970cad7f1ed5ba9662b19f8e251fb85da49ff7c01533a3ea1",
+            "both_arms_same_evidence": true,
+            "report_evidence_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "actual_outer_cli": 0,
+            "ledger_end_status": "COMPLETED",
+            "charged_usage": {
+              "total_cli": 4,
+              "by_kind": {
+                "pair": 0,
+                "evaluator": 4,
+                "retrieval": 0
+              },
+              "http": 7,
+              "unfinished": [],
+              "violations": []
+            },
+            "elapsed_seconds": 0.138
+          },
+          "artifacts": {
+            "arms.json": {
+              "path": "results/scratch/workflow_20261130/heldout_v2_20261202_001/attunement/compare/arms.json",
+              "sha256": "7389329e2a08982ad25760e0bc3c970666004db1d39e7e6e774f6e7cea15faa3"
+            },
+            "committee_draft_trace.json": {
+              "path": "results/scratch/workflow_20261130/heldout_v2_20261202_001/attunement/compare/committee_draft_trace.json",
+              "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+            },
+            "plan.json": {
+              "path": "results/scratch/workflow_20261130/heldout_v2_20261202_001/attunement/compare/plan.json",
+              "sha256": "2ab29d62c26bcb182c3f5251314204d41ea551b6ac6589ba425c40e3635da4f0"
+            },
+            "receipt.json": {
+              "path": "results/scratch/workflow_20261130/heldout_v2_20261202_001/attunement/compare/receipt.json",
+              "sha256": "938487a15076e718edd01b6abaa9b378765c76a8090da00d46a4f59210ec2b0c"
+            },
+            "result.json": {
+              "path": "results/scratch/workflow_20261130/heldout_v2_20261202_001/attunement/compare/result.json",
+              "sha256": "a187608a67130b03fa55b985e9738be73263bb6eaa0b23e4b9568f11425819cd"
+            },
+            "single_analyst_raw.json": {
+              "path": "results/scratch/workflow_20261130/heldout_v2_20261202_001/attunement/compare/single_analyst_raw.json",
+              "sha256": "c8fb22dea45ccaf9e834cf2bc5185bcd6bc100a80e0cd122195778084378e7db"
+            }
+          }
+        }
+      },
+      "arm_summary": [
+        {
+          "arm": "single_analyst",
+          "decision": "MORE_DILIGENCE",
+          "status": "EXECUTED_REVIEW_PENDING",
+          "calls": 0,
+          "elapsed_seconds": 0.008,
+          "acceptance_state": "NO_SUBSTANTIVE_PROPOSAL",
+          "trailing_rationale_tag": false
+        },
+        {
+          "arm": "committee",
+          "decision": "MORE_DILIGENCE",
+          "status": "EXECUTED_REVIEW_PENDING",
+          "calls": 0,
+          "elapsed_seconds": 0.005,
+          "acceptance_state": "NO_SUBSTANTIVE_PROPOSAL",
+          "trailing_rationale_tag": false
+        }
+      ]
+    }
+  },
+  "source_sufficiency": {
+    "minimum_answerable_questions": 3,
+    "sufficient_heldout_cases": 0,
+    "required_at_least_one": true,
+    "status": "NOT_MET"
+  },
+  "metrics": {
+    "support_rate": null,
+    "question_coverage": null,
+    "retrieval_recall": null,
+    "reason": "No completed atomic claim review; no sufficiently answerable heldout source set; no complete independent source inventory. Null does not mean pass or zero."
+  },
+  "execution": {
+    "report_outer_cli": 12,
+    "reference_outer_cli_this_stage": 2,
+    "source_HTTP_this_stage": 0,
+    "source_HTTP_campaign": 7,
+    "actual_evaluation_outer_cli_campaign": 16,
+    "charged_outer_cli_campaign": 18,
+    "unfinished": [],
+    "cap_violations": []
+  },
+  "format_defect": {
+    "id": "HELDOUT-V2-FORMAT-001",
+    "case": "resonance",
+    "arm": "committee",
+    "field": "rationale",
+    "literal_suffix": "</rationale>",
+    "detected_after_freeze": true,
+    "current_guard_rejected": false,
+    "semantic_error_inferred_from_tag": false,
+    "replay_or_retry_performed": false
+  },
+  "public_calibration_transfer": {
+    "ragas_faithfulness.py": {
+      "old_sha256": "dc27b1a4182756da0ce854f707a63a773b7b3edab49ffbd3a74f8683bc1132f4",
+      "current_sha256": "dc27b1a4182756da0ce854f707a63a773b7b3edab49ffbd3a74f8683bc1132f4",
+      "same_bytes": true
+    },
+    "native_support.py": {
+      "old_sha256": "447f2f68fd1364bb0eab26836b0f8516b68c2465ed2dbb0f2a7b713f906fe898",
+      "current_sha256": "447f2f68fd1364bb0eab26836b0f8516b68c2465ed2dbb0f2a7b713f906fe898",
+      "same_bytes": true
+    },
+    "agent_prompts.py": {
+      "old_sha256": "7a9720d7603e8c31776e5b7da16157e88e363587ace9fbf1771a5b05bb798c52",
+      "current_sha256": "23c83fc62bf0be7c2bb21d655afcc602bf0e6cfd9bc3acdcc0268f9a1795ad4a",
+      "same_bytes": false
+    },
+    "cli_backend.py": {
+      "old_sha256": "ee5b88d31780d217a9857527ef6ae13374006cd4008b0f089b612a9f1650650a",
+      "current_sha256": "a8558d3796330da0a0136fc9a9dcbc1749257bb75ea293d6b347962a571a08cf",
+      "same_bytes": false
+    }
+  },
+  "calibration_scope": "Old public human-labelled benchmark is separate development evidence. NLI module same, prompts/transport changed; no current company accuracy or complete transfer asserted.",
+  "quality_gate_status": "NOT_PASSED",
+  "human_truth_verified": false,
+  "holdout_tuning_performed_before_this_result": false,
+  "raw_text_committed": false,
+  "Y_changed": false,
+  "next": "Record the candidate commit, then repair the trailing-tag guard with synthetic regressions. Resonance is development-exposed after using this failure; do not retest it as a fresh holdout or rewrite this trial."
+}

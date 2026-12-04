@@ -1,0 +1,35 @@
+{
+ "candidate_status": "PENDING_FREEZE",
+ "candidate_version": "PENDING-023902cafb47",
+ "case_manifest_sha256": "f63e2848742a3852cd032187230a31df40e84494e2452b556f38a03a56b9990f",
+ "code_changed_after_holdout_exposure": null,
+ "drift_from_protocol_start": [],
+ "files": {
+  "config": {
+   "path": "coordination/quality_20261130/candidate/candidate_config_20261201.json",
+   "sha256": "c23b497dbf416acf99dffeed47b029b587a3c6b5f1ef872aea8b4e5b97c5c3b8"
+  },
+  "prompt": {
+   "path": "src/closed_loop/agent_prompts.py",
+   "sha256": "23c83fc62bf0be7c2bb21d655afcc602bf0e6cfd9bc3acdcc0268f9a1795ad4a"
+  },
+  "source": {
+   "path": "coordination/quality_20261130/candidate/candidate_source_bundle_20261201.json",
+   "sha256": "967288c66cacb4c1dcf547b98b4efd564705c8491303fec1aa01f08cf792fcac"
+  }
+ },
+ "git_dirty_in_src": true,
+ "git_head": "261cb8ccbaee69ecb0ee5faa9d788fa1f485f91b",
+ "not_claimed": [
+  "debugging complete",
+  "quality pass",
+  "permission to dispatch"
+ ],
+ "observed_model_ids": null,
+ "protocol_sha256": "d1d97790c0a69e8308f3bf326d0027f10dd27c18a59f117ea78c82bb2be90b60",
+ "unknowns": [
+  "observed_model_ids: not observed",
+  "code_changed_after_holdout_exposure: not attested",
+  "freeze: requires explicit human/Codex step with a new manifest"
+ ]
+}

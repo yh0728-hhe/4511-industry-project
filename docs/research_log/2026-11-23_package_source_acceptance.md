@@ -1,0 +1,9 @@
+# Historical package verifier acceptance
+
+Claude primary implementation attempt timed out without files (see preceding task receipt). Codex implemented the pending verifier rather than retrying that invocation. New code: src/closed_loop/package_source.py; 12 focused offline tests in tests/test_package_source.py.
+
+The verifier checks bounded wheel bytes, exact size and SHA256, HTTPS PyPI artifact host/path/filename, explicit non-yanked status, aware upload timestamp no later than the run cutoff, bounded ZIP entries and expansion, no traversal/symlink/encryption/duplicates, exactly one matching metadata member, matching package name/version and an exact HTTPS company-domain link in embedded README text. It never installs, extracts or executes code and never uses mutable latest project descriptions. Trusted file metadata must be independently acquired by the caller; this is not an authentication mechanism for arbitrary input mappings.
+
+The actual Hatchet SDK 0.21.1 wheel passed and its README was admitted by TemporalGateway with upload upper bound 2024-04-04T16:05:00.538145Z. Receipt: data/metadata/workflow_20261121/pypi_source_admission_20261123.json. No HTTP/model call was made during this validation. The archived artifact was acquired and hash-checked in the earlier bounded probe. Evidence supports SDK identity and documentation links only, not traction, revenue, financing, founders or an investment recommendation. Independent historic domain ownership is not proven.
+
+Full readiness run package-source-validation-001 passed runtime/funding/outcome suites, snapshot validation, synthetic loop and plan-only Adagy preflight. No paid model run, training or Y changes. This is a new source route, not a completed real-company loop. Next work is a separately recorded source-first CLI runner and bounded full-loop plan using the same actual runtime components; preserve MORE_DILIGENCE when evidence is insufficient.

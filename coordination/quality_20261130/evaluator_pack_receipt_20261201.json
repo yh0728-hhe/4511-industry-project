@@ -1,0 +1,20 @@
+{
+ "status": "EVALUATOR_POOL_BUILT_UNLABELLED",
+ "items": 24,
+ "per_recipe_counts": {
+  "HEDGE_REMOVED": 6,
+  "CROSS_SOURCE_SENTENCE": 6,
+  "EDITED_NUMBER_OR_NEGATION": 6,
+  "VERBATIM": 6
+ },
+ "labels_filled": 0,
+ "worksheet_sha256": "c9287134f48cc27bd3a0cb54cad80b0fcde5823cfa4c7803e179483d97762253",
+ "key_sha256": "64486c68fe1747ea45991803c9df2d31ad285b627a44a8a8738cdab130adcd56",
+ "source_company_refs": [
+  "hatchet-2",
+  "million-js"
+ ],
+ "model_calls": 0,
+ "new_http": 0,
+ "limitation": "Development-case source text (already exposed); recipes are construction notes, not labels; only reviewer labels count."
+}

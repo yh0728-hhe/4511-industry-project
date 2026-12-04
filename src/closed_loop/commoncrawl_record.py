@@ -17,6 +17,7 @@ from .archive_transport import HTTPResponse, visible_text
 from .archived_publisher import _BindingParser, _contains_whole_phrase
 from .commoncrawl_index import CapturePointer, parse_commoncrawl_index
 from .contracts import digest
+from .historical_links import discover_links
 from .guards import SourceCandidate, VerifiedRecord
 import json
 
@@ -149,13 +150,29 @@ def _verify(pointer,response,request,collection,max_decoded,max_text):
     candidate=SourceCandidate(source_id,pointer.url,request.company.company_id,'archived-company-website',text)
     record=VerifiedRecord(source_id,candidate.url,candidate.company_id,candidate.topic,digest(text),
         stamp,'READABLE_ARCHIVE',True,stamp,stamp)
+    # Computed from these same strictly verified HTML bytes, never manifest metadata.
+    from .archived_repository import _validate_repository_url
+    repository_links={}
+    for href,label in parser.links:
+        try:_validate_repository_url(href)
+        except ValueError:continue
+        repository_links[href]=dict(repository_url=href,label=' '.join(label.split())[:160],
+            observed_at=stamp.isoformat(),found_in_source_id=source_id,
+            html_sha256=hashlib.sha256(payload).hexdigest())
     receipt=dict(archive='COMMON_CRAWL_WARC_STRICT_SUBSET',original_url=pointer.url,
         headline_binding_policy='whole_phrase_in_single_non_nested_title_or_h1_v1',
+        observed_repository_links=[repository_links[url] for url in sorted(repository_links)[:4]],
         archive_data_url=pointer.data_url,range_header=pointer.range_header,record_id=record_id,
         index_capture=pointer.captured_at.isoformat(),warc_capture=stamp.isoformat(),
         compressed_sha256=compressed_sha,decoded_record_sha256=hashlib.sha256(raw).hexdigest(),
         html_sha256=hashlib.sha256(payload).hexdigest(),extracted_text_sha256=digest(text),
         index_and_payload_sha1=payload_digest,block_sha1=_sha1(block),text_chars=len(text),
         semantic_claim_truth_certified=False,domain_ownership_independently_certified=False,
-        model_calls=0,source_http_requests=0)
+        model_calls=0,source_http_requests=0,
+        observed_link_hints=[dict(subject_id=link.subject_id,url=link.url,path=link.path,
+            label=link.label,observed_at=link.observed_at.isoformat(),
+            found_in_source_id=link.found_in_source_id,target_content_verified=False)
+            for link in discover_links(payload,pointer.url,request.company.company_id,
+                request.company.domain,stamp,source_id)
+            if urlsplit(link.url).hostname == request.company.domain][:16])
     return candidate,record,receipt

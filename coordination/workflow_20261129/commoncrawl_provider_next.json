@@ -1,0 +1,27 @@
+{
+  "status": "OFFLINE_INTEGRATION_COMPLETED_LIVE_RETRIEVAL_UNKNOWN",
+  "goal": "Complete bounded direct historical source integration without a second navigation controller or Y changes.",
+  "prerequisites": [
+    "Existing CommonCrawl request/worker/parent transport at e826977; raw live probe is terminal, do not restart it.",
+    "Existing CommonCrawl strict index/WARC verifier and TemporalGateway remain authoritative."
+  ],
+  "requirements": [
+    "Prefer a small plain-code Claude implementation task based on public code/API requirements, preserve original outputs and Codex verification.",
+    "Add a verifier sharing the exact request, gateway and CallBudget; each index/Range call must reserve the existing search budget.",
+    "Register records only after complete existing WARC identity/date/integrity checks and deadline check.",
+    "Opt-in only; preserve default behavior and existing single DiscoveredResearchProvider navigation owner.",
+    "Never use a new archive route to bypass403/429, quota, timeout or an already stopped budget.",
+    "Only attempt an additional source route after a legitimate empty/unverified result and under explicitly frozen caps; no current-site fallback or implicit aliases.",
+    "Pin collection/config/source dependencies in plan/cache identity and preserve raw request/response captures.",
+    "Separate offline integration success from unverified live network availability; do not claim company quality or enlarge paid budgets."
+  ],
+  "existing_pending_source_queue": "coordination/workflow_20261129/danswer_source_followup.json",
+  "do_not_repeat": [
+    "DANSWER-FORMAL-SEALED-BOOTSTRAP-LIVE-20261129-001",
+    "COMMONCRAWL-ISOLATED-TRANSPORT-LIVE-20261129-001",
+    "Failed structured-code generation tasks"
+  ],
+  "Y_changed": false,
+  "training": false,
+  "validation": "data/metadata/workflow_20261121/commoncrawl_provider_validation_20261129.json"
+}

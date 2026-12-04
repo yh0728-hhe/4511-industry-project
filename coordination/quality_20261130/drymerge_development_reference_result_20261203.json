@@ -1,0 +1,43 @@
+{
+  "case": "drymerge",
+  "protocol_sha256": "1f0668cd1b4038fc4c8e040bab104a93095db6784e3d3daf7d295b3500074e62",
+  "bindings_sha256": "3fd26517c9c6e9b1e10ea40f9ec8f02ae1978232d406f27a7d8a236d24d051c9",
+  "public_context_sha256": "8cd2f2b7c207e6ea34a3fa86a271fdfe475ccb0435822767888635a736500ce2",
+  "source_available_by": "2024-02-22 15:17:20+00:00",
+  "source_type": "ARCHIVED_YC_PUBLISHER_ASSOCIATED_VISIBLE_FIELDS",
+  "private_saved_reports_read_or_sent": false,
+  "private_repo_source_sent": false,
+  "Y_labels_read_or_sent": false,
+  "source_HTTP": 0,
+  "human_truth_verified": false,
+  "fresh_holdout": false,
+  "development_exposed": true,
+  "original_frozen_results_unchanged": true,
+  "quality_gate_passed": false,
+  "Y_changed": false,
+  "status": "AI_PUBLIC_SOURCE_REFERENCE_CROSSCHECKED",
+  "answerability_counts": {
+    "ANSWERABLE": 1,
+    "PARTIAL": 3,
+    "UNANSWERABLE": 1
+  },
+  "audit_verdict_counts": {
+    "ACCEPT": 5,
+    "REJECT": 0,
+    "UNRESOLVED": 0
+  },
+  "actual_outer_CLI": 2,
+  "ledger_end_status": "COMPLETED",
+  "elapsed_seconds": 28.088,
+  "charged_usage": {
+    "total_cli": 52,
+    "by_kind": {
+      "pair": 24,
+      "evaluator": 28,
+      "retrieval": 0
+    },
+    "http": 13,
+    "unfinished": [],
+    "violations": []
+  }
+}

@@ -111,8 +111,13 @@ class RegistryHTTPClient:
             raise
         except BudgetStopped:
             raise
-        except Exception:
-            raise RegistryTransportError('HTTP_TRANSPORT_ERROR') from None
+        except Exception as exc:
+            from .archive_transport import _transport_diagnostic_code
+            category=_transport_diagnostic_code(exc)
+            if category=='TIMEOUT':raise RegistryTransportTimeout('REGISTRY_REQUEST_TIMEOUT') from None
+            failure=RegistryTransportError('HTTP_TRANSPORT_ERROR')
+            failure.diagnostic_code=category
+            raise failure from None
 
 
 def _reject_duplicate_keys(pairs):

@@ -55,9 +55,17 @@ def main():
         sys.stdout.buffer.write(json.dumps(envelope, separators=(',', ':')).encode('utf-8'))
         sys.stdout.buffer.flush()
         return 0
-    except Exception:
+    except Exception as exc:
         try:
-            sys.stdout.buffer.write(json.dumps(dict(status='error', error='REGISTRY_WORKER_FAILED'),
+            error=dict(status='error',error='REGISTRY_WORKER_FAILED')
+            from .package_registry import RegistryTransportError,RegistryTransportTimeout
+            from .archive_transport import ARCHIVE_DIAGNOSTIC_CODES
+            if isinstance(exc,RegistryTransportTimeout):error['diagnostic_code']='TIMEOUT'
+            elif isinstance(exc,RegistryTransportError):
+                code=(str(exc) if str(exc) in ARCHIVE_DIAGNOSTIC_CODES
+                      else getattr(exc,'diagnostic_code','UNCLASSIFIED_TRANSPORT_FAILURE'))
+                if type(code) is str and code in ARCHIVE_DIAGNOSTIC_CODES:error['diagnostic_code']=code
+            sys.stdout.buffer.write(json.dumps(error,
                                                 separators=(',', ':')).encode('utf-8'))
             sys.stdout.buffer.flush()
         except Exception:

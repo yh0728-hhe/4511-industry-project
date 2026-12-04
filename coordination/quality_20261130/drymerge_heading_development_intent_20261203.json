@@ -1,0 +1,14 @@
+{
+  "status": "FROZEN_BEFORE_LOCAL_DEVELOPMENT_REPLAY",
+  "scope": "Exposed DryMerge parser regression only; not an independent retest or a replacement for the sealed failed source phase",
+  "old_manifest_sha256": "fe1783adba78f9f458c007dfe07d0e6b17a10dadae04aa9c53d45aaddb9321b9",
+  "body_sha256": {
+    "response_001.body": "50f2328f430f008a39c542f8d6976deebd71cfe6635a372becafcb808b5a29a3",
+    "response_002.body": "1fc80aa77c8f4f6f0ccf8b636bd86c60b3d0279e6af905c5e8a525ed1cde6b45"
+  },
+  "parser_sha256": "83dd36ee3127f1e1baf5045c7460b72f2c4a86c6c1ab93bc74641b83636aa5a6",
+  "as_of": "2024-04-04T23:59:59+00:00",
+  "new_model_calls": 0,
+  "new_HTTP": 0,
+  "quality_gate_passed": false
+}

@@ -84,5 +84,21 @@ class SingleAnalystTests(unittest.TestCase):
         SingleAnalystBaseline(Metered(),budget).assess(view)
         self.assertEqual(budget.used['model'],1)
 
+    def test_prospective_profile_is_explicit_and_default_prompt_unchanged(self):
+        from closed_loop.single_analyst import SINGLE_ANALYST_INSTRUCTION,SOURCE_SPECIFIC_CANDIDATE_INSTRUCTION,SOURCE_SPECIFIC_CANDIDATE_PROFILE
+        from closed_loop.contracts import digest
+        req,budget,view=setup();backend=FakeAnalyst();default=SingleAnalystBaseline(backend,budget).assess(view)
+        self.assertEqual(backend.seen[0][-1].content,SINGLE_ANALYST_INSTRUCTION)
+        self.assertEqual(default['instruction_sha256'],digest(SINGLE_ANALYST_INSTRUCTION))
+        req,budget,view=setup();backend=FakeAnalyst();candidate=SingleAnalystBaseline(backend,budget,instruction_profile=SOURCE_SPECIFIC_CANDIDATE_PROFILE).assess(view)
+        self.assertEqual(backend.seen[0][-1].content,SOURCE_SPECIFIC_CANDIDATE_INSTRUCTION)
+        self.assertNotEqual(candidate['instruction_sha256'],default['instruction_sha256'])
+        self.assertEqual(candidate['instruction_profile'],SOURCE_SPECIFIC_CANDIDATE_PROFILE)
+        self.assertFalse(candidate['semantic_support_certified']);self.assertEqual(budget.used['model'],1)
+    def test_unknown_profile_rejected_without_dispatch(self):
+        for profile in ('unknown',True,[]):
+            req,budget,view=setup();backend=FakeAnalyst()
+            with self.assertRaises(ValueError):SingleAnalystBaseline(backend,budget,instruction_profile=profile)
+            self.assertEqual(budget.used['model'],0);self.assertEqual(backend.seen,[])
 
 if __name__=='__main__':unittest.main()

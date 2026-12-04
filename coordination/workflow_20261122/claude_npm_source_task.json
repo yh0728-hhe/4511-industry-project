@@ -1,0 +1,35 @@
+{
+  "task_id": "CLAUDE-NPM-SOURCE-20261123",
+  "status": "REVIEWED_VALIDATED",
+  "input_commit": "444b7f2",
+  "started_utc": "2026-11-23T20:28:23.357228+00:00",
+  "max_cli_invocations": 1,
+  "timeout_seconds": 150,
+  "safe_mode": true,
+  "effort": "low",
+  "allowed_edit_paths": [
+    "src/closed_loop/npm_source.py",
+    "tests/test_npm_source.py"
+  ],
+  "requirements": [
+    "Implement only these two NEW files. Read guards.py/contracts.py for types, optionally package_source.py. No Bash/network/Git/delegation/model dispatch. Root tests. Compact stdlib-only code.",
+    "Function verify_npm_source(tarball_bytes,version_metadata,expected_package,request) returns SourceCandidate,VerifiedRecord. No I/O. version_metadata is trusted caller-fetched HTTPS registry data normalized as {name,version,published,dist:{tarball,integrity}}; never LLM-supplied. Document trust and domain-ownership limitations. Support only unscoped lowercase npm names regex [a-z0-9][a-z0-9._-]*. Match expected/name. Version nonempty safe filename regex [0-9A-Za-z][0-9A-Za-z.+-]*. Exact artifact URL https://registry.npmjs.org/NAME/-/NAME-VERSION.tgz only, no query/fragment/userinfo/port. published timezone-aware <= request.as_of.",
+    "Compressed bytes positive <=3MB. Verify strict sha512-BASE64 integrity against bytes using base64 validate=True. Bound decompression using gzip.GzipFile.read(10MB+1), reject oversized or ratio>200, then tarfile reads in-memory uncompressed data; never extract/install/execute. At most2000 members, total declared file size<=10MB, safe relative paths rooted package/, no dotdot/backslash/colon/absolute, duplicate names, symlinks/hardlinks/devices/sparse/encrypted surprises. Allow normal directories. Require exactly package/package.json and exactly one package/README.md or package/readme.md regular file <=128KB each. Reject other README case variants to avoid ambiguity. No code reading/installation.",
+    "Decode strict UTF8 package.json and README; reject duplicate JSON keys with object_pairs_hook. package.json name/version must match metadata; homepage must be HTTPS exact request company domain (www normalization only, no userinfo/non443 port). README must also contain actual HTTPS link to the exact domain; suffix/substrings invalid. Require nonempty README. Do not rely on mutable registry latest README or latest description.",
+    "Candidate topic package-documentation; text prepend static warning that product/performance statements in package README are publisher claims, not independent validation, followed by exact README. URL artifact. Deterministic sourceID from artifact SHA256/member/company. VerifiedRecord digest candidate text, proof_kind VERIFIED_ORIGINAL_PUBLICATION, availability_upper_bound=published, body_read=True. Sanitize all invalid input to ValueError INVALID_HISTORICAL_NPM_SOURCE from None.",
+    "Tests invented tarballs only: valid gateway admit; future/naive publish; wrong name/version/domain; suffix domain; corrupt integrity; malformed URL; duplicate JSON keys; traversal/duplicate/readme ambiguity/symlink; oversized gzip; no extraction. No real network/model. Report files and tests NOT RUN."
+  ],
+  "worker_exit_code": 0,
+  "elapsed_seconds": 131.605,
+  "reviewer": "Codex",
+  "reviewed_utc": "2026-11-24T00:15:47.828775+00:00",
+  "focused_tests_passed": 19,
+  "reviewer_changes": [
+    "Fix corruption fixture to guarantee a changed byte",
+    "Bound tar member iteration before collecting excessive members",
+    "Reject sparse/negative-size and ambiguous path members",
+    "Allow ordinary package root directories",
+    "Assert extraction methods are never called"
+  ],
+  "integration": "Existing runner supports explicit wheel/npm artifact format; generic artifact_bytes parameter; no duplicated runtime"
+}

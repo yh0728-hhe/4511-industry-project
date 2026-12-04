@@ -1,0 +1,11 @@
+# Continuous goal: source-readiness preflight
+
+User requested continuous work, Claude primary implementation and no repeated user-level handoff. Codex created an active goal, then immediately issued this bounded next coding task. This is active goal continuation, not a newly installed scheduler or quota-reset service.
+
+Actual Claude Code completed its two-file helper/tests task with exit0 and report; no shell/network/delegation permissions. Codex ran9initial tests, then strengthened cached-deadline handling, homepage-only path semantics, physical HTTP deltas, transport classification and caller-anchor limitation. Added3acceptance tests. Integrated preflight into canonical weekly smoke after backend setup but BEFORE ModelLead/committee/runtime construction; unavailable/restricted sources now produce NOT_RUN_SOURCE_PREFLIGHT_BLOCKED and zero model requests. Same archive instance/cache/gateway/budget reused;24model/6HTTP/$0.20 caps unchanged. Plan fingerprint changes, old approvals do not authorize the new plan. No paid execution occurred; sealed-pilot behavior retained.
+
+Full offline validation:497total,494pass/3skip. Restricted/no-capture live-assembly seams were exercised using actual archive/gateway/preflight plus injected HTTP and backend. These are wiring tests, not live company/model results. Importing or dry planning makes no external request.
+
+Codex independently pursued alternative historical sources while Claude coded: one free HN API retrieval of AgentHub original story39302870 succeeded (dated2024-02-08), but unchanged historical body is not independently proven; NOT_ADMITTED. Current YC branding and later outcomes excluded. Next-alphabetical identity-only selection, no Y-based sampling. One independent Common Crawl2024-10 index request for Adagy returned504; stopped without retry or downloads. Existing Wayback restrictions were not bypassed or retried. Metadata only committed, raw HN body ignored scratch.
+
+Next continuous task: add/test an explicitly bounded subscription-CLI model backend so real model plumbing can be exercised without buying API services or loosening source gates. Actual inputs and live runs still need a justified source and fixed call/time limits. Do not add slides/demo, train labels, reset budgets or claim the historical gate is passed.

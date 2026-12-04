@@ -1,0 +1,102 @@
+{
+  "status": "PACKAGED_FAULT_MATRIX_VERIFIED_NOT_FINAL_ACCEPTANCE",
+  "source_commit": "036a7d20c608543afcac263317ec4f848d5a0a31",
+  "archive_sha256": "584b240c3d019002548232e41591331575158a6dbdc878e4f14d428fc0001b6b",
+  "local_result_sha256": "458a844aad8b314cc85a68c9dc3bbc108fd36f944d58933bb508ebe230380913",
+  "scenarios": [
+    {
+      "scenario": "complete",
+      "status": "PACKAGE_INSTALLATION_AND_CONTROLLED_TASK_PASSED",
+      "job_status": "SUCCEEDED",
+      "decision": "MORE_DILIGENCE",
+      "stop_reason": "NO_NEW_EVIDENCE",
+      "admitted_context_count": 1,
+      "workers_drained": true
+    },
+    {
+      "scenario": "no_leads",
+      "status": "PACKAGE_INSTALLATION_AND_CONTROLLED_TASK_PASSED",
+      "job_status": "SUCCEEDED",
+      "decision": "MORE_DILIGENCE",
+      "stop_reason": "NO_ADMITTED_FACTS",
+      "admitted_context_count": 0,
+      "workers_drained": true
+    },
+    {
+      "scenario": "source403",
+      "status": "PACKAGE_INSTALLATION_AND_CONTROLLED_TASK_PASSED",
+      "job_status": "SUCCEEDED",
+      "decision": "MORE_DILIGENCE",
+      "stop_reason": "ARCHIVE_ACCESS_RESTRICTED",
+      "admitted_context_count": 0,
+      "workers_drained": true
+    },
+    {
+      "scenario": "source429",
+      "status": "PACKAGE_INSTALLATION_AND_CONTROLLED_TASK_PASSED",
+      "job_status": "SUCCEEDED",
+      "decision": "MORE_DILIGENCE",
+      "stop_reason": "ARCHIVE_RATE_LIMITED",
+      "admitted_context_count": 0,
+      "workers_drained": true
+    },
+    {
+      "scenario": "budget_cap",
+      "status": "PACKAGE_INSTALLATION_AND_CONTROLLED_TASK_PASSED",
+      "job_status": "SUCCEEDED",
+      "decision": "MORE_DILIGENCE",
+      "stop_reason": "CALL_CAP",
+      "admitted_context_count": 1,
+      "workers_drained": true
+    },
+    {
+      "scenario": "cancel",
+      "status": "PACKAGE_INSTALLATION_AND_CONTROLLED_TASK_PASSED",
+      "job_status": "CANCELLED",
+      "decision": null,
+      "stop_reason": null,
+      "admitted_context_count": null,
+      "workers_drained": true
+    }
+  ],
+  "remote": {
+    "run_id": 47178317852,
+    "Windows_package_job": 144510235323,
+    "Ubuntu_package_job": 144510236016,
+    "both_six_scenario_matrices_passed": true,
+    "both_archive_hashes_match_local": true,
+    "readiness_job": 144510235933,
+    "Windows_stdio_job": 144510235793,
+    "Ubuntu_stdio_job": 144510235758,
+    "all_five_jobs": "success"
+  },
+  "full_offline": {
+    "run": 1538,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 8,
+    "seconds": 58.479,
+    "log": "results/scratch/workflow_20261130/full_suite_20261203_package_faults.log",
+    "sha256": "9dc15d083182c733cd82ffd9e206926e06ba298947b4afdb68b694ddcc51aaaf"
+  },
+  "fixed_issue": {
+    "id": "PRODUCT-LIMITED-REPORT-20261203-001",
+    "before": "Candidate005 produced DISCOVERY_RUNTIME_STOPPED artifacts for403/429/callcap, but service released no report and returned FAILED.",
+    "after": "Controlled STOPPED+MORE_DILIGENCE exports a mechanically validated report with recorded stop and explanatory limitation. Cancellation and unsafe stopped INVEST/PASS do not release a success report.",
+    "job_succeeded_means": "Verified report available; not proof of complete or accurate analysis.",
+    "old_failure_evidence_preserved": true
+  },
+  "evaluation_candidate": {
+    "freeze_path": "coordination/quality_20261130/marr_complete_review_execution_freeze_v3_20261203.json",
+    "freeze_sha256": "78855cf51379b66dad90deb01d33d1947da850b0ecd7eb9483caa2722ada6db7",
+    "original_v1_v2_preserved": true,
+    "old_preparations_still_verify": true,
+    "analysis_prompts_and_sources_unchanged": true
+  },
+  "actual_model_CLI": 0,
+  "actual_company_source_HTTP": 0,
+  "ledger_unchanged": true,
+  "approval_created": false,
+  "quality_gate_passed": false,
+  "final_release_accepted": false
+}

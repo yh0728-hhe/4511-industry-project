@@ -1,0 +1,37 @@
+{
+  "date": "2026-11-26",
+  "private_repository": "YueYu-Rose/4511-industry-project",
+  "private_branch": "auto/workflow-readiness-20261121",
+  "private_pr": "https://github.com/YueYu-Rose/4511-industry-project/pull/2",
+  "private_report_commit": "a4bc7de",
+  "team_repository": "yh0728-hhe/4511-industry-project",
+  "team_branch": "rose/workflow-progress-20261126",
+  "team_base_branch": "codex/weekly-progress-20261119",
+  "team_commit": "f98748a9b0904b1d09751603080cc8506ec9a6ed",
+  "team_pr": "https://github.com/yh0728-hhe/4511-industry-project/pull/5",
+  "team_report_page": "https://github.com/yh0728-hhe/4511-industry-project/blob/rose/workflow-progress-20261126/docs/updates/2026-11-26-cumulative-progress/report.html",
+  "team_report_raw": "https://raw.githubusercontent.com/yh0728-hhe/4511-industry-project/f98748a9b0904b1d09751603080cc8506ec9a6ed/docs/updates/2026-11-26-cumulative-progress/report.html",
+  "remote_html_read_back": true,
+  "team_ci_checks": [
+    "success",
+    "success",
+    "success"
+  ],
+  "shared_tests": {
+    "total": 878,
+    "passed": 877,
+    "skipped": 1,
+    "stages_passed": 5,
+    "scope": "workflow only, no private provider-data suites"
+  },
+  "private_test_snapshot": {
+    "total": 1108,
+    "passed": 1105,
+    "skipped": 3
+  },
+  "private_raw_provider_data_or_model_transcripts_shared": false,
+  "private_git_history_shared": false,
+  "team_legacy_data_modules_preserved": true,
+  "Y_recomputed": false,
+  "main_branches_merged": false
+}

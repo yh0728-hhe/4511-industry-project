@@ -1,0 +1,317 @@
+{
+  "protocol_id": "QUALITY-FRESH-RETEST-20261203-006",
+  "protocol_sha256": "1f0668cd1b4038fc4c8e040bab104a93095db6784e3d3daf7d295b3500074e62",
+  "ledger_relative_path": "results/scratch/workflow_20261130/quality_campaign_001/budget.jsonl",
+  "ledger_prefix_bytes": 6563,
+  "ledger_prefix_sha256": "f009b05f0cce7ebc9b8c88b1c1912aecf5f9d1f2c025b38c7d2e2bbb3e60eb5d",
+  "events": [
+    {
+      "event": "START",
+      "kind": "retrieval",
+      "reserved_cli": 0,
+      "reserved_http": 4,
+      "unit": "retrieval|heldout-source-preparation|QUALITY-ACCEPTANCE-20261130-001"
+    },
+    {
+      "actual_cli": 0,
+      "actual_http": 4,
+      "event": "END",
+      "status": "COMPLETED",
+      "unit": "retrieval|heldout-source-preparation|QUALITY-ACCEPTANCE-20261130-001"
+    },
+    {
+      "event": "START",
+      "kind": "retrieval",
+      "reserved_cli": 0,
+      "reserved_http": 4,
+      "unit": "retrieval|heldout-official-site-preparation|QUALITY-ACCEPTANCE-20261130-001"
+    },
+    {
+      "actual_cli": 0,
+      "actual_http": 3,
+      "event": "END",
+      "status": "COMPLETED",
+      "unit": "retrieval|heldout-official-site-preparation|QUALITY-ACCEPTANCE-20261130-001"
+    },
+    {
+      "event": "START",
+      "kind": "evaluator",
+      "reserved_cli": 2,
+      "reserved_http": 0,
+      "unit": "evaluator|million-js|QUALITY-AUTOMATED-REVIEW-20261202-002"
+    },
+    {
+      "actual_cli": 0,
+      "actual_http": 0,
+      "event": "END",
+      "status": "FAILED",
+      "unit": "evaluator|million-js|QUALITY-AUTOMATED-REVIEW-20261202-002"
+    },
+    {
+      "event": "START",
+      "kind": "evaluator",
+      "reserved_cli": 2,
+      "reserved_http": 0,
+      "unit": "evaluator|hatchet-2|QUALITY-AUTOMATED-REVIEW-20261202-002"
+    },
+    {
+      "actual_cli": 2,
+      "actual_http": 0,
+      "event": "END",
+      "status": "COMPLETED",
+      "unit": "evaluator|hatchet-2|QUALITY-AUTOMATED-REVIEW-20261202-002"
+    },
+    {
+      "event": "START",
+      "kind": "evaluator",
+      "reserved_cli": 2,
+      "reserved_http": 0,
+      "unit": "evaluator|resonance|QUALITY-AUTOMATED-REVIEW-20261202-002"
+    },
+    {
+      "actual_cli": 2,
+      "actual_http": 0,
+      "event": "END",
+      "status": "COMPLETED",
+      "unit": "evaluator|resonance|QUALITY-AUTOMATED-REVIEW-20261202-002"
+    },
+    {
+      "event": "START",
+      "kind": "pair",
+      "reserved_cli": 20,
+      "reserved_http": 0,
+      "unit": "pair|resonance|QUALITY-AUTOMATED-REVIEW-20261202-002"
+    },
+    {
+      "actual_cli": 12,
+      "actual_http": 0,
+      "event": "END",
+      "status": "COMPLETED",
+      "unit": "pair|resonance|QUALITY-AUTOMATED-REVIEW-20261202-002"
+    },
+    {
+      "event": "START",
+      "kind": "evaluator",
+      "reserved_cli": 2,
+      "reserved_http": 0,
+      "unit": "evaluator|attunement-public-payload-reference|QUALITY-PUBLIC-SOURCE-REFERENCE-20261202-004"
+    },
+    {
+      "actual_cli": 2,
+      "actual_http": 0,
+      "event": "END",
+      "status": "COMPLETED",
+      "unit": "evaluator|attunement-public-payload-reference|QUALITY-PUBLIC-SOURCE-REFERENCE-20261202-004"
+    },
+    {
+      "event": "START",
+      "kind": "evaluator",
+      "reserved_cli": 1,
+      "reserved_http": 0,
+      "unit": "evaluator|ragtruth-source-12342|QUALITY-PUBLIC-NLI-20261202-005"
+    },
+    {
+      "actual_cli": 1,
+      "actual_http": 0,
+      "event": "END",
+      "status": "COMPLETED",
+      "unit": "evaluator|ragtruth-source-12342|QUALITY-PUBLIC-NLI-20261202-005"
+    },
+    {
+      "event": "START",
+      "kind": "evaluator",
+      "reserved_cli": 1,
+      "reserved_http": 0,
+      "unit": "evaluator|ragtruth-source-12218|QUALITY-PUBLIC-NLI-20261202-005"
+    },
+    {
+      "actual_cli": 1,
+      "actual_http": 0,
+      "event": "END",
+      "status": "COMPLETED",
+      "unit": "evaluator|ragtruth-source-12218|QUALITY-PUBLIC-NLI-20261202-005"
+    },
+    {
+      "event": "START",
+      "kind": "evaluator",
+      "reserved_cli": 1,
+      "reserved_http": 0,
+      "unit": "evaluator|ragtruth-source-15397|QUALITY-PUBLIC-NLI-20261202-005"
+    },
+    {
+      "actual_cli": 1,
+      "actual_http": 0,
+      "event": "END",
+      "status": "COMPLETED",
+      "unit": "evaluator|ragtruth-source-15397|QUALITY-PUBLIC-NLI-20261202-005"
+    },
+    {
+      "event": "START",
+      "kind": "evaluator",
+      "reserved_cli": 1,
+      "reserved_http": 0,
+      "unit": "evaluator|ragtruth-source-15533|QUALITY-PUBLIC-NLI-20261202-005"
+    },
+    {
+      "actual_cli": 1,
+      "actual_http": 0,
+      "event": "END",
+      "status": "COMPLETED",
+      "unit": "evaluator|ragtruth-source-15533|QUALITY-PUBLIC-NLI-20261202-005"
+    },
+    {
+      "event": "START",
+      "kind": "retrieval",
+      "reserved_cli": 0,
+      "reserved_http": 2,
+      "unit": "retrieval|marr-labs-source-0|QUALITY-FRESH-RETEST-20261203-006"
+    },
+    {
+      "actual_cli": 0,
+      "actual_http": 1,
+      "event": "END",
+      "status": "COMPLETED",
+      "unit": "retrieval|marr-labs-source-0|QUALITY-FRESH-RETEST-20261203-006"
+    },
+    {
+      "event": "START",
+      "kind": "retrieval",
+      "reserved_cli": 0,
+      "reserved_http": 2,
+      "unit": "retrieval|marr-labs-source-1|QUALITY-FRESH-RETEST-20261203-006"
+    },
+    {
+      "actual_cli": 0,
+      "actual_http": 2,
+      "event": "END",
+      "status": "COMPLETED",
+      "unit": "retrieval|marr-labs-source-1|QUALITY-FRESH-RETEST-20261203-006"
+    },
+    {
+      "event": "START",
+      "kind": "retrieval",
+      "reserved_cli": 0,
+      "reserved_http": 2,
+      "unit": "retrieval|drymerge-source-0|QUALITY-FRESH-RETEST-20261203-006"
+    },
+    {
+      "actual_cli": 0,
+      "actual_http": 1,
+      "event": "END",
+      "status": "COMPLETED",
+      "unit": "retrieval|drymerge-source-0|QUALITY-FRESH-RETEST-20261203-006"
+    },
+    {
+      "event": "START",
+      "kind": "retrieval",
+      "reserved_cli": 0,
+      "reserved_http": 2,
+      "unit": "retrieval|drymerge-source-1|QUALITY-FRESH-RETEST-20261203-006"
+    },
+    {
+      "actual_cli": 0,
+      "actual_http": 2,
+      "event": "END",
+      "status": "COMPLETED",
+      "unit": "retrieval|drymerge-source-1|QUALITY-FRESH-RETEST-20261203-006"
+    },
+    {
+      "event": "START",
+      "kind": "evaluator",
+      "reserved_cli": 2,
+      "reserved_http": 0,
+      "unit": "evaluator|marr-labs-fresh-source-reference|QUALITY-FRESH-RETEST-20261203-006"
+    },
+    {
+      "actual_cli": 2,
+      "actual_http": 0,
+      "event": "END",
+      "status": "COMPLETED",
+      "unit": "evaluator|marr-labs-fresh-source-reference|QUALITY-FRESH-RETEST-20261203-006"
+    },
+    {
+      "event": "START",
+      "kind": "pair",
+      "reserved_cli": 16,
+      "reserved_http": 0,
+      "unit": "pair|marr-labs|QUALITY-FRESH-RETEST-20261203-006"
+    },
+    {
+      "actual_cli": 12,
+      "actual_http": 0,
+      "event": "END",
+      "status": "COMPLETED",
+      "unit": "pair|marr-labs|QUALITY-FRESH-RETEST-20261203-006"
+    },
+    {
+      "event": "START",
+      "kind": "evaluator",
+      "reserved_cli": 2,
+      "reserved_http": 0,
+      "unit": "evaluator|marr-labs-single_analyst-report-review|QUALITY-FRESH-RETEST-20261203-006"
+    },
+    {
+      "actual_cli": 0,
+      "actual_http": 0,
+      "event": "END",
+      "status": "FAILED",
+      "unit": "evaluator|marr-labs-single_analyst-report-review|QUALITY-FRESH-RETEST-20261203-006"
+    },
+    {
+      "event": "START",
+      "kind": "evaluator",
+      "reserved_cli": 2,
+      "reserved_http": 0,
+      "unit": "evaluator|marr-labs-committee-report-review|QUALITY-FRESH-RETEST-20261203-006"
+    },
+    {
+      "actual_cli": 1,
+      "actual_http": 0,
+      "event": "END",
+      "status": "FAILED",
+      "unit": "evaluator|marr-labs-committee-report-review|QUALITY-FRESH-RETEST-20261203-006"
+    },
+    {
+      "event": "START",
+      "kind": "evaluator",
+      "reserved_cli": 2,
+      "reserved_http": 0,
+      "unit": "evaluator|marr-labs-single_analyst-critical-check|QUALITY-FRESH-RETEST-20261203-006"
+    },
+    {
+      "actual_cli": 1,
+      "actual_http": 0,
+      "event": "END",
+      "status": "COMPLETED",
+      "unit": "evaluator|marr-labs-single_analyst-critical-check|QUALITY-FRESH-RETEST-20261203-006"
+    },
+    {
+      "event": "START",
+      "kind": "evaluator",
+      "reserved_cli": 2,
+      "reserved_http": 0,
+      "unit": "evaluator|marr-labs-committee-critical-check|QUALITY-FRESH-RETEST-20261203-006"
+    },
+    {
+      "actual_cli": 1,
+      "actual_http": 0,
+      "event": "END",
+      "status": "COMPLETED",
+      "unit": "evaluator|marr-labs-committee-critical-check|QUALITY-FRESH-RETEST-20261203-006"
+    }
+  ],
+  "usage": {
+    "total_cli": 44,
+    "by_kind": {
+      "pair": 24,
+      "evaluator": 20,
+      "retrieval": 0
+    },
+    "http": 13,
+    "unfinished": [],
+    "violations": []
+  },
+  "charged_cli_floor": 44,
+  "charged_source_http_floor": 13,
+  "correction": "Add required floor fields to the same unchanged ledger prefix; prior checkpoint preserved. Preflight failed before any model dispatch."
+}

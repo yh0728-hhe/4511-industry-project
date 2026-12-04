@@ -1,0 +1,34 @@
+{
+  "task_id": "CLAUDE-REGISTRY-COLLECTOR-20261123",
+  "status": "PARTIAL_CLAUDE_DRAFT_COMPLETED_AND_REVIEWED_BY_CODEX",
+  "input_commit": "e5c4df1",
+  "started_utc": "2026-11-24T00:28:11.178182+00:00",
+  "max_cli_invocations": 1,
+  "timeout_seconds": 180,
+  "safe_mode": true,
+  "effort": "low",
+  "allowed_edit_paths": [
+    "src/closed_loop/package_registry.py",
+    "tests/test_package_registry.py"
+  ],
+  "requirements": [
+    "Implement only two NEW allowed files, compact stdlib code. Read package_source.py/npm_source.py/guards.py and HTTPResponse in archive_transport.py if needed. No Bash/network/Git/delegation/model invocation. Root tests/integrates. Constructor/import must not contact network.",
+    "PackageRegistryCollector(request,budget,client,journal_path), explicit injected trusted HTTP client, exact bound CallBudget required. Exclusive new journal path (no reuse), append+flush+fsync intent BEFORE each HTTP dispatch; never raw body/prompt/credentials in journal, public URL/status/hash okay. collect(package_name,artifact_format) one attempt per instance, no retries/fallback/alternate registries. Return None for404/no eligible historical artifact (unknown, not company failure); otherwise dict artifact_bytes,file_metadata,expected_package,artifact_format, after existing verifier validates artifact. Invalid artifact/proof terminal BudgetStopped sanitized cause. No current descriptions/README in output.",
+    "Each physical GET must reserve budget.search individually and respect remaining deadline, including error attempts. HTTP client .get(url,timeout,max_bytes,check_deadline) returns HTTPResponse(status,url,headers,body). Timeout <=15s/remaining. Metadata cap8MB, artifact cap1MB wheel/3MB npm. Require response.url exact requested; reject redirects rather than hidden followups. 403/429 terminal shared-budget causes REGISTRY_ACCESS_RESTRICTED/REGISTRY_RATE_LIMITED; exceptions/invalid response stop budget, preserve existing stop cause. Stop before request2 if expired. Durable journal failure means zero dispatch or terminal stop after prior attempt.",
+    "Only unscoped package names lowercase regex [a-z0-9][a-z0-9._-]* (no dotdot). Metadata GET exactly https://pypi.org/pypi/NAME/json for wheel, https://registry.npmjs.org/NAME for npm. Parse JSON strict UTF8 duplicate keys rejected. PyPI select latest uploaded aware-timestamp <=request.as_of, non-yanked bdist_wheel <=1MB, filename tie break; use original file record for verify_wheel_source. npm select latest aware publish timestamp <=cutoff among versions, version tie-break; normalize {name,version,published,dist} for verify_npm_source. Never use latest readme/description or outcome data. Before artifact GET validate exact HTTPS host/path: PyPI files.pythonhosted.org /packages/ no userinfo/query/fragment/port/percent/dotdot; npm exact registry.npmjs.org/NAME/-/NAME-VERSION.tgz. No unrestricted host requests even if metadata is hostile.",
+    "Provide RegistryHTTPClient with zero retries/redirects, only those3 HTTPS hosts and safe paths, Accept-Encoding identity. Stream bounded response bytes with deadline checks. Preserve artifact bytes EXACTLY, including gzip magic in .tgz: NEVER auto-decompress. Reject HTTP Content-Encoding other than identity/empty to avoid hash ambiguity. Return HTTPError statuses as HTTPResponse, sanitize other transport failures. No implicit client/default auth.",
+    "Tests fake HTTP only/invented packages: valid two-GET collection through verifier (reuse invented tarball fixture if convenient); expired budget0dispatch;403/4291dispatch and sharedstop;404noartifact;postcutoff no GET2;wrong artifact host noGET2; hashcorruption rejected;changed served URL; existing journal refuses; repeatedcollect no extra calls. No real network/model tests. End with tests NOT RUN report."
+  ],
+  "error_type": "TimeoutExpired",
+  "worker_status": "WORKER_FAILED_NO_RETRY",
+  "reviewer": "Codex",
+  "reviewed_utc": "2026-11-24T00:37:37.478392+00:00",
+  "reviewer_changes": [
+    "Strict host/path and raw artifact-byte preservation tests",
+    "Close single-use journals and serialize collection",
+    "Reject artifact URL before download without older-version fallback",
+    "Sanitize unexpected exceptions and preserve first stop reason",
+    "Check shared deadline after HTTP response",
+    "Complete16 offline tests and integrate shared runner budget"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "purpose": "CLAUDE_ACQUISITION_CODE_DIAGNOSIS",
+  "actual_outer_calls": 1,
+  "new_paid_api_requests": 0,
+  "source_HTTP": 0,
+  "quality_gate_passed": false,
+  "prompt_sha256": "8778e43efe527654f6263e59260286ca35679651778f3bcb18da9c58fd7b2b54",
+  "returncode": 0,
+  "status": "RETURNED",
+  "elapsed_seconds": 97.313,
+  "codex_review_complete": true,
+  "raw_response_sha256": "40416dd5c97c75249e608b80d28a9c5cf4f1b7e076dc00368c3a58e012568f67",
+  "accepted_findings": [
+    "Inspect actual per-provider receipts before diagnosing no evidence.",
+    "Diagnose source selection and historical capture availability before changing transport or budgets."
+  ],
+  "unverified_or_corrected_claims": [
+    "Alai CALL_CAP is a shared-category cap; two model calls do not prove model cap exhaustion.",
+    "Firebender five direct HTTP requests returned200 CDX index responses, not five downloaded publisher bodies.",
+    "Existing publisher_attempts already distinguishes NO_ELIGIBLE_RETURNED_CAPTURE; do not add duplicate diagnostics blindly.",
+    "Do not infer temporal/identity gate rejection when no eligible capture body was returned."
+  ],
+  "firebender_trace_verified": {
+    "direct_index_requests": 5,
+    "http_statuses": [
+      200,
+      200,
+      200,
+      200,
+      200
+    ],
+    "publisher_receipts": 0,
+    "publisher_attempt_status": "NO_ELIGIBLE_RETURNED_CAPTURE",
+    "gate_rejection_proven": false
+  },
+  "next_task": "Inspect official-domain seed use and managed discovery candidate ranking; prospective change only, preserve exposed-case records and quality gates."
+}

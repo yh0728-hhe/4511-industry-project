@@ -134,6 +134,20 @@ class VerifiedEvidencePairTests(unittest.TestCase):
             source_items=(market,),output_dir=self.root,backend_factory=factory,approved=True)
         args.update(updates);return execute_verified_evidence_pair(**args)
 
+    def test_prospective_baseline_profile_is_bound_to_plan_and_actual_prompt(self):
+        from closed_loop.single_analyst import SOURCE_SPECIFIC_CANDIDATE_PROFILE,SOURCE_SPECIFIC_CANDIDATE_INSTRUCTION
+        from closed_loop.contracts import digest
+        result=self.run_case(baseline_instruction_profile=SOURCE_SPECIFIC_CANDIDATE_PROFILE)
+        plan=json.loads((self.root/'plan.json').read_text());raw=json.loads((self.root/'single_analyst_raw.json').read_text())
+        self.assertEqual(plan['baseline_instruction_profile'],SOURCE_SPECIFIC_CANDIDATE_PROFILE)
+        self.assertEqual(plan['baseline_instruction_sha256'],digest(SOURCE_SPECIFIC_CANDIDATE_INSTRUCTION))
+        self.assertEqual(raw['instruction_sha256'],plan['baseline_instruction_sha256'])
+        self.assertEqual(raw['instruction_profile'],plan['baseline_instruction_profile'])
+        self.assertEqual(result['arms'][0]['evidence_sha256'],result['arms'][1]['evidence_sha256'])
+        self.assertFalse(result['semantic_support_certified'])
+    def test_unknown_baseline_profile_fails_before_source_or_backend(self):
+        with self.assertRaises(ValueError):self.run_case(baseline_instruction_profile='unknown')
+        self.assertFalse(self.root.exists());self.assertEqual(self.factories,[])
     def test_multiple_verified_sources_reach_both_arms(self):
         items=(source('market-2024','market','SYNTHETIC_MARKET_CONTEXT'),source('tech-2024','technology','SYNTHETIC_TECH_CONTEXT'))
         result=self.run_case(source_items=items)

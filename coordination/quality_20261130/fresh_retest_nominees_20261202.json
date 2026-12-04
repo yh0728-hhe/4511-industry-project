@@ -1,0 +1,50 @@
+{
+  "status": "IDENTITY_ONLY_NOMINEES_PENDING_RECORD_EXPOSURE_CHECK",
+  "intent_sha256": "b4d3c637d2c68d01a294f0eebd605e274409b5b69645ecaa75e4cf4396829338",
+  "seed": "QUALITY-ACCEPTANCE-20261130-001:identity-only-heldout-v1",
+  "identity_csv_sha256": "9ac6b85e33e7f57b301a0b3acdd4e75a98642e4c781b3ca7a2e37639aa4b51fd",
+  "excluded_refs": [
+    "abel",
+    "adagy-robotics",
+    "aedilic",
+    "aether-energy",
+    "agenthub",
+    "agentic-labs-2",
+    "aidy",
+    "airfront",
+    "alacrity",
+    "alai",
+    "amber-ai",
+    "anaphero",
+    "attunement",
+    "corefin",
+    "danswer",
+    "hatchet-2",
+    "lantern-2",
+    "million-js",
+    "resonance",
+    "zep-ai"
+  ],
+  "cases": [
+    {
+      "company_ref": "marr-labs",
+      "name": "Marr Labs",
+      "domain": "www.marrlabs.com",
+      "yc_url": "https://www.ycombinator.com/companies/marr-labs",
+      "original_declared_url": "https://www.marrlabs.com/"
+    },
+    {
+      "company_ref": "drymerge",
+      "name": "DryMerge",
+      "domain": "www.drymerge.com",
+      "yc_url": "https://www.ycombinator.com/companies/drymerge",
+      "original_declared_url": "https://www.drymerge.com"
+    }
+  ],
+  "source_availability": "NOT_INSPECTED_FOR_SELECTION",
+  "independent_sources_ready": false,
+  "candidate_version_frozen": false,
+  "new_model_calls": 0,
+  "new_HTTP": 0,
+  "quality_gate_passed": false
+}

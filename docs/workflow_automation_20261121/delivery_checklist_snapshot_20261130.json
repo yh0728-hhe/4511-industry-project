@@ -1,0 +1,66 @@
+{
+  "as_of": "2026-11-30",
+  "source_commit": "46e7a956aef3808c20149b756493568408d30018",
+  "completed": 12,
+  "pending": 20,
+  "not_effort_percentage": true,
+  "independent_export": {
+    "status": "ISOLATED_VENV_EXPORTED_SOURCE_PASSED",
+    "source_commit": "46e7a956aef3808c20149b756493568408d30018",
+    "same_host": true,
+    "clean_os": false,
+    "isolated_python_flags": [
+      "-I",
+      "-S"
+    ],
+    "pip_installed": false,
+    "site_packages_used": false,
+    "original_scratch_required": false,
+    "list_count": 239,
+    "held": 1,
+    "tests": 21,
+    "model_calls": 0,
+    "source_http": 0,
+    "Y_changed": false
+  },
+  "mcp_stdio_prototype": {
+    "status": "OFFICIAL_MCP_STDIO_HANDSHAKE_AND_READ_TOOLS_PASSED",
+    "sdk": "2.3.0",
+    "tool_count": 5,
+    "company_count": 239,
+    "held": 1,
+    "model_calls": 0,
+    "auth_checks": 0,
+    "source_http": 0,
+    "server_session_closed": true,
+    "remote_deployment": false,
+    "Y_changed": false
+  },
+  "mcp_delivery_complete": false,
+  "mcp_source_committed": false,
+  "remote_deployment": false,
+  "analysis_accuracy_established": false,
+  "Y": {
+    "financing": 153,
+    "composite": 164,
+    "cohort": 240,
+    "unknown": 76,
+    "verified_financing_negatives": 0
+  },
+  "current_next": [
+    "C01",
+    "C04",
+    "D01",
+    "D02",
+    "D03"
+  ],
+  "user_help": [
+    "Jeff interface/account preference",
+    "teammate independent trial and evidence review",
+    "presentation requirements"
+  ],
+  "source_ci": {
+    "run_id": 46535674767,
+    "conclusion": "success"
+  }
+}

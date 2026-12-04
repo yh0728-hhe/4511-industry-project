@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-02",
+  "authority": "USER_STEERING_IN_CURRENT_CONVERSATION",
+  "user_request": "你们自己判断吧，因为在正式跑的过程中jeff也不会自己一个个来看信息来源呀",
+  "interpretation": "Human line-by-line review is not required from Jeff or teammates to keep development moving. Prepare an automated evaluation variant; do not impersonate independent human review.",
+  "runtime_user_source_review_required": false,
+  "human_review_remains_optional": true,
+  "reference_mode": "Source-first AI reference preparation, separate blinded AI review and deterministic provenance/span validation; public human-labelled benchmarks used for evaluator calibration when available.",
+  "claims_policy": [
+    "AI review is not human gold",
+    "Do not report automated agreement as investment prediction accuracy",
+    "Same-provider reviewers may share biases",
+    "Legacy public benchmark results are development/calibration evidence, not current startup-quality accuracy"
+  ],
+  "old_protocol_immutable": true,
+  "old_protocol_id": "QUALITY-ACCEPTANCE-20261130-001",
+  "new_protocol_status": "REVISION_REQUIRED_BEFORE_FORMAL_EVALUATION",
+  "must_preserve": [
+    "historical cutoff and Y semantics",
+    "frozen original-identity split and exposure records",
+    "all unavailable and rejected source outcomes",
+    "actual7sourceHTTP already consumed",
+    "same aggregate48outerCLI and8sourceHTTP ceilings without reset",
+    "no automatic retry of sealed units",
+    "no held-out prompt tuning"
+  ],
+  "formal_evaluation_dispatched": false,
+  "quality_gate_passed": false
+}

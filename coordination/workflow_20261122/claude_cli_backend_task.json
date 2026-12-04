@@ -1,0 +1,39 @@
+{
+  "task_id": "CLAUDE-TYPED-CLI-BACKEND-20261122",
+  "status": "REVIEWED_VALIDATED",
+  "assignee": "actual local Claude Code CLI",
+  "input_commit": "3a723c9",
+  "started_utc": "2026-11-22T22:03:13.433450+00:00",
+  "deadline_utc": "2026-11-22T22:18:13.433459+00:00",
+  "max_invocations": 1,
+  "max_invocation_seconds": 420,
+  "external_HTTP_or_experiment_API_calls": 0,
+  "allowed_edit_paths": [
+    "src/closed_loop/cli_backend.py",
+    "tests/test_cli_backend.py"
+  ],
+  "requirements": [
+    "Create a small explicit Claude Code CLI backend implementing generate(schema,messages,temperature) compatible with NativeBinding. Read native_support.py, openai_backend.py pure schema_for/decode_as functions and guards.py only as needed. No SDK/key/new service/network in this task.",
+    "Constructor must take exact shared CallBudget, explicit executable path, explicit model_id, explicit maximum CLI process count and injected executor seam for tests; constructing/importing must launch nothing. No default model/client. Require a caller-approved opt-in to actual subscription CLI usage. Shared budget must never be replaced/reset.",
+    "Before each actual CLI process, check deadline and reserve model budget exactly once; own call_budget attribute means NativeBinding will not double-reserve. Failed/timeout/malformed calls consume attempts and stop on error, no retries/fallback. Physical process count is NOT exact inner inference/API request count or a USD cap; expose this limitation.",
+    "Use --safe-mode --permission-mode dontAsk --tools empty --disable-slash-commands --no-session-persistence --output-format json --json-schema schema_for(schema) --model explicit-model-id -p; feed prompts through stdin rather than unbounded Windows argv. Tools/delegation/browser forbidden. Do not read credentials or inject keys. Host CLI auth/billing is caller environment; never promise subscription billing just from class name.",
+    "Parse actual Claude JSON envelope, require successful non-error result; use structured_output dict or strict JSON result then decode_as(schema,...). On genuine error envelope quota result stop CLI_QUOTA_EXHAUSTED; successful answer containing quota words is not a quota error. Return typed dataclasses; malformed result is terminal BudgetStopped with sanitized code, never include stdout/stderr/provider exception text in errors.",
+    "Record durable dispatch intent before executor (explicit private journal path, refuse an existing journal rather than resetting attempts), metadata-only attempt IDs/schema/prompt hash/model ID/count/status; actual usage if known, unknown when missing. Avoid storing full prompts/responses or credentials in journal.",
+    "Default process executor must enforce min(shared remaining deadline, explicit per-call timeout); on timeout kill/reap its owned process tree. Inject fake executor tests, no actual model/HTTP during this coding task. Bound input bytes before dispatch. Never enable schedule or recover quota automatically.",
+    "Tests: import/constructor zero dispatch; typed success; NativeBinding single reservation; request cap/deadline; failed call consumes attempts; malformed and quota errors terminal; successful quota mention not false quota; prior journal cannot reset; prompt oversized no dispatch; no raw exception/secret in surfaced errors. Do not edit any other file, run commands/delegate, commit or push. Codex root tests/reviews/integrates after you stop."
+  ],
+  "worker_pid": 30984,
+  "attempts": 1,
+  "worker_status": "EXIT_0",
+  "reviewer_test_result": "14basic_tests_passed",
+  "review_findings": [
+    "--tools empty must be --tools actual-empty-string",
+    "Nonzero process exit ignored",
+    "Exceptions do not stop shared budget",
+    "Timeout only kills parent, not owned process tree",
+    "Journal creation races and no fsync",
+    "No actual usage stored"
+  ],
+  "no_further_model_calls": true,
+  "reviewed_utc": "2026-11-23T19:41:22.090146+00:00"
+}

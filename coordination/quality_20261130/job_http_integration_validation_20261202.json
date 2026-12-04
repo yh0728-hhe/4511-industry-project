@@ -1,0 +1,42 @@
+{
+  "status": "LOCAL_HTTP_ADAPTER_AND_INJECTED_ENGINE_INTEGRATION_VERIFIED",
+  "implementation_actor": "Codex local implementation; no Claude inference in this stage",
+  "code_sha256": "6972ea573b98bf80210051f01d64792387b8850bbb21062de14c108750fbe346",
+  "tests_sha256": "5c4af792792d605094a03281f45fc59b7984f3cba7c631cfa52c0eab32a0c85b",
+  "targeted_HTTP_tests": 7,
+  "real_job_service_and_engine_used": true,
+  "model_and_external_source_IO": "SYNTHETIC_INJECTED",
+  "temporary_loopback_HTTP_used": true,
+  "listener_threads_joined_in_tests": true,
+  "service_drain_checked_in_integration_test": true,
+  "full_offline_suite": {
+    "run": 1417,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 2,
+    "seconds": 47.89
+  },
+  "new_actual_model_calls": 0,
+  "new_external_source_HTTP": 0,
+  "campaign_charged_CLI": 24,
+  "campaign_source_HTTP": 7,
+  "new_phase_budget_approval_received": false,
+  "persistent_server_left_running": false,
+  "browser_page_implemented": false,
+  "remote_Jeff_link_available": false,
+  "quality_gate_passed": false,
+  "Y_changed": false,
+  "CI_observation": {
+    "commit": "cb7d791c43fa40a5fefb34c2aa3e12ed8bd1b2da",
+    "connector_event": "push",
+    "returned_runs": 0,
+    "latest_CI_pass_verified": false,
+    "root_cause": "UNKNOWN"
+  },
+  "PR_observation": {
+    "private_PR": 2,
+    "state": "open",
+    "mergeable": true,
+    "merged": false
+  }
+}

@@ -13,6 +13,7 @@ from pathlib import Path
 
 from .cli_backend import ProcessExecutor
 from .guards import BudgetStopped
+from .source_process_errors import completed_source_timeout
 from .package_registry import RegistryTransportError, RegistryTransportTimeout, registry_url_allowed, _reject_duplicate_keys
 
 _SRC_ROOT = str(Path(__file__).resolve().parent.parent)
@@ -64,6 +65,8 @@ class IsolatedRegistryHTTPClient:
     @staticmethod
     def _parse_response(returncode, stdout, url, max_bytes):
         if type(returncode) is not int or returncode != 0:
+            if completed_source_timeout(returncode,stdout,worker='registry'):
+                raise RegistryTransportTimeout('REGISTRY_REQUEST_TIMEOUT')
             raise RegistryTransportError('HTTP_TRANSPORT_ERROR')
         if not isinstance(stdout, bytes) or len(stdout) > 2 * max_bytes + 131072:
             raise RegistryTransportError('HTTP_TRANSPORT_ERROR')

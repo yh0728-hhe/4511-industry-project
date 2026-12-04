@@ -1,0 +1,21 @@
+{
+  "status": "TARGETED_SDK_CONTRACT_TESTS_PASSED",
+  "sdk": "mcp==2.3.0",
+  "tests": 7,
+  "seconds": 3.716,
+  "checks": [
+    "ordinary worker stdout does not corrupt stdio",
+    "nonboolean usage confirmation rejected before submit",
+    "unknown real-service job ID sanitized",
+    "real-service EOF cleanup",
+    "offline complete-engine report retrieval"
+  ],
+  "files": {
+    "src\\closed_loop\\job_mcp.py": "a956ddae26aa2deb08d9e32a6fb904d724732c45582cfce9eeb6de70a1b5fd05",
+    "tests\\test_job_mcp.py": "29e09bb848393f8a5e669aa913c4b93cb4185eff0cb52b8b95e018ffae0694f1"
+  },
+  "research_model_calls": 0,
+  "company_source_HTTP": 0,
+  "analysis_quality_accepted": false,
+  "remote_CI_verified": false
+}

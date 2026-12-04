@@ -1,0 +1,46 @@
+{
+  "protocol_id": "QUALITY-ACCEPTANCE-20261130-001",
+  "protocol_sha256": "d1d97790c0a69e8308f3bf326d0027f10dd27c18a59f117ea78c82bb2be90b60",
+  "checkpoint_utc": "2026-12-02T05:29:41.762990+00:00",
+  "ledger_relative_path": "results/scratch/workflow_20261130/quality_campaign_001/budget.jsonl",
+  "ledger_prefix_bytes": 646,
+  "ledger_prefix_sha256": "6d5998d2f8d8d1c127a64e905f1e14d4ed1b2bd853acbe381623d0be5cbcd8e5",
+  "committed_event_count": 4,
+  "charged_cli_floor": 0,
+  "charged_source_http_floor": 7,
+  "protocol_source_http_cap": 8,
+  "remaining_source_http": 1,
+  "events": [
+    {
+      "event": "START",
+      "kind": "retrieval",
+      "reserved_cli": 0,
+      "reserved_http": 4,
+      "unit": "retrieval|heldout-source-preparation|QUALITY-ACCEPTANCE-20261130-001"
+    },
+    {
+      "actual_cli": 0,
+      "actual_http": 4,
+      "event": "END",
+      "status": "COMPLETED",
+      "unit": "retrieval|heldout-source-preparation|QUALITY-ACCEPTANCE-20261130-001"
+    },
+    {
+      "event": "START",
+      "kind": "retrieval",
+      "reserved_cli": 0,
+      "reserved_http": 4,
+      "unit": "retrieval|heldout-official-site-preparation|QUALITY-ACCEPTANCE-20261130-001"
+    },
+    {
+      "actual_cli": 0,
+      "actual_http": 3,
+      "event": "END",
+      "status": "COMPLETED",
+      "unit": "retrieval|heldout-official-site-preparation|QUALITY-ACCEPTANCE-20261130-001"
+    }
+  ],
+  "purpose": "Carry the actually consumed source preparation budget across worktrees; never create an empty replacement ledger.",
+  "integration_status": "CHECKPOINT_SAVED_RUNNER_ENFORCEMENT_STILL_REQUIRED",
+  "dispatch_authorized": false
+}

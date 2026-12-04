@@ -13,6 +13,7 @@ from urllib.parse import urlencode, urlparse,urljoin
 import urllib.error
 import urllib.request
 import zlib
+import ssl
 import re
 from threading import RLock
 from functools import wraps
@@ -24,6 +25,26 @@ from .guards import BudgetStopped, SourceCandidate, VerifiedRecord
 
 class RetrievalFailed(RuntimeError):
     pass
+
+
+ARCHIVE_DIAGNOSTIC_CODES=frozenset({
+    'BODY_LIMIT','DECOMPRESSED_BODY_LIMIT_OR_INVALID','HOST_NOT_ALLOWED',
+    'TIMEOUT','TLS_CERTIFICATE_VERIFICATION_FAILED','TLS_ERROR','URL_ERROR',
+    'DECOMPRESSION_ERROR','NETWORK_IO_ERROR','UNCLASSIFIED_TRANSPORT_FAILURE'})
+
+
+def _transport_diagnostic_code(exc):
+    """Fixed categories only; exception messages/URLs never enter diagnostics."""
+    if isinstance(exc,urllib.error.URLError):
+        if not isinstance(exc.reason,BaseException):return 'URL_ERROR'
+        exc=exc.reason
+    if isinstance(exc,ssl.SSLCertVerificationError):return 'TLS_CERTIFICATE_VERIFICATION_FAILED'
+    if isinstance(exc,ssl.SSLError):return 'TLS_ERROR'
+    if isinstance(exc,TimeoutError):return 'TIMEOUT'
+    if isinstance(exc,zlib.error):return 'DECOMPRESSION_ERROR'
+    if isinstance(exc,urllib.error.URLError):return 'URL_ERROR'
+    if isinstance(exc,OSError):return 'NETWORK_IO_ERROR'
+    return 'UNCLASSIFIED_TRANSPORT_FAILURE'
 
 
 class ArchiveRestricted(BudgetStopped):
@@ -84,7 +105,10 @@ class ArchiveHTTPClient:
             return HTTPResponse(exc.code,url,dict(exc.headers),b'')
         except RetrievalFailed:raise
         except BudgetStopped:raise
-        except Exception:raise RetrievalFailed('HTTP_TRANSPORT_ERROR') from None
+        except Exception as exc:
+            failure=RetrievalFailed('HTTP_TRANSPORT_ERROR')
+            failure.diagnostic_code=_transport_diagnostic_code(exc)
+            raise failure from None
 
 
 class VisibleText(HTMLParser):
@@ -203,6 +227,10 @@ class ArchivedWebsiteProvider:
         except (ValueError,TypeError,UnicodeDecodeError):
             self.attempts.append(dict(status='INVALID_CDX_RESPONSE'));return None
 
+    def _archive_text(self,body,subject,original):
+        """Default remains visible text; trusted explicit format adapters only."""
+        return visible_text(body)
+
     def _replay(self,subject,capture,allow_reindex=True,redirected_from=None):
         when,ts,original=capture
         requested='https://web.archive.org/web/'+ts+'id_/'+original
@@ -236,7 +264,7 @@ class ArchivedWebsiteProvider:
             self.attempts.append(dict(status='MISSING_MEMENTO_HEADER'));return None
         if served!=when or response.url!=requested:
             self.attempts.append(dict(status='REPLAY_IDENTITY_OR_CAPTURE_MISMATCH'));return None
-        try:text=visible_text(response.body)
+        try:text=self._archive_text(response.body,subject,original)
         except UnicodeDecodeError:
             self.attempts.append(dict(status='UNSUPPORTED_TEXT_ENCODING'));return None
         if len(text)<80 or any(marker in text.lower() for marker in (

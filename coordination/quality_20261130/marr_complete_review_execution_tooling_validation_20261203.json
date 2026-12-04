@@ -1,0 +1,45 @@
+{
+  "status": "EXECUTION_TOOLING_VERIFIED_ALLOCATION_APPROVAL_PENDING",
+  "freeze_path": "coordination/quality_20261130/marr_complete_review_execution_freeze_20261203.json",
+  "freeze_sha256": "991ca411cc7daf97aa11c3bb94165ccc3d8fe59fcf77dcb4304e3b678935576e",
+  "runtime_source_files_bound": 115,
+  "offline_tests": {
+    "run": 1528,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 8,
+    "seconds": 26.09,
+    "log": "results/scratch/workflow_20261130/full_suite_20261203_development_execution.log",
+    "sha256": "c9dbf800c9a01ba80e0d677b99d20afaee81fed9515a970ba1c6e7c394c082df"
+  },
+  "targeted_execution_tests": 5,
+  "targeted_authorization_tests": 7,
+  "fixture_annotations_are_not_quality_labels": true,
+  "actual_production_no_approval_probe": {
+    "exit_code": 1,
+    "response": {
+      "status": "REALLOCATION_PREFLIGHT_REJECTED_NO_MODEL_CONSTRUCTED",
+      "model_calls": 0,
+      "source_HTTP": 0
+    }
+  },
+  "original_ledger_unchanged": true,
+  "ledger_sha256": "5ed0f3f61b7cbe7811a8b1eb1b5dbf031421a8e938e655bdeda4cb0e8e19fdec",
+  "usage": {
+    "total_cli": 52,
+    "by_kind": {
+      "pair": 24,
+      "evaluator": 28,
+      "retrieval": 0
+    },
+    "http": 13,
+    "unfinished": [],
+    "violations": []
+  },
+  "new_model_calls": 0,
+  "new_source_HTTP": 0,
+  "authorization_file_created": false,
+  "semantic_diagnostic_executed": false,
+  "whole_workflow_accuracy": null,
+  "quality_gate_passed": false
+}

@@ -1,0 +1,47 @@
+{
+  "status": "SUPERSEDED_BY_COMPLETED_PRIVATE_GITHUB_RUNNER_PROBES",
+  "collection": "CC-MAIN-2024-10",
+  "as_of": "2024-04-04T23:59:59Z",
+  "targets": [
+    {
+      "company_id": "agenthub",
+      "name": "AgentHub",
+      "domain": "agenthub.dev",
+      "original_url": "https://www.agenthub.dev/",
+      "timestamp": "20240302075821",
+      "length": 3598,
+      "offset": 615755361,
+      "filename": "crawl-data/CC-MAIN-2024-10/segments/1707947475757.50/warc/CC-MAIN-20240302052634-20240302082634-00381.warc.gz",
+      "digest": "K6LB3RHRWMWGHZSLBFZPWFIJT4EJA4KY",
+      "archive_url": "https://data.commoncrawl.org/crawl-data/CC-MAIN-2024-10/segments/1707947475757.50/warc/CC-MAIN-20240302052634-20240302082634-00381.warc.gz",
+      "range_header": "bytes=615755361-615758958",
+      "disposition": "HELD_INSUFFICIENT_STATIC_IDENTITY_CONTENT",
+      "evidence": "data/metadata/workflow_20261121/cloud_agenthub_independent_review_20261128.json"
+    },
+    {
+      "company_id": "danswer",
+      "name": "Danswer",
+      "domain": "danswer.ai",
+      "original_url": "https://www.danswer.ai/",
+      "timestamp": "20240227194051",
+      "length": 11316,
+      "offset": 713252897,
+      "filename": "crawl-data/CC-MAIN-2024-10/segments/1707947474686.54/warc/CC-MAIN-20240227184934-20240227214934-00216.warc.gz",
+      "digest": "QZK3FC7JYVTZIK36K3WQPUKW5F6R3UHW",
+      "archive_url": "https://data.commoncrawl.org/crawl-data/CC-MAIN-2024-10/segments/1707947474686.54/warc/CC-MAIN-20240227184934-20240227214934-00216.warc.gz",
+      "range_header": "bytes=713252897-713264212",
+      "disposition": "MECHANICALLY_ADMITTED_NOT_CLAIM_TRUTH",
+      "evidence": "data/metadata/workflow_20261121/cloud_danswer_independent_review_20261128.json"
+    }
+  ],
+  "max_total_range_requests": 2,
+  "max_seconds_per_target": 30,
+  "concurrency": 1,
+  "retries": false,
+  "alternate_hosts": false,
+  "source_admission_allowed": false,
+  "original_muse_task_dispatched": false,
+  "do_not_execute": true,
+  "superseded_on": "2026-11-28",
+  "completed_via": "Two bounded independent private GitHub runner acquisitions, not Muse and not a retry of the original local timeouts."
+}

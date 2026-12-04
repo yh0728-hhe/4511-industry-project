@@ -1,0 +1,12 @@
+{
+  "status": "PROTOCOL_AND_CASE_PREPARATION_VERIFIED_NOT_QUALITY_PASS",
+  "protocol_id": "QUALITY-ACCEPTANCE-20261130-001",
+  "readiness_run": "quality-protocol-20261130-049",
+  "six_stages_passed": true,
+  "focused_metric_tests": 7,
+  "new_company_model_calls": 0,
+  "new_source_http": 0,
+  "independent_references_completed": 0,
+  "quality_gate_passed": false,
+  "original_sealed_experiments_restarted": false
+}

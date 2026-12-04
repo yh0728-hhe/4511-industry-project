@@ -1,0 +1,41 @@
+{
+  "status": "PASSIVE_READINESS_BLOCKED_NO_DISPATCH",
+  "candidate_commit": "0934b2ff5a925cf5e53083daa3254f00377d3cae",
+  "ledger_sha256": "5ed0f3f61b7cbe7811a8b1eb1b5dbf031421a8e938e655bdeda4cb0e8e19fdec",
+  "ledger_bytes": 8847,
+  "charged_usage": {
+    "total_cli": 52,
+    "by_kind": {
+      "pair": 24,
+      "evaluator": 28,
+      "retrieval": 0
+    },
+    "http": 13,
+    "unfinished": [],
+    "violations": []
+  },
+  "recorded_actual_cli": 47,
+  "ready_problems": [],
+  "remaining_evaluator_allocation": 0,
+  "blockers": [
+    "EVALUATOR_ALLOCATION_EXHAUSTED",
+    "DATED_REAL_REFERENCE_NOT_EXECUTED",
+    "COMPLETE_REPORT_CLASSIFIER_AND_AUDITOR_SEMANTICS_UNVERIFIED",
+    "NO_SUFFICIENT_UNEXPOSED_SOURCE_REFERENCE_CASE",
+    "DOMAIN_SPECIFIC_FOUR_CLASS_CALIBRATION_INCOMPLETE"
+  ],
+  "next_executable_without_new_model_budget": [
+    "Preserve current inputs and CI evidence",
+    "Prepare a prospective allocation decision without modifying the frozen protocol",
+    "Prepare source-only sufficient unexposed-case plan before a separate approved run"
+  ],
+  "forbidden_shortcuts": [
+    "Do not classify evaluator calls as pair calls",
+    "Do not reset failed reservations",
+    "Do not relabel exposed development cases as cold tests",
+    "Do not infer quality from MCP connection or regression count"
+  ],
+  "source_HTTP_this_block": 0,
+  "model_calls_this_block": 0,
+  "quality_gate_passed": false
+}

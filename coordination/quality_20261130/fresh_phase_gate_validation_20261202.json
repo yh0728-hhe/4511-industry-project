@@ -1,0 +1,38 @@
+{
+  "status": "PASSIVE_PROSPECTIVE_PHASE_GATE_VERIFIED_APPROVAL_STILL_MISSING",
+  "code_sha256": "43ef2cefffb7db7343a8cf7da7f3fc4aaa6ff3932e5c872e9e6ad991365367b8",
+  "tests_sha256": "e04c975e4df22b5889950c3aa2f8c797009059389e6807ce20b75ebb28bb8cf6",
+  "targeted_tests": 7,
+  "full_offline_suite": {
+    "run": 1435,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 2,
+    "seconds": 26.638
+  },
+  "real_pending_preflight": {
+    "status": "REAL_WORKTREE_APPROVAL_PREFLIGHT_REFUSED_WITHOUT_MUTATION",
+    "reason": "EXPLICIT_FRESH_PHASE_APPROVAL_REQUIRED",
+    "authorization_file_exists": false,
+    "real_authorization_created": false,
+    "ledger_sha256_unchanged": "5fde2ae6ac5fbc274af27f9041bdca3aceb26e5ad3f7e1f3355f44b48b6d0333",
+    "source_or_report_bodies_read": false,
+    "new_model_calls": 0,
+    "new_source_HTTP": 0,
+    "current_caps_unchanged": {
+      "CLI": 48,
+      "source_HTTP": 8
+    },
+    "quality_gate_passed": false
+  },
+  "synthetic_approval_only_in_temporary_test_directories": true,
+  "real_authorization_created": false,
+  "new_protocol_or_budget_activated": false,
+  "quality_gate_passed": false,
+  "limitations": [
+    "A local declaration cannot authenticate a user; actual chat consent and host approval remain necessary",
+    "Budget/scope preflight does not establish source/reference/candidate readiness",
+    "Original protocols and thresholds remain immutable; no review of legacy reports is authorized",
+    "Newer run progress still needs its latest saved bindings and no-rerun output guards before any resume"
+  ]
+}

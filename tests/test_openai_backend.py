@@ -48,6 +48,19 @@ class BackendTests(unittest.TestCase):
         self.assertIsInstance(value.tasks[0],PlannedResearch)
         with self.assertRaises(ValueError):decode_as(LeadPlanOutput,{'tasks':[],'funding_total':10})
 
+    def test_typing_optional_and_union_match_builtin_union_schema(self):
+        from dataclasses import dataclass
+        from typing import Optional,Union
+        @dataclass
+        class LegacySchema:
+            verdict: Optional[str]
+            value: Union[str,int]
+        schema=schema_for(LegacySchema)
+        self.assertEqual(schema['properties']['verdict'],schema_for(str | None))
+        self.assertEqual(decode_as(LegacySchema,{'verdict':None,'value':3}),LegacySchema(None,3))
+        with self.assertRaises(ValueError):decode_as(LegacySchema,{'verdict':None,'value':True})
+        with self.assertRaises(ValueError):decode_as(LegacySchema,{'verdict':[], 'value':3})
+
     def test_fake_sdk_request_is_metered_and_capped(self):
         backend,sdk,money,budget=setup()
         output=backend.generate(ArgumentCritique,[HumanMessage('fixture')],0)

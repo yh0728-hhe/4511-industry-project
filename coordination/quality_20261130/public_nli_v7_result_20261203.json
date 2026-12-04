@@ -1,0 +1,40 @@
+{
+  "status": "COMPLETE",
+  "expected": 8,
+  "graded": 8,
+  "missing_case_ids": [],
+  "correct": 6,
+  "accuracy": 0.75,
+  "correct_over_all_expected": 0.75,
+  "confusion": {
+    "true_supported": 3,
+    "false_supported": 1,
+    "true_not_supported": 3,
+    "false_not_supported": 1
+  },
+  "by_source": {
+    "15111": {
+      "expected": 4,
+      "graded": 4,
+      "correct": 2
+    },
+    "15302": {
+      "expected": 4,
+      "graded": 4,
+      "correct": 4
+    }
+  },
+  "quality_gate_passed": false,
+  "scope": "Balanced public binary whole-response NLI only; not startup analysis accuracy",
+  "source_protocol": "QUALITY-PUBLIC-NLI-FRESH-20261203-007B",
+  "source_count": 2,
+  "balance": "4human-supported/4human-not-supported",
+  "version_bound": true,
+  "company_analysis_accuracy": null,
+  "atomic_decomposition_accuracy": null,
+  "critical_class_reliability": null,
+  "minimum16company_specific_items_not_met": true,
+  "new_model_calls": 2,
+  "new_HTTP": 0,
+  "full_workflow_quality_gate_passed": false
+}

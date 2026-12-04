@@ -51,7 +51,7 @@ class DiscoveryRunnerTests(unittest.TestCase):
         self.run_case()
         baseline=json.loads((self.root/'plan.json').read_text())['component_sha256']
         read=Path.read_text
-        for filename in ('cli_stream.py','openai_backend.py'):
+        for filename in ('cli_stream.py','openai_backend.py','sealed_warc_bundle.py','commoncrawl_index.py','commoncrawl_record.py'):
             self.root=self.root.with_name('mutated_'+filename.replace('.','_'))
             def changed(path,*args,**kwargs):
                 text=read(path,*args,**kwargs)

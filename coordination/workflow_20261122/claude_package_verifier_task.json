@@ -1,0 +1,21 @@
+{
+  "task_id": "CLAUDE-PACKAGE-VERIFIER-20261123",
+  "status": "WORKER_FAILED_NO_RETRY",
+  "input_commit": "40404b5",
+  "started_utc": "2026-11-23T19:43:27.754604+00:00",
+  "max_cli_invocations": 1,
+  "timeout_seconds": 420,
+  "allowed_edit_paths": [
+    "src/closed_loop/package_source.py",
+    "tests/test_package_source.py"
+  ],
+  "requirements": [
+    "Implement ONLY these two NEW files. Read contracts.py and guards.py for types. No shell, network, git, model dispatch, delegation or other file edits. Root runs tests.",
+    "Pure offline verifier of historical PyPI wheel metadata, NOT general package execution and NOT a network provider. No I/O at import. Function receives wheel bytes, a trusted externally fetched file metadata mapping, expected package name, and bound RunRequest; returns a SourceCandidate and VerifiedRecord only on successful verification, otherwise raises sanitized ValueError. Register/admit remains root responsibility.",
+    "Trust boundary explicit: file metadata must come from an independent authenticated PyPI response captured by caller, never from model claims. Verify metadata filename ends .whl, packagetype bdist_wheel, strict positive size matching bytes <=1MB, SHA256 lowercase/uppercase valid64hex matches bytes, url https files.pythonhosted.org with /packages/ prefix no userinfo/query/fragment/port/encoded traversal, exact basename matching filename. uploaded timestamp must be timezone-aware and <= request.as_of; reject yanked files. No modern project description is accepted.",
+    "Use zipfile in-memory only, NEVER extract/install/import package code. Bound archive entries <=2000, total uncompressed <=10MB, selected METADATA <=128KB, reject duplicate entry names, encrypted/symlink/path traversal/absolute members, compression bomb ratio >200. Exactly one top-level *.dist-info/METADATA entry, no duplicate headers Name Version, match normalized PEP503 package name to expected. Metadata body strict UTF8; match package name and parsed wheel filename normalized name and version with metadata (stdlib or packaging if existing dependency; do not add deps).",
+    "Identity requires an actual HTTPS link in the metadata body to request.company.domain with www normalization only, no substring suffix false match. Email alone insufficient. Restrict source text to metadata README body (after headers), not author email/dependencies. No business claims inferred. proof_kind VERIFIED_ORIGINAL_PUBLICATION, availability_upper_bound = PyPI upload_time_iso_8601, body_read True; digest exact candidate text. source_id deterministic hash of artifact digest + member + company, topic package-documentation. Record URL points to actual wheel artifact. Document timestamp/identity metadata reliance, package source scope and absence of independently proven domain ownership.",
+    "Add meaningful tests for a valid invented wheel, gateway admission and cutoff rejection, tampered hash/size, wrong package/domain, substring domain, future/naive timestamps, duplicate metadata/headers/names, zip traversal/bomb limits, malformed url, and no filesystem extraction. No real network or model tests. Root will inspect and run."
+  ],
+  "error_type": "TimeoutExpired"
+}

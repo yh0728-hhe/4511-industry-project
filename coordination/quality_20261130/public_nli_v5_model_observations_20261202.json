@@ -1,0 +1,86 @@
+{
+  "requested_alias": "claude-sonnet-5",
+  "observations": [
+    {
+      "source_id": "12218",
+      "stdout_sha256": "7f3db0df84a4d9fefb0f6e87d71c330b9f8e17d059821d7b70149df17059b4b6",
+      "observed_identifiers": [
+        {
+          "field": "message.model",
+          "value": "claude-sonnet-5"
+        },
+        {
+          "field": "modelUsage.keys",
+          "value": [
+            "claude-haiku-4-5-20251001",
+            "claude-sonnet-5"
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "12342",
+      "stdout_sha256": "721a4f31776cda92e1cb9d55c4762b3f52adbe017b16306d7ec53200dc74f528",
+      "observed_identifiers": [
+        {
+          "field": "message.model",
+          "value": "claude-sonnet-5"
+        },
+        {
+          "field": "message.model",
+          "value": "claude-sonnet-5"
+        },
+        {
+          "field": "modelUsage.keys",
+          "value": [
+            "claude-haiku-4-5-20251001",
+            "claude-sonnet-5"
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "15397",
+      "stdout_sha256": "e3c9952ea0b0b43a6dbe52e21f152c2010c94d8611a97d24667c6748b13e683c",
+      "observed_identifiers": [
+        {
+          "field": "message.model",
+          "value": "claude-sonnet-5"
+        },
+        {
+          "field": "message.model",
+          "value": "claude-sonnet-5"
+        },
+        {
+          "field": "modelUsage.keys",
+          "value": [
+            "claude-haiku-4-5-20251001",
+            "claude-sonnet-5"
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "15533",
+      "stdout_sha256": "0e0afdbed0f8570f9bca6cc1d0b2b6aeb4a4a418230a1d20025ce54f1b9f088d",
+      "observed_identifiers": [
+        {
+          "field": "message.model",
+          "value": "claude-sonnet-5"
+        },
+        {
+          "field": "message.model",
+          "value": "claude-sonnet-5"
+        },
+        {
+          "field": "modelUsage.keys",
+          "value": [
+            "claude-haiku-4-5-20251001",
+            "claude-sonnet-5"
+          ]
+        }
+      ]
+    }
+  ],
+  "interpretation": "Response field observations only; modelUsage does not independently prove response authorship or fallback. Inner inference/weights unknown."
+}

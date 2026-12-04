@@ -1,0 +1,34 @@
+{
+  "task_id": "CLAUDE-ANALYSIS-ACCEPTANCE-20261123",
+  "status": "REVIEWED_VALIDATED",
+  "input_commit": "0c2e22b",
+  "started_utc": "2026-11-24T00:17:35.300821+00:00",
+  "max_cli_invocations": 1,
+  "timeout_seconds": 150,
+  "safe_mode": true,
+  "effort": "low",
+  "allowed_edit_paths": [
+    "src/closed_loop/analysis_acceptance.py",
+    "tests/test_analysis_acceptance.py"
+  ],
+  "requirements": [
+    "Implement only these two NEW files, compact stdlib Python. Read claim_review.py to reuse summarize_claim_review. No Bash/network/Git/delegation/model calls. Root integrates/runs tests. This is research-output acceptance, never Y labels.",
+    "Implement build_analysis_review_packet(result,run_fingerprint) and gate_analysis(result,run_fingerprint,review=None), pure/no I/O/no input mutation. result is a dict with decision INVEST/PASS/MORE_DILIGENCE, rationale str, admitted_fact_ids unique nonempty-string list, essential_gaps list[str], thesis None or exact dict with summary str, pro_case/con_case/uncertainty_notes/decision_changing_questions/next_checks list[str], cited_fact_ids list[str]. Substantive proposal must have nonempty thesis summary and nonempty thesis citations subset admitted. Strict types/no duplicate IDs/unknown thesis keys. Empty-string text is invalid. Validate result textual fields and source refs before acceptance.",
+    "build_analysis_review_packet returns source_run_fingerprint, analysis_sha256, run_fingerprint bound to SHA256 of canonical JSON containing source fingerprint + decision/rationale/essential_gaps/thesis/admitted_fact_ids; claims list auto-exhaustively covers rationale, every gap and ALL thesis text fields with deterministic path IDs e.g rationale, thesis.summary, thesis.pro_case/0. Each uses thesis citations (or admitted list for non-thesis) in cited_fact_ids. Do not take user-selected subset as full coverage. Return admitted_fact_ids. Bad packet raises sanitized ValueError INVALID_ANALYSIS_PACKET from None. Ignore runtime traces/usage metadata explicitly: these remain unreviewed draft analysis, never covered by final-thesis acceptance.",
+    "gate_analysis returns proposed_decision preserved, decision MORE_DILIGENCE by default, acceptance_state, semantic_support_certified=False always, and review_summary if present. Invalid packet -> INVALID_ANALYSIS_PACKET/MORE_DILIGENCE; missing thesis for INVEST/PASS -> MISSING_THESIS; proposal MORE_DILIGENCE stays MORE_DILIGENCE/NO_SUBSTANTIVE_PROPOSAL (no invented negative outcome). Without review -> NOT_REVIEWED; valid review supplied calls summarize_claim_review over the COMPLETE generated inventory and bound fingerprint; malformed/stale/incomplete review -> INVALID_REVIEW; unsupported/unresolved -> REQUIRES_DILIGENCE; only all-supported supplied review may release original INVEST/PASS with acceptance_state SUPPORTED_BY_SUPPLIED_REVIEW. This is conditional reviewer judgment, NOT automatic entailment, verified truth or predictive accuracy. Include packet in return when available so reviewer can annotate it. Essential gaps must block releasing substantive decision even if supplied reviewer says supported.",
+    "Tests invented packets only: no review blocked; complete supported releases proposal conditionally, flag remains false; unsupported/unresolved blocks; missing/extra review item; changed body/citations/run fingerprint invalidates; missing thesis; essential gaps block; MORE_DILIGENCE stays unknown; no mutation; malformed packet fails closed. No live tests. Report files and tests NOT RUN."
+  ],
+  "worker_exit_code": 0,
+  "elapsed_seconds": 68.08,
+  "reviewer": "Codex",
+  "reviewed_utc": "2026-11-24T00:21:57.984340+00:00",
+  "focused_gate_tests_passed": 22,
+  "runner_integration_tests_passed": 11,
+  "reviewer_changes": [
+    "Permit no-source MORE_DILIGENCE without treating it as a negative outcome",
+    "Explicit five-field final-output projection; draft traces not certified",
+    "Integrate fail-closed gate into actual package-backed CLI runner",
+    "Persist raw proposal separately and suppress unreviewed thesis as accepted output",
+    "Add optimistic-model production-path integration regression"
+  ]
+}

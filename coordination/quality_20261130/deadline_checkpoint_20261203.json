@@ -1,0 +1,64 @@
+{
+  "recorded_at_utc": "2026-12-04T00:28:54.330388+00:00",
+  "candidate": "007",
+  "source_commit": "8aceff8135b43e00da29daa30be8a738d3679e35",
+  "archive_sha256": "bc844421c23ac68cf8154b5ac9d38dcb69ccea724fdfe3186caf985c0eebcfbf",
+  "package_scenarios_passed": 7,
+  "offline_tests_run": 1572,
+  "offline_failures": 0,
+  "offline_optional_skips": 9,
+  "sdk_tests_passed": 9,
+  "ci_run": 47233078302,
+  "ci_jobs_success": 5,
+  "client_processes_closed": true,
+  "rose_session_ownership_released_verified": true,
+  "actual_client_tasks": [
+    {
+      "company": "Alai",
+      "job_id": "c054cf15267a427bba5efeeb4456111a",
+      "terminal_status": "SUCCEEDED",
+      "stop_reason": "CALL_CAP",
+      "sources": 1,
+      "model_cli_calls": 2,
+      "elapsed_seconds": 78.509,
+      "quality_pass": false,
+      "cli_version": "2.1.198"
+    },
+    {
+      "company": "Firebender",
+      "job_id": "ca5e7bed47db49a48d44092910473316",
+      "terminal_status": "SUCCEEDED",
+      "stop_reason": "NO_ADMITTED_FACTS",
+      "sources": 0,
+      "model_cli_calls": 6,
+      "elapsed_seconds": 156.864,
+      "quality_pass": false,
+      "cli_version": "2.1.336; ordinary launch observed automatic client update"
+    }
+  ],
+  "reference_attempt": "REFERENCE_PHASE_FAILED_NO_RETRY",
+  "reference_cases": {
+    "quary": {
+      "answerable": 1,
+      "partial": 2,
+      "unanswerable": 2,
+      "audit_all_accepted": true
+    },
+    "fluently": {
+      "answerable": 1,
+      "partial": 1,
+      "unanswerable": 3,
+      "audit_all_accepted": false
+    }
+  },
+  "new_paid_api_requests": 0,
+  "paid_api_cap_dispatch_integration_complete": false,
+  "analysis_quality_gate_passed": false,
+  "accepted_release": false,
+  "notes": [
+    "Subscription usage consumed; provider invoice not independently measured.",
+    "Two earlier noninteractive MCP harnesses did not start tasks and are not integration passes.",
+    "No independent accuracy claim; no paired new-case report generation after reference failure.",
+    "Remote CI success does not independently prove remote archive byte identity."
+  ]
+}

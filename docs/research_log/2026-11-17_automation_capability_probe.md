@@ -1,0 +1,9 @@
+# One-time Muse / Codex automatic initiation capability probe
+
+User approved the nextstep of validating automatic initiation, not a fullunattendedresearchsprint. Existing coordination/WORKING_RULES.md and watcher/controller scripts inspected. Oldcontrollers have expiredtimewindows; draftClaude poll_tasks.py fetchesmain instead of currentprivatebranch. None restarted. No existing workflow initiates Muse/Codex research.
+
+LocalCodexCLI0.169.0-alpha.11.1 available and loggedin usingChatGPT (loginstatus only, no credentialfile read). Officialnoninteractive reference checked https://learn.chatgpt.com/docs/non-interactive-mode . One actual codexexec ephemeral/read-only invocation viaexistingstandalone helper read task.json and returned exactnonce,exit0 in21.24seconds. Helper preserves sandbox/auth settings; no bypassflags, no globalconfigchanges. Localreceipt records this as programmaticCodex initiation verified, desktopchat autowakeup notverified. No persistentprocessorservice started, no paidAPIfallback.
+
+Probe task/prompt/template/checker under coordination/probes/MUSE-AUTOMATION-20261117. OneMuse task,10minmax,0newpaidAPI,0backgroundservices,0research. Mustreport actual externalcallableAPI/CLI/scheduler capability vsUNAVAILABLE/UNKNOWN. GitHubroundtrip nottreatedas automaticinitiation. Matchingnonce tiesreceipt tothis task. Selfreported VERIFIED still requires independentcontroller invocation; validator neverdeclaresfullautomation froma Museclaim.
+
+Sevenvalidator tests pass. Existingfunding146/240,composite156/240,84unknown remainunchanged. No researchrunner started. Nextaction is oneuserforward of muse_prompt.md; privateGitHub cannot itself delivera newMusechatmessage. After receipt arrives, inspect actualreportedinterface, independentlytest if available; otherwise reportGithubcollaboration only and consider availablelocalworker separately.

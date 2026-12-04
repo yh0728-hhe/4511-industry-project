@@ -7,6 +7,7 @@ No new agent, model client, or network transport is introduced here.
 """
 import argparse
 import json
+import threading
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
@@ -15,7 +16,11 @@ from .archive_process import IsolatedArchiveHTTPClient as ArchiveHTTPClient
 from .cli_backend import ClaudeCliBackend, ProcessExecutor
 from .contracts import CompanySeed, RunRequest
 from .discovery_runner import execute_discovery_run
+from .sealed_warc_bundle import validate_sealed_warc_config
+from .sealed_profile_config import validate_sealed_profile_config
 from .registry_process import IsolatedRegistryHTTPClient
+from .commoncrawl_transport import IsolatedCommonCrawlHTTPClient
+from .commoncrawl_request import build_index_request
 from .package_workflow import (
     _forbidden_env_present,
     _load_strict_config,
@@ -30,7 +35,7 @@ _REQUIRED_CONFIG_KEYS = frozenset({
     'max_specialists', 'max_sources', 'check_argument_support',
     'verify_publishers', 'publisher_max_body_bytes',
 })
-_OPTIONAL_CONFIG_KEYS = frozenset({'preliminary_screen','verify_packages','analysis_cli_stream_output','analysis_cli_effort'})
+_OPTIONAL_CONFIG_KEYS = frozenset({'preliminary_screen','verify_packages','analysis_cli_stream_output','analysis_cli_effort','sealed_warc_bundle','verify_commoncrawl','commoncrawl_collection','verify_linked_repositories','enable_yc_profiles','sealed_profile_bundle','sealed_profile_payload_bundle'})
 _SOURCE_POLICY = 'archived-web-discovery-managed-search-v1'
 
 
@@ -41,11 +46,11 @@ class RecordingExecutor:
     failures are logged with only the sanitized exception type, never the
     exception message (which may carry private diagnostic text).
     """
-    def __init__(self, capture_dir):
+    def __init__(self, capture_dir, *, executor=None):
         self.capture_dir = Path(capture_dir)
         self.capture_dir.mkdir(parents=True, exist_ok=False)
         self._count = 0
-        self._inner = ProcessExecutor()
+        self._inner = executor if executor is not None else ProcessExecutor()
 
     def run(self, argv, stdin_bytes, timeout_seconds):
         self._count += 1
@@ -81,6 +86,44 @@ class RecordingExecutor:
         (self.capture_dir / (name + '.json')).write_text(
             json.dumps(meta, indent=2, sort_keys=True) + '\n', encoding='utf-8')
         return returncode, stdout, stderr
+
+
+class DeferredRecordingExecutor:
+    """Lazy wrapper around RecordingExecutor.
+
+    Construction stores the capture directory path only; it performs no
+    filesystem work and launches no process, so it is safe to build before
+    the caller's approved run creates its exclusive output root. The
+    underlying RecordingExecutor (which itself creates the exclusive
+    capture directory) is instantiated exactly once, on first run(), under
+    a lock. All diagnostics/recordings remain scoped under the caller's
+    private output root; this class adds no retry, cleanup, overwrite,
+    fallback, auth, network, journal-schema, timeout, or subprocess logic
+    of its own.
+    """
+
+    def __init__(self, capture_dir, *, recorder_factory=None):
+        if recorder_factory is not None and not callable(recorder_factory):
+            raise TypeError("recorder_factory must be callable or None")
+        self._capture_dir = Path(capture_dir)
+        self._recorder_factory = recorder_factory
+        self._lock = threading.RLock()
+        self._inner = None
+
+    def run(self, argv, stdin_bytes, timeout_seconds):
+        with self._lock:
+            if self._inner is None:
+                if self._recorder_factory is not None:
+                    inner = self._recorder_factory(self._capture_dir)
+                else:
+                    inner = RecordingExecutor(self._capture_dir)
+                if not callable(getattr(inner, "run", None)):
+                    raise TypeError(
+                        "recorder produced by factory/RecordingExecutor "
+                        "must expose a callable 'run' attribute"
+                    )
+                self._inner = inner
+            return self._inner.run(argv, stdin_bytes, timeout_seconds)
 
 
 def _bounded_int(config, name, lo, hi):
@@ -138,6 +181,13 @@ def _parse_config(config):
     if type(verify_publishers) is not bool:
         raise ValueError('EXPLICIT_BOOLEAN_PUBLISHER_FLAG_REQUIRED')
 
+    enable_yc_profiles=config.get('enable_yc_profiles',False)
+    if type(enable_yc_profiles) is not bool:raise ValueError('EXPLICIT_YC_PROFILE_BOOLEAN_REQUIRED')
+    if enable_yc_profiles and not verify_publishers:raise ValueError('YC_PROFILE_REQUIRES_PUBLISHER_OPT_IN')
+    sealed_profile=validate_sealed_profile_config(config.get('sealed_profile_bundle'))
+    sealed_profile_payload=validate_sealed_profile_config(config.get('sealed_profile_payload_bundle'))
+    if (sealed_profile is not None or sealed_profile_payload is not None) and not enable_yc_profiles:raise ValueError('SEALED_PROFILE_REQUIRES_PROFILE_OPT_IN')
+
     verify_packages = config.get('verify_packages', False)
     if type(verify_packages) is not bool:
         raise ValueError('EXPLICIT_BOOLEAN_PACKAGE_FLAG_REQUIRED')
@@ -150,17 +200,50 @@ def _parse_config(config):
     analysis_effort = config.get('analysis_cli_effort')
     _validate_analysis_options(analysis_stream, analysis_effort)
 
+    verify_commoncrawl=config.get('verify_commoncrawl',False)
+    commoncrawl_collection=config.get('commoncrawl_collection')
+    if type(verify_commoncrawl) is not bool:
+        raise ValueError('EXPLICIT_BOOLEAN_COMMONCRAWL_FLAG_REQUIRED')
+    if verify_commoncrawl:
+        build_index_request('https://'+seed.domain+'/',commoncrawl_collection)
+    elif commoncrawl_collection is not None:
+        raise ValueError('COMMONCRAWL_COLLECTION_REQUIRES_OPT_IN')
+
+    sealed_bundle=validate_sealed_warc_config(config.get('sealed_warc_bundle'))
+    if sum(x is not None for x in (sealed_profile,sealed_profile_payload,sealed_bundle))>1:raise ValueError('ONE_BOOTSTRAP_KIND_REQUIRED')
+    verify_linked_repositories=config.get('verify_linked_repositories',False)
+    if type(verify_linked_repositories) is not bool:
+        raise ValueError('EXPLICIT_LINKED_REPOSITORY_BOOLEAN_REQUIRED')
+    if verify_linked_repositories and sealed_bundle is None:
+        raise ValueError('LINKED_REPOSITORY_REQUIRES_SEALED_BRIDGE')
+
     prompt_version = (f'discovery-workflow-v1:{prompt_fingerprint()}:'
         f'support={check_argument_support}:publishers={verify_publishers}:packages={verify_packages}')
+    if enable_yc_profiles:prompt_version += ':yc_profiles=True'
+    if sealed_profile is not None:
+        import hashlib
+        prompt_version += ':sealed_profile='+hashlib.sha256(json.dumps(sealed_profile,sort_keys=True).encode()).hexdigest()
+    if sealed_profile_payload is not None:
+        import hashlib
+        prompt_version += ':sealed_profile_payload='+hashlib.sha256(json.dumps(sealed_profile_payload,sort_keys=True).encode()).hexdigest()
+    if verify_linked_repositories:
+        prompt_version += ':linked_repositories=True'
+    if verify_commoncrawl:
+        prompt_version += ':commoncrawl='+commoncrawl_collection
     if analysis_stream or analysis_effort is not None:
         prompt_version += f':analysis_stream={analysis_stream}:analysis_effort={analysis_effort}'
+    if sealed_bundle is not None:
+        import hashlib
+        prompt_version += ':sealed_warc='+hashlib.sha256(json.dumps(sealed_bundle,sort_keys=True).encode()).hexdigest()
     deadline = datetime.now(timezone.utc) + timedelta(seconds=max_seconds)
     request = RunRequest(seed, mandate, as_of, _SOURCE_POLICY, model, prompt_version,
         deadline, max_model_calls, max_search_reservations, 1, max_research_passes)
     return request, dict(max_specialists=max_specialists, max_sources=max_sources,
         check_argument_support=check_argument_support, verify_publishers=verify_publishers,
         publisher_max_body_bytes=publisher_max_body_bytes, preliminary_screen=preliminary_screen,verify_packages=verify_packages,
-        analysis_cli_stream_output=analysis_stream,analysis_cli_effort=analysis_effort)
+        analysis_cli_stream_output=analysis_stream,analysis_cli_effort=analysis_effort,sealed_warc_bundle=sealed_bundle,
+        verify_commoncrawl=verify_commoncrawl,commoncrawl_collection=commoncrawl_collection,
+        verify_linked_repositories=verify_linked_repositories,enable_yc_profiles=enable_yc_profiles,sealed_profile_bundle=sealed_profile,sealed_profile_payload_bundle=sealed_profile_payload)
 
 
 def _validate_analysis_options(stream_output, effort):
@@ -170,12 +253,12 @@ def _validate_analysis_options(stream_output, effort):
         raise ValueError('EXPLICIT_ANALYSIS_EFFORT_REQUIRED')
 
 
-def make_backend_factory(request, executable, *, stream_output=False, effort=None):
+def make_backend_factory(request, executable, *, stream_output=False, effort=None, recorder_factory=None):
     """Builds the ClaudeCliBackend factory used by execute_discovery_run."""
     _validate_analysis_options(stream_output, effort)
     def backend_factory(budget, root):
         root = Path(root)
-        executor = RecordingExecutor(root / 'backend_wire')
+        executor = (recorder_factory or RecordingExecutor)(root / 'backend_wire')
         return ClaudeCliBackend(approved=True, executable_path=executable,
             model_id=request.model_version, call_budget=budget,
             max_process_count=request.max_model_calls, journal_path=root / 'dispatch.jsonl',
@@ -184,7 +267,7 @@ def make_backend_factory(request, executable, *, stream_output=False, effort=Non
     return backend_factory
 
 
-def make_discovery_factory(request, executable, *, verify_packages=False):
+def make_discovery_factory(request, executable, *, verify_packages=False, recorder_factory=None):
     """Builds the ManagedWebDiscoveryAgent factory; one fresh agent per task."""
     if type(verify_packages) is not bool:
         raise ValueError('explicit package-verification boolean required')
@@ -194,7 +277,7 @@ def make_discovery_factory(request, executable, *, verify_packages=False):
         idx = counter['n']
         root = Path(root)
         sub_root = root / f'discovery_{idx:03d}'
-        executor = RecordingExecutor(root / f'discovery_{idx:03d}_wire')
+        executor = (recorder_factory or RecordingExecutor)(root / f'discovery_{idx:03d}_wire')
         return ManagedWebDiscoveryAgent(request, budget, approved=True,
             executable_path=executable, output_dir=sub_root, executor=executor,
             per_call_timeout_seconds=60,package_leads=verify_packages)
@@ -204,7 +287,7 @@ def make_discovery_factory(request, executable, *, verify_packages=False):
 def _summarize_result(result):
     keys = ('status', 'decision', 'stop_reason', 'logical_call_budget',
         'managed_discovery_process_attempts', 'backend_process_attempts',
-        'direct_archive_http_attempts','direct_registry_http_attempts','direct_source_http_attempts')
+        'direct_archive_http_attempts','direct_registry_http_attempts','direct_commoncrawl_http_attempts','direct_source_http_attempts')
     return {key: result[key] for key in keys if key in result}
 
 
@@ -256,14 +339,18 @@ def main(argv=None):
         result = execute_discovery_run(request=request, output_dir=args.output_dir,
             backend_factory=configured_backend,
             discovery_factory=make_discovery_factory(request, executable,verify_packages=extra['verify_packages']),
-            http_client=ArchiveHTTPClient(), approved=True,
+            http_client=ArchiveHTTPClient(executor=DeferredRecordingExecutor(Path(args.output_dir)/'archive_wire')), approved=True,
             check_argument_support=extra['check_argument_support'],
-            max_sources=extra['max_sources'], verify_publishers=extra['verify_publishers'],
+            max_sources=extra['max_sources'], verify_publishers=extra['verify_publishers'],enable_yc_profiles=extra['enable_yc_profiles'],
             max_specialists=extra['max_specialists'],
             publisher_max_body_bytes=extra['publisher_max_body_bytes'],
             preliminary_screen=extra['preliminary_screen'],
             verify_packages=extra['verify_packages'],
-            registry_http_client=IsolatedRegistryHTTPClient() if extra['verify_packages'] else None)
+            registry_http_client=IsolatedRegistryHTTPClient(executor=DeferredRecordingExecutor(Path(args.output_dir)/'registry_wire')) if extra['verify_packages'] else None,
+            sealed_warc_bundle=extra['sealed_warc_bundle'],sealed_profile_bundle=extra['sealed_profile_bundle'],sealed_profile_payload_bundle=extra['sealed_profile_payload_bundle'],
+            verify_linked_repositories=extra['verify_linked_repositories'],
+            verify_commoncrawl=extra['verify_commoncrawl'],commoncrawl_collection=extra['commoncrawl_collection'],
+            commoncrawl_http_client=IsolatedCommonCrawlHTTPClient(executor=DeferredRecordingExecutor(Path(args.output_dir)/'commoncrawl_wire')) if extra['verify_commoncrawl'] else None)
     except Exception:
         print('REJECTED: discovery workflow could not complete; see local result file for sanitized detail.')
         return 1

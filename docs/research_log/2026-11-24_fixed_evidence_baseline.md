@@ -1,0 +1,9 @@
+# Fixed-evidence single-analyst baseline and paired harness
+
+The bounded Claude120-second implementation task timed out without files; no retry. Codex implemented single_analyst.py and paired_evaluation.py. This component must not be attributed to Claude. Single analyst uses one structured call through the same NativeBinding guard; no implicit model client, retrieval or outcome access. Empty evidence makes zero calls. Invalid identity, date, schema or citations stops the shared budget. Essential gaps retain MORE_DILIGENCE while preserving raw proposed output.
+
+Paired harness gives both arms the exact same gateway-admitted QA rows, company, mandate and cutoff. Single analyst first, native committee second, one backend/CallBudget/deadline. It retains setup/arm failures and raw draft artifacts privately for source-support review. No arm gets a reset budget or a retry. Both proposals pass the same final-analysis acceptance gate; drafts are not certified. Source proof precedes backend creation, and existing output directories cannot be reused.
+
+Ten baseline and six paired tests pass, including actual adapted committee-stage execution with an injected model, equality of evidence/context, non-double reservation, shared cap failure preservation, sanitized backend failure and no mutation. Full readiness paired-evaluation-validation-001 passed654tests (651pass,3skip), snapshot, synthetic and plan-only checks. No new company model run, training or Y change.
+
+Fixed-evidence protocol FIXED-EVIDENCE-PAIR-20261124-001 is frozen in metadata, with source/code/prompt hashes, at most24totalCLI attempts,8minutes and zero retrieval HTTP. One previously inspected Million.js source is not a holdout or representative cohort. This compares execution/grounding behavior of role/prompt bundles, not causal improvement or financial prediction. Independent human gold and exclusion of future pretrained knowledge are unproven. Live paired execution remains NOT RUN.

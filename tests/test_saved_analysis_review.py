@@ -30,6 +30,38 @@ class SavedAnalysisReviewTests(unittest.TestCase):
         self.assertFalse(out['review_validated'])
         self.assertEqual(before,{p.name:p.read_bytes() for p in self.source.iterdir()})
 
+    def test_typed_review_export_and_application_do_not_release_decision(self):
+        from closed_loop.typed_claim_inventory import build_typed_review_packet
+        packet=build_typed_review_packet(self.result,self.plan['fingerprint'])
+        fields=[]
+        for field in packet['fields']:
+            text=field['text']
+            fields.append(dict(field_id=field['field_id'],text_sha256=field['text_sha256'],spans=[
+                dict(start=0,end=len(text),text=text,kind='QUALIFIED_UNKNOWN',verdict=None,cited_fact_ids=[],rationale='Synthetic test annotation, not semantic review')]))
+        annotation=dict(packet_sha256=packet['packet_sha256'],reviewer_id='synthetic-test',fields=fields)
+        path=self.root/'typed.json';path.write_text(json.dumps(annotation),encoding='utf-8')
+        out=review_saved_run(self.source,self.target,typed_review_path=path)
+        self.assertIsNotNone(out['typed_audit_packet'])
+        self.assertIsNone(out['typed_audit_summary'])
+        audit_binding=out['typed_audit_packet']
+        audit=dict(packet_sha256=audit_binding['packet_sha256'],review_sha256=audit_binding['review_sha256'],auditor_id='separate-synthetic-auditor',units=[dict(u,judgment='UNRESOLVED',rationale='Synthetic unresolved classification') for u in audit_binding['units']])
+        audit_path=self.root/'audit.json';audit_path.write_text(json.dumps(audit),encoding='utf-8')
+        audited=review_saved_run(self.source,self.root/'audited',typed_review_path=path,typed_audit_path=audit_path)
+        self.assertIsNone(audited['typed_audit_summary']['conditional_factual_support_rate'])
+        self.assertFalse(audited['typed_audit_summary']['quality_gate_passed'])
+        self.assertEqual(audited['acceptance']['decision'],'MORE_DILIGENCE')
+        self.assertEqual(out['typed_review_packet'],packet)
+        self.assertTrue(out['typed_review_completed'])
+        self.assertIsNone(out['typed_review_summary']['factual_support_rate'])
+        self.assertEqual(out['acceptance']['decision'],'MORE_DILIGENCE')
+        self.assertFalse(out['typed_review_summary']['quality_gate_passed'])
+    def test_incomplete_typed_review_fails_before_output(self):
+        from closed_loop.typed_claim_inventory import build_typed_review_packet
+        packet=build_typed_review_packet(self.result,self.plan['fingerprint'])
+        path=self.root/'typed-invalid.json'
+        path.write_text(json.dumps(dict(packet_sha256=packet['packet_sha256'],reviewer_id='synthetic-test',fields=[])))
+        with self.assertRaises(ValueError):review_saved_run(self.source,self.target,typed_review_path=path)
+        self.assertFalse(self.target.exists())
     def test_complete_review_works_without_rerun(self):
         packet=build_analysis_review_packet(self.result,self.plan['fingerprint'])
         review_file=self.root/'supplied.json';review_file.write_text(json.dumps(make_full_review(packet)))

@@ -1,0 +1,74 @@
+{
+  "status": "OPERATOR_ENTRYPOINT_AND_LOCAL_CANDIDATE_VERIFIED_DEVELOPMENT_SCOPE",
+  "candidate_source_commit": "796115fb3a177f96dfa9d21d39f467e519406270",
+  "entrypoint_code_sha256": "f5f797722040438ec100d0de9a967d80cfe4a430d865ea87238956d10adbe9d0",
+  "builder_sha256": "54c9f633c3047238f0acc2b5648209b2fc0117f96d43ffc3ef83e5d36574d55d",
+  "targeted_tests": {
+    "HTTP": 9,
+    "operator_startup": 6,
+    "bundle_privacy_and_determinism": 3
+  },
+  "full_offline_suite": {
+    "run": 1428,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 2,
+    "seconds": 29.451
+  },
+  "browser_regression": {
+    "status": "BROWSER_SYNTHETIC_SMOKE_PASSED",
+    "browser_version": "136.0.3240.76",
+    "script_sha256": "0bd9c39639bf65dca505ccb6f018caa6b3ca934c7c50a8bcdf6c35d29f30faa9",
+    "checks": [
+      "No research on page load",
+      "Explicit start and duplicate-start lock",
+      "Reload checks same job without redispatch",
+      "Report text escaped and unsafe URL not linked",
+      "Report JSON download",
+      "390px layout no horizontal overflow",
+      "Delayed old report cannot overwrite a newly started task",
+      "Cancel request waits for terminal status",
+      "Network loss reconnects same job without restart",
+      "Lost start receipt remains locked after reload",
+      "Unavailable session storage blocks research before submission"
+    ],
+    "page_errors": [],
+    "listener_thread_joined": true,
+    "actual_research_model_calls": 0,
+    "external_source_HTTP": 0,
+    "synthetic_submit_count": 5,
+    "asset_sha256": {
+      "job_browser.py": "8f803e13c0bcd2bf23af8ce37fd6262bd84b231c86003b2209810003da6b6828",
+      "job_http.py": "4f9f6cf4ba302467b33f3c1100ee3821487fa2c1024dd32f45f6586f3ceb85f0"
+    },
+    "screenshot_files": [
+      "desktop.png",
+      "mobile.png"
+    ],
+    "live_company_quality_verified": false,
+    "remote_hosting_ready": false
+  },
+  "bundle_validation": "coordination/quality_20261130/local_browser_bundle_validation_20261202.json",
+  "campaign_charged_usage": {
+    "total_cli": 24,
+    "by_kind": {
+      "pair": 12,
+      "evaluator": 12,
+      "retrieval": 0
+    },
+    "http": 7,
+    "unfinished": [],
+    "violations": []
+  },
+  "new_actual_model_calls": 0,
+  "new_external_source_HTTP": 0,
+  "source_request_cap_unchanged": 8,
+  "evaluation_call_cap_unchanged": 48,
+  "new_phase_approval_received": false,
+  "live_provider_and_clean_second_machine_verified": false,
+  "remote_Jeff_link_ready": false,
+  "quality_gate_passed": false,
+  "Y_changed": false,
+  "resolved_failure": "Windows buffered body read waited3.012seconds despite socket close. Replaced body handling with absolute3second deadline, unbuffered bounded receive and owner stop signal; strict original<2second partial-body shutdown assertion passes.",
+  "verification_environment_failure": "Candidate byte-identical; initial isolated verification omitted SYSTEMROOT by a case-sensitive whitelist. Fixed verifier only; no product relaxation."
+}

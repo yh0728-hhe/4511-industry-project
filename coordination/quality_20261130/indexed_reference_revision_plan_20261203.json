@@ -1,0 +1,53 @@
+{
+  "revision_id": "INDEXED-SOURCE-QUOTES-DEV-20261203-001",
+  "status": "PROSPECTIVELY_FROZEN_MATERIAL_DEVELOPMENT_REVISION_WITHIN_APPROVED_SIX_COST_SLOTS",
+  "authorization_sha256": "3b2a669304531a7a09a833d566e2087cbad09d942e4afb6e7deb3a33d0b76c0f",
+  "parent_proposal_sha256": "3a6b56baff19126e199a9d0a1c067061ab74d3fe870371f6d8e062e364b4bd2d",
+  "authorization_basis": "Explicit user approved6category slots. Failed free-text generation retains2slots; this materially different source-ID transport and one preselected baseline review may use at most4remaining slots. It is not a new approval quote or retry of the sealed prior unit.",
+  "additional_CLI_ceiling": 4,
+  "source_HTTP": 0,
+  "retries": false,
+  "selected_arm": "single_analyst",
+  "committee_review": "NOT_EXECUTED_IN_THIS_PARTIAL_REVISION; original comparison objective remains open",
+  "independent_holdout": false,
+  "retry_of_sealed_unit": false,
+  "acceptance_sha256": "acd854882ac83c5ac5e3448528c3b0e6bd51b1f57614357893e565d815828659",
+  "questions_sha256": "d94547f4646fbdce172717b90aedfa902dd05133a650862ce0e2ac4d2f54f924",
+  "reference_requirements_sha256": "9844d79ffac9b38c747833c4d355dbcedd15c79052936598677fb00405d90e6c",
+  "checkpoint": {
+    "path": "results/scratch/workflow_20261130/quality_campaign_001/budget.jsonl",
+    "bytes": 9174,
+    "sha256": "90352e0c6fab107bdfc35c8df9e6d59d395c6d7be4338fcf151d13ceb513f917",
+    "usage": {
+      "total_cli": 54,
+      "by_kind": {
+        "pair": 24,
+        "evaluator": 30,
+        "retrieval": 0
+      },
+      "http": 13,
+      "unfinished": [],
+      "violations": []
+    }
+  },
+  "prior_sealed_result": {
+    "path": "results/scratch/workflow_20261130/marr_dated_complete_development_20261203_001/result.json",
+    "sha256": "4c8e46ee187756e7ef1e94f56f2b976e0af7967571f1a7fb8b1530debe838fd2"
+  },
+  "prepared": {
+    "output": "results/scratch/workflow_20261130/compact_review_preparation_20261203_004/single_analyst",
+    "preparation_manifest_sha256": "f6080558194d71a0dafcbdfe1c911ff7c93a950c4c57fa8af331b6f58ae4090d"
+  },
+  "catalog_sha256": "2cf8c1cdca9a47d752ff71c056699b2b63c2961ae77524488573325c2ec8dfaf",
+  "output": "results/scratch/workflow_20261130/marr_indexed_reference_development_20261203_001",
+  "units": [
+    "evaluator|marr-indexed-source-reference|INDEXED-SOURCE-QUOTES-DEV-20261203-001",
+    "evaluator|marr-indexed-baseline-review|INDEXED-SOURCE-QUOTES-DEV-20261203-001"
+  ],
+  "scope_notes": [
+    "No new source retrieval,report generation,case replacement,fuzzy quote matching,old-output repair,model fallback or old unit replay.",
+    "Fresh source-only draft sees only full unchanged source,dates and deterministic literal-window catalog; no old draft or evaluated report.",
+    "Baseline is preselected before revision output; this is not an independent or complete paired comparison.",
+    "Only an accepted separate source/draft audit enables baseline review. All quality gates remain false."
+  ]
+}

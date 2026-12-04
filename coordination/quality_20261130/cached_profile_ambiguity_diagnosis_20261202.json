@@ -1,0 +1,77 @@
+{
+  "case": "resonance",
+  "scope": "POST_RUN_DEVELOPMENT_SOURCE_DIAGNOSIS_ONLY",
+  "body_path": "results/scratch/workflow_20261130/heldout_yc_reference_20261202_001/resonance/responses/response_002.body",
+  "body_sha256": "5cd0bb3b5e6389108cdd48ad813d15227a8ad82e3f4815e8055892012c956125",
+  "existing_parser_diagnostic": "PROFILE_PROSE_AMBIGUOUS",
+  "prose_blocks": [
+    {
+      "characters": 9,
+      "contains_company_name": true,
+      "text_sha256": "1a5d3460cc2051d30e062c5cc91f2d4c900f816c9520f1253e76d239182bc073"
+    },
+    {
+      "characters": 42,
+      "contains_company_name": false,
+      "text_sha256": "2eb877c5ddc99f76aac54be313911008b4e1960091169cf11c6e389437733295"
+    },
+    {
+      "characters": 202,
+      "contains_company_name": true,
+      "text_sha256": "198d5bab85484a9bf47546bcccbacc6f1c2faf0afd7baa1594a76912eda2fbf7"
+    },
+    {
+      "characters": 15,
+      "contains_company_name": false,
+      "text_sha256": "dac75c5f7323b0fb88cd0e1c89eb23244879df5456e07858f852e5fee2d544b7"
+    },
+    {
+      "characters": 16,
+      "contains_company_name": false,
+      "text_sha256": "dbe626e084e8b4eccb90dafaa1eabb2c3ef3e569dd0786ed55d24021cb8b14a6"
+    },
+    {
+      "characters": 54,
+      "contains_company_name": true,
+      "text_sha256": "c12083fc37fcf2ac5afc28f852a27ef8c10d27625242bba82f4393286db49472"
+    },
+    {
+      "characters": 3379,
+      "contains_company_name": true,
+      "text_sha256": "cd49a7f180f1964029c8cc89c245de0d2274f041b391754b7772cadf24597b60"
+    }
+  ],
+  "headings": [
+    {
+      "tag": "h1",
+      "text_sha256": "1a5d3460cc2051d30e062c5cc91f2d4c900f816c9520f1253e76d239182bc073"
+    },
+    {
+      "tag": "h3",
+      "text_sha256": "2eb877c5ddc99f76aac54be313911008b4e1960091169cf11c6e389437733295"
+    },
+    {
+      "tag": "h3",
+      "text_sha256": "dac75c5f7323b0fb88cd0e1c89eb23244879df5456e07858f852e5fee2d544b7"
+    },
+    {
+      "tag": "h3",
+      "text_sha256": "80ca6c14abcc91df5741f8597f060855cf6967c972c4afd1c1bfe029510a4f94"
+    },
+    {
+      "tag": "h3",
+      "text_sha256": "dbe626e084e8b4eccb90dafaa1eabb2c3ef3e569dd0786ed55d24021cb8b14a6"
+    },
+    {
+      "tag": "h3",
+      "text_sha256": "c12083fc37fcf2ac5afc28f852a27ef8c10d27625242bba82f4393286db49472"
+    }
+  ],
+  "finding": "Multiple plausible body scopes include profile description and a company launch. Distinguish typed sections rather than blindly choosing first or concatenating all page prose. Existing rejection remains valid under its frozen rules.",
+  "new_HTTP": 0,
+  "new_model_calls": 0,
+  "source_admitted": false,
+  "claim_truth_verified": false,
+  "fresh_holdout_claimed": false,
+  "next": "Develop source-type-specific section selection with synthetic ambiguity/identity tests; retain original body/capture provenance, and freeze a new parser/evaluation revision before live use."
+}

@@ -1,0 +1,56 @@
+{
+  "status": "BROWSER_SYNTHETIC_SMOKE_PASSED",
+  "browser_version": "136.0.3240.76",
+  "script_sha256": "0bd9c39639bf65dca505ccb6f018caa6b3ca934c7c50a8bcdf6c35d29f30faa9",
+  "checks": [
+    "No research on page load",
+    "Explicit start and duplicate-start lock",
+    "Reload checks same job without redispatch",
+    "Report text escaped and unsafe URL not linked",
+    "Report JSON download",
+    "390px layout no horizontal overflow",
+    "Delayed old report cannot overwrite a newly started task",
+    "Cancel request waits for terminal status",
+    "Network loss reconnects same job without restart",
+    "Lost start receipt remains locked after reload",
+    "Unavailable session storage blocks research before submission"
+  ],
+  "page_errors": [],
+  "listener_thread_joined": true,
+  "actual_research_model_calls": 0,
+  "external_source_HTTP": 0,
+  "synthetic_submit_count": 5,
+  "asset_sha256": {
+    "job_browser.py": "8f803e13c0bcd2bf23af8ce37fd6262bd84b231c86003b2209810003da6b6828",
+    "job_http.py": "5e0856cbb971d517008612cd9848f3c71005100c40564765a4bf0aa4b75cd32c"
+  },
+  "screenshot_files": [
+    "desktop.png",
+    "mobile.png"
+  ],
+  "live_company_quality_verified": false,
+  "remote_hosting_ready": false,
+  "full_offline_suite": {
+    "run": 1418,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 2,
+    "seconds": 25.733
+  },
+  "HTTP_targeted_tests": 8,
+  "screenshots_sha256": {
+    "docs/workflow_automation_20261121/assets/browser_desktop_20261202.png": "560a73b115588af1ebd19097b879d3843e095d360c8d958f16fbfdd8c9b957b8",
+    "docs/workflow_automation_20261121/assets/browser_mobile_20261202.png": "a83146964dbcdabfce23b7a5727c48fe51e41b0afdb0a9d15114e2feb5242d2f"
+  },
+  "browser_screenshots_visually_inspected": true,
+  "prior_failure": "001 mobile overflow retained; fixed before later successful UI tests",
+  "phase_actual_model_calls": 0,
+  "phase_external_source_HTTP": 0,
+  "campaign_charged_CLI": 24,
+  "campaign_source_HTTP": 7,
+  "new_phase_budget_approval_received": false,
+  "persistent_browser_or_service_left_running": false,
+  "owner_startup_package_ready": false,
+  "quality_gate_passed": false,
+  "Y_changed": false
+}

@@ -85,6 +85,9 @@ class RagasFaithfulnessTests(unittest.TestCase):
         nli_call=backend.seen[1][1][-1].content
         self.assertIn(STATEMENT_GENERATOR_INSTRUCTION,statement_call)
         self.assertIn(NLI_STATEMENT_INSTRUCTION,nli_call)
+        self.assertIn('Preserve causal direction',nli_call)
+        self.assertIn('outcome being studied',nli_call)
+        self.assertIn('potential or possible',nli_call)
 
     def test_future_context_no_dispatch(self):
         req,budget,view=setup();backend=FakeFaithfulness()
@@ -261,5 +264,54 @@ class RagasFaithfulnessTests(unittest.TestCase):
         self.assertEqual(budget.used['model'],2)
         self.assertIn('word-for-word',backend.seen[1][1][-1].content)
 
+
+class FaithfulnessScopeTests(unittest.TestCase):
+    def test_declared_subject_mismatch_blocks_before_model(self):
+        req,budget,view=setup();backend=FakeFaithfulness();fid=view.qa_pairs[0]['fact_id']
+        with self.assertRaisesRegex(BudgetStopped,'CLAIM_SUBJECT_MISMATCH'):
+            RagasFaithfulnessChecker(backend,budget).assess(view,question='q',response='r',cited_fact_ids=[fid],claimed_subject_id='different-subject')
+        self.assertEqual(backend.seen,[]);self.assertEqual(budget.used['model'],0)
+    def test_matching_subject_and_legacy_unknown_are_distinct(self):
+        for declared in (True,False):
+            req,budget,view=setup();row=view.qa_pairs[0]
+            kwargs=dict(claimed_subject_id=row['subject_id']) if declared else {}
+            out=RagasFaithfulnessChecker(FakeFaithfulness(),budget).assess(view,question='q',response='r',cited_fact_ids=[row['fact_id']],**kwargs)
+            self.assertEqual(out['scope_checks']['identity_scope'],'MATCHED_DECLARED_SUBJECT' if declared else 'NOT_CHECKED_NO_DECLARED_SUBJECT')
+            self.assertFalse(out['scope_checks']['semantic_entity_resolution_verified'])
+            self.assertEqual(out['binding']['claimed_subject_id'],row['subject_id'] if declared else None)
+    def test_future_or_missing_date_rejected_before_model(self):
+        for stamp in ('2099-01-01T00:00:00+00:00',None,'2024-01-01'):
+            req,budget,view=setup();backend=FakeFaithfulness()
+            row=dict(view.qa_pairs[0],available_by=stamp)
+            with self.assertRaises(BudgetStopped):
+                RagasFaithfulnessChecker(backend,budget).assess(replace(view,qa_pairs=(row,)),question='q',response='r',cited_fact_ids=[row['fact_id']])
+            self.assertEqual(backend.seen,[]);self.assertEqual(budget.used['model'],0)
+    def test_missing_subject_not_silently_inferred(self):
+        req,budget,view=setup();backend=FakeFaithfulness();row=dict(view.qa_pairs[0]);row.pop('subject_id')
+        with self.assertRaisesRegex(BudgetStopped,'UNVERIFIED_SOURCE_SUBJECT'):
+            RagasFaithfulnessChecker(backend,budget).assess(replace(view,qa_pairs=(row,)),question='q',response='r',cited_fact_ids=[row['fact_id']],claimed_subject_id=req.company.company_id)
+        self.assertEqual(backend.seen,[])
+    def test_cutoff_equality_allowed_and_uncited_future_not_used(self):
+        req,budget,view=setup();row=dict(view.qa_pairs[0],available_by=req.as_of.isoformat())
+        other=dict(view.qa_pairs[1],available_by='2099-01-01T00:00:00+00:00')
+        out=RagasFaithfulnessChecker(FakeFaithfulness(),budget).assess(replace(view,qa_pairs=(row,other)),
+            question='q',response='r',cited_fact_ids=[row['fact_id']],claimed_subject_id=row['subject_id'])
+        self.assertEqual(out['scope_checks']['source_dates'],'AT_OR_BEFORE_CUTOFF')
+        self.assertEqual(budget.used['model'],2)
+    def test_declared_subject_changes_binding_without_changing_source(self):
+        bindings=[]
+        for subject in (None,'synthetic-other'):
+            req,budget,view=setup();row=dict(view.qa_pairs[0],subject_id='synthetic-other')
+            out=RagasFaithfulnessChecker(FakeFaithfulness(),budget).assess(replace(view,qa_pairs=(row,)),
+                question='q',response='r',cited_fact_ids=[row['fact_id']],claimed_subject_id=subject)
+            bindings.append(out['binding'])
+        self.assertEqual(bindings[0]['source_rows_sha256'],bindings[1]['source_rows_sha256'])
+        self.assertNotEqual(bindings[0]['claimed_subject_id'],bindings[1]['claimed_subject_id'])
+    def test_invalid_declared_subject_rejected(self):
+        for subject in (True,1,' '):
+            req,budget,view=setup();backend=FakeFaithfulness()
+            with self.assertRaisesRegex(BudgetStopped,'INVALID_CLAIM_SUBJECT'):
+                RagasFaithfulnessChecker(backend,budget).assess(view,question='q',response='r',cited_fact_ids=[view.qa_pairs[0]['fact_id']],claimed_subject_id=subject)
+            self.assertEqual(backend.seen,[])
 
 if __name__=='__main__':unittest.main()

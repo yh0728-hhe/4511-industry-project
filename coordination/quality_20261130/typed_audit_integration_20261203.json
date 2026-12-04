@@ -1,0 +1,26 @@
+{
+  "status": "TYPED_REPORT_AUDIT_INTEGRATED_OFFLINE_TESTED",
+  "source_sha256": {
+    "src/closed_loop/typed_review_audit.py": "da6fe04f2b47bcc2a72b8c2da42a3372e854945aafdbb9d3e4d50b988e3132fc",
+    "src/closed_loop/saved_analysis_review.py": "26da33506afb4ee2d65eaa0756a78d877f99440f33198290c1c9c593c7566a02",
+    "tests/test_typed_review_audit.py": "82e320b954113d9b538d83d7e4ab2379bc00e19985a9d231f3928a92febf42db",
+    "tests/test_saved_analysis_review.py": "994380ed243675ae43c99313804650cb60fb827a422debc1c7590f0712624007"
+  },
+  "targeted_tests": {
+    "audit": 5,
+    "saved_review": 14
+  },
+  "checks": [
+    "audit binds exact review including supplied labels and verdicts",
+    "every span audited exactly once in order",
+    "disputed or unresolved classifications suppress conditional support rate",
+    "review application remains offline and does not release a decision",
+    "different reviewer identifiers are not authenticated independence"
+  ],
+  "actual_model_classification_performed": false,
+  "semantic_audit_performed": false,
+  "full_suite_rerun": false,
+  "new_model_calls": 0,
+  "new_source_HTTP": 0,
+  "quality_gate_passed": false
+}

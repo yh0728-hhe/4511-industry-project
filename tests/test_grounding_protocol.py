@@ -51,6 +51,9 @@ class GroundingProtocolTests(unittest.TestCase):
             self.assertIn('A short README is not evidence',messages[0].content)
             self.assertIn('does not certify semantic support',messages[0].content)
             self.assertIn('presuppositions in research questions',messages[0].content)
+            self.assertIn('Missing revenue disclosure is not zero revenue',messages[0].content)
+            self.assertIn('A beta label does not establish',messages[0].content)
+            self.assertIn('Deployment options do not establish pricing',messages[0].content)
 
     def test_static_cli_system_and_dynamic_data_stay_separate(self):
         with TemporaryDirectory() as folder:

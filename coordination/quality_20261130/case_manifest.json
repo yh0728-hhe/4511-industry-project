@@ -1,0 +1,53 @@
+{
+  "protocol_id": "QUALITY-ACCEPTANCE-20261130-001",
+  "protocol_sha256": "d1d97790c0a69e8308f3bf326d0027f10dd27c18a59f117ea78c82bb2be90b60",
+  "selection_seed": "QUALITY-ACCEPTANCE-20261130-001:identity-only-heldout-v1",
+  "selection_method": "Ascending SHA256(seed|original_YC_slug), exclude prior protocol/config identities and exact-domain/name retained-model-input matches; no outcome/availability ranking.",
+  "identity_csv_sha256": "9ac6b85e33e7f57b301a0b3acdd4e75a98642e4c781b3ca7a2e37639aa4b51fd",
+  "identity_rows": 240,
+  "prior_protocol_config_count": 344,
+  "model_input_files_checked": 184,
+  "audit_errors": [],
+  "development": [
+    {
+      "company_ref": "million-js",
+      "name": "Million.js",
+      "domain": "million.dev",
+      "status": "DEVELOPMENT_ALREADY_EXPOSED_READ_ONLY"
+    },
+    {
+      "company_ref": "hatchet-2",
+      "name": "Hatchet",
+      "domain": "hatchet.run",
+      "status": "DEVELOPMENT_ALREADY_EXPOSED_READ_ONLY"
+    }
+  ],
+  "held_out": [
+    {
+      "company_ref": "resonance",
+      "name": "Resonance",
+      "domain": "www.useresonance.com",
+      "yc_url": "https://www.ycombinator.com/companies/resonance",
+      "arm_order": [
+        "workflow",
+        "single_analyst"
+      ]
+    },
+    {
+      "company_ref": "attunement",
+      "name": "Attunement",
+      "domain": "attunement.ai",
+      "yc_url": "https://www.ycombinator.com/companies/attunement",
+      "arm_order": [
+        "single_analyst",
+        "workflow"
+      ]
+    }
+  ],
+  "selection_used_Y": false,
+  "new_source_http": 0,
+  "new_company_model_calls": 0,
+  "independent_references_ready": false,
+  "candidate_before_holdout_still_required": true,
+  "exposure_limit": "Record-based developer-workflow input/config audit, not proof against pretrained knowledge, prior human outcome research or unrecorded external sessions. No source/output quality inspected for selecting held-out cases."
+}

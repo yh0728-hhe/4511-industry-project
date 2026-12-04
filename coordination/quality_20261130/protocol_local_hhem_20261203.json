@@ -1,0 +1,37 @@
+{
+  "protocol_id": "LOCAL-HHEM-PUBLIC-20261203-001",
+  "status": "FROZEN_BEFORE_INFERENCE",
+  "datasets": [
+    {
+      "name": "fresh",
+      "inputs_relative_path": "results/scratch/workflow_20261130/local_hhem_20261203_001/inputs.json",
+      "inputs_sha256": "366e7f8a706d30e23a56d2f33d575e6d6cbadd2a19f3376c77d5fba7b35d971a",
+      "gold_sha256": "0d0cebb9b295f424c1faeff174887b0ffd52f9d3d15e948d1045693143445d4b"
+    },
+    {
+      "name": "development_v8",
+      "inputs_relative_path": "results/scratch/workflow_20261130/public_nli_v8_20261203_001/inputs.json",
+      "inputs_sha256": "ead392504b7faa84a51eb8139b624fcc44066fd9735711282f10008396033928",
+      "gold_sha256": "08ef2d024201c31b09a2f30ad676eb6e1f0010e74c67a0bd201c7bdd48383cf7"
+    }
+  ],
+  "model_directory": "E:\\Chatgpt,codex\\4511-project\\process\\local-models\\hhem-2.1-open-de9a5e6",
+  "model_manifest_sha256": "179e5380831e69b65977c7d66b24eb93f54fdd740ef74a00573f930ff6841d73",
+  "threshold": 0.5,
+  "max_pairs": 32,
+  "max_input_tokens": 3072,
+  "cpu_threads": 2,
+  "max_wall_seconds": 300,
+  "output_relative_path": "results/scratch/workflow_20261130/local_hhem_20261203_001/prediction_run",
+  "code_sha256": {
+    "src/closed_loop/local_hhem.py": "d51990e433e2e7006f9e7e84175501bbf4b3790a5faf9bd06cfb489641ae760c",
+    "src/closed_loop/offline_network.py": "bab2f05c0e94c7195763a92e90f3927a7d12c7b96fbff034e19217145a4b4b67",
+    "scripts/run_local_hhem_probe_20261203.py": "b16b282681240f9de31a86164dc718f1dd0f9edfe672c9c95322ac2551d51f0d"
+  },
+  "limitations": [
+    "Public RAGTruth upstream training exposure unknown",
+    "Development_v8 is exposed; not a new test",
+    "Binary whole-response support, not company accuracy"
+  ],
+  "quality_gate_passed": false
+}

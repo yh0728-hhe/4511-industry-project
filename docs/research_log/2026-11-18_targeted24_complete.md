@@ -1,0 +1,13 @@
+# Targeted24 root audit — 2026-11-18
+
+Delivery2d5717d contains24 unique company IDs matchingqueue24 and13 literal requested header fields. External modes17BODY/1SUMMARY/6NO_NEW_LEAD are per-row classifications, not all source reads or independent root-verification counts. Repeated restricted attempts are disclosed in source notes (e.g. CelestEmploybl3attempts), no further rootretry or bypass.
+
+Admit MathDash/BreezLabs and Kabilah using independently root-read Prospeo Funding Date2024-05-03 USD500K, same source-as-reported policy as Topo/PromptArmor. Raw Round2 meaning remains unknown, values need not be ordinal counts. No articlelink and four companies sharing exactdate are correlated-source/default-date risks, not evidence proving ingestiondate. Preserve all alternative prewindow records and possible same-round overlap. No independent closing confirmation or extra/distinct cash claimed. Kabilah external row was SUMMARY; rootbodyread supplies separate receipt without relabeling the external mode.
+
+Celest NOT admitted. Root initially tentatively announced admission, then found existing provider_status_reviews.json already held the identical PB date2024-11-12 because celest.dev's later MicrosoftAIagent business links the sameYCprofile/GitHub organization, creating unresolved continuity/pivot/domainreuse conflict. New report does not resolve that. Keep coverage_eligiblefalse; currentYCInactive and repeatedproviderrow do not resolve historicalcessation. Correction made before any closure label was changed. No firstparty closure or legaldissolution claim. Unrelated patentblock remains excluded as contamination.
+
+Other22 remainUNKNOWN. DecipherAI/Kater supplierApr2 records, Oma alternatives throughApr4, AdagyApr4 remain prewindow, not proof no later rounds. SeleraCAP funding nature remains unknown: amount absence alone not exclusion, no disclosedterms does not prove no equity, IAPterms cannot be applied toCAP. Abel newPB seed/OOB remain summary/entity-conflicted. No universal primarysource/closingday requirement added, no searchzero negative.
+
+Official counts: funding153/240(63.75%), composite164/240(68.33%),76UNKNOWN, status-only11, firstpartyshutdown2, reviewedsecondary/providercessation9. Sensitivity excluding allfour shared-dateProspeo company admissions: funding149, composite160/240(66.67%), not an officialretraction. This sharedsource risk is retained for allfour consistently, not used to arbitrarily exclude only newer records.
+
+Validation: run UTF8 builders and funding/outcome regressions, require exacttwo-company labeldiff; no Celeststatus change. No newrunner/schedule/paidAPI or automatic researchdispatch. Sharedsnapshot refreshed via existingPR3; external worker notes kept private.

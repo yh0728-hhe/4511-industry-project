@@ -1,0 +1,73 @@
+{
+  "status": "DEVELOPMENT_SOURCE_GAP_PACKET_NOT_NEW_REFERENCE",
+  "case": "marr-labs",
+  "historical_cutoff": "2024-04-04T23:59:59+00:00",
+  "reference_path": "results/scratch/workflow_20261130/marr_indexed_reference_development_20261203_001/reference_bundle.json",
+  "reference_raw_sha256": "6758c2dc65418bea9cfeb933235ba198921cdca8c44a299c7cb7dfd5f59c5d76",
+  "source_context_sha256": "6ee011476576f75e4c8b359d0b563c8a8d0faa1d5d7f4e59376468639346ce11",
+  "questions": [
+    {
+      "question_id": "q1",
+      "current_answerability": "ANSWERABLE",
+      "current_limitations": [
+        "Publisher self-description only, not independently verified",
+        "No independent confirmation of product functionality or actual user base"
+      ],
+      "missing_or_preserved_scope": "Existing archived publisher description supports a qualified product/user description.",
+      "acceptable_next_evidence": "Retain publisher attribution; no capability or deployment upgrade."
+    },
+    {
+      "question_id": "q2",
+      "current_answerability": "PARTIAL",
+      "current_limitations": [
+        "Self-reported founder bios, not independently verified",
+        "No dated/event-specific evidence beyond publisher narrative",
+        "available_by date is an availability bound, not an event date"
+      ],
+      "missing_or_preserved_scope": "Dated independent evidence connecting the named founders to relevant work before cutoff.",
+      "acceptable_next_evidence": "Original employer/acquirer announcements or dated technical work; identity and date must be checked. Biography alone does not date underlying events."
+    },
+    {
+      "question_id": "q3",
+      "current_answerability": "PARTIAL",
+      "current_limitations": [
+        "Market-size figures are unsourced publisher self-claims",
+        "No independent market research or alternatives comparison provided"
+      ],
+      "missing_or_preserved_scope": "Dated external evidence of the stated user problem, market need or alternatives.",
+      "acceptable_next_evidence": "Original study or contemporary industry publication with explicit population and method. Do not reuse the company $85B estimate as independent corroboration."
+    },
+    {
+      "question_id": "q4",
+      "current_answerability": "UNANSWERABLE",
+      "current_limitations": [
+        "No evidence in the source addresses customers, usage, revenue, or traction",
+        "Source only contains an invitation to \"schedule a demo,\" not proof of existing customers or revenue",
+        "Absence of disclosure does not establish zero revenue or pre-traction status"
+      ],
+      "missing_or_preserved_scope": "Cutoff-valid named customer, dated deployment, usage or revenue evidence.",
+      "acceptable_next_evidence": "Customer-side statement or dated original announcement with exact scope. Demo invitations, present-day customers and missing disclosures are not traction proof."
+    },
+    {
+      "question_id": "q5",
+      "current_answerability": "PARTIAL",
+      "current_limitations": [
+        "Based on absence of independent verification in the provided source",
+        "Cannot predict or use outside knowledge to resolve uncertainties",
+        "Availability bound of source does not establish truth of underlying claims"
+      ],
+      "missing_or_preserved_scope": "Source-specific uncertainties and checks grounded in admitted evidence.",
+      "acceptable_next_evidence": "Preserve unknowns; distinguish recommendation from a verified fact. Missing disclosure is not a negative business outcome."
+    }
+  ],
+  "minimum_fully_answerable": 3,
+  "current_fully_answerable": 1,
+  "shortfall": 2,
+  "new_model_calls": 0,
+  "new_source_HTTP": 0,
+  "no_sources_admitted": true,
+  "no_scores_changed": true,
+  "independent_holdout": false,
+  "dispatch_authorized": false,
+  "quality_gate_passed": false
+}

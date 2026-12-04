@@ -1,0 +1,7 @@
+# Batched NLI completed; factual-gap triage integrated
+
+Precommitted cached-stage protocol1d28e57: six new NLI CLI attempts,100.6s,zero actual HTTP, two captured decomposition outputs and two archived transport fixtures reused with hashes and temporal proof revalidated. Both arguments completed (18and17statements,3batches each), old run hashes unchanged, no retry. First argument supported9/18 rather than original10/18; one judgment changed. This is an engineering completion/performance result, not stable semantics or accuracy improvement. No new full-workflow success is claimed.
+
+Claude drafted EvidenceGapTriage and9tests before180.496s timeout. Codex fixed a test assumption, added context/bounds/failure/schema checks and6wrapper tests, and wired both discovery and package support-check paths. Reuses existing evidence-review role/instruction and structured schema; automatic unsupported diagnostics are analyst metadata, never facts. Only material factual questions are merged with original essential gaps. No direct conversion of reviewer recommendations into source-research questions on these paths. OriginalMORE_DILIGENCE cannot be upgraded; existing final review gate unchanged.
+
+Full824tests821pass3skip. No new live triage result yet. Y/training unchanged. Remaining limitation: third-party historical publisher/entity verifier is not implemented; company legal identity remains caller-anchored. A complete fresh run with batched NLI+triage has not been executed.

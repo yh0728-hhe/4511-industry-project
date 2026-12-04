@@ -231,12 +231,29 @@ class ClosedLoopRuntime:
         return dict(status='DEPENDENCY_INJECTED_RUNTIME_NOT_A_BACKTEST',decision=decision.value,
             rationale=rationale,essential_gaps=list(gaps) if gaps else ([] if result else ['initial_due_diligence_incomplete']),
             stop_reason=stop,fact_revision=context.store.revision,argument_revision=context.argument_revision,
-            admitted_fact_ids=[f.fact_id for f in context.store.facts],trace=context.trace,thesis=thesis,
+            admitted_fact_ids=[f.fact_id for f in context.store.facts],
+            source_index=[dict(fact_id=f.fact_id,source_id=f.source_id,topic=f.topic,url=f.url,
+                available_by=f.availability_upper_bound.isoformat(),content_sha256=f.content_sha256,
+                proof_kind=f.proof_kind) for f in context.store.facts],
+            trace=context.trace,thesis=thesis,
             logical_call_budget=self.budget.snapshot(),actual_model_calls=None,actual_network_calls=None,
             accounting_note='Core counts logical dispatch reservations, not actual provider billing or hidden managed requests. Concrete runners report observed process and direct HTTP attempts separately; unknown counts remain unknown.')
 
-    def run(self):
+    def run(self,*,initial_candidates=()):
+        if type(initial_candidates) is not tuple or len(initial_candidates)>3:
+            raise ValueError('bounded initial candidate tuple required')
         context=RunContext()
+        if initial_candidates:
+            self.budget.check();facts=[]
+            for candidate in initial_candidates:
+                if not isinstance(candidate,SourceCandidate):raise ValueError('initial candidate required')
+                fact,rejection=self.gateway.admit(candidate)
+                if rejection is not None or fact is None:raise ValueError('initial source not admitted')
+                facts.append(fact)
+            context.store.merge(facts)
+            context.trace.extend(context.store.last_changes)
+            context.trace.append(dict(event='INITIAL_SOURCES_ADMITTED',
+                fact_ids=[f.fact_id for f in facts],fact_revision=context.store.revision))
         while not context.stop:
             for stage in ('plan','research','evaluate','review'):
                 self.step(stage,context)

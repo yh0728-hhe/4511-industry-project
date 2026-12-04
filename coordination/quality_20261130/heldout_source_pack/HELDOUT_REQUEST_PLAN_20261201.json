@@ -1,0 +1,55 @@
+{
+ "status": "PLAN_ONLY_NOTHING_FETCHED",
+ "cases": [
+  {
+   "company_ref": "resonance",
+   "yc_slug": "resonance",
+   "planned_sources": [
+    {
+     "source_kind": "YC_PROFILE",
+     "original_url": "https://www.ycombinator.com/companies/resonance",
+     "steps": [
+      "archive index lookup",
+      "replay fetch"
+     ]
+    },
+    {
+     "source_kind": "OFFICIAL_SITE",
+     "original_url": "https://www.useresonance.com/",
+     "steps": [
+      "archive index lookup",
+      "replay fetch"
+     ]
+    }
+   ],
+   "minimum_http": 4
+  },
+  {
+   "company_ref": "attunement",
+   "yc_slug": "attunement",
+   "planned_sources": [
+    {
+     "source_kind": "YC_PROFILE",
+     "original_url": "https://www.ycombinator.com/companies/attunement",
+     "steps": [
+      "archive index lookup",
+      "replay fetch"
+     ]
+    },
+    {
+     "source_kind": "OFFICIAL_SITE",
+     "original_url": "https://attunement.ai/",
+     "steps": [
+      "archive index lookup",
+      "replay fetch"
+     ]
+    }
+   ],
+   "minimum_http": 4
+  }
+ ],
+ "minimum_http_total": 8,
+ "protocol_http_cap": 8,
+ "consumes_entire_cap": true,
+ "note": "Executing the full plan would use the whole shared source-HTTP cap, leaving none for evaluation-time retrieval. Budget owner must decide; rate-limited sources must not be retried."
+}

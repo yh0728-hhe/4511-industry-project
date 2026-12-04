@@ -1,0 +1,98 @@
+{
+  "status": "INDEPENDENT_PACKAGE_CONTROLLED_TASK_VERIFIED_NOT_FINAL_RELEASE",
+  "local_candidate005": {
+    "status": "PACKAGE_INSTALLATION_AND_CONTROLLED_TASK_PASSED",
+    "archive_sha256": "431067a342a019b31d6fe891e9a579f7df88282ec1ef0df85758f1dbfe8e7d94",
+    "source_commit": "ebdb8ad1d011d5ee381f55ec2bc7906e40dc417b",
+    "all_payload_hashes_verified": true,
+    "isolated_python": true,
+    "credential_environment_not_forwarded": true,
+    "child_exit_code": 0,
+    "actual_model_CLI": 0,
+    "actual_source_HTTP": 0,
+    "quality_gate_passed": false,
+    "child": {
+      "status": "ISOLATED_PACKAGE_CONTROLLED_TASK_PASSED",
+      "sdk_version": "2.3.0",
+      "transport": "Official SDK in-memory transport; stdio/AI host tested separately",
+      "module_count": 65,
+      "all_runtime_modules_from_extracted_package": true,
+      "identity_rows": 240,
+      "tool_names": [
+        "cancel_research",
+        "job_report",
+        "job_status",
+        "list_companies",
+        "start_research"
+      ],
+      "explicit_confirmation_rejected": true,
+      "controlled_task_status": "SUCCEEDED",
+      "report_saved": true,
+      "workers_drained": true,
+      "actual_model_CLI": 0,
+      "actual_source_HTTP": 0,
+      "injected_model_and_source_IO": true,
+      "analysis_quality_verified": false,
+      "actual_Claude_host_task_verified": false,
+      "quality_gate_passed": false
+    }
+  },
+  "local_receipt_sha256": "a5032a03de32b424dea0152f0df3ec4539c9c23f6c9acc97ea8a926f5c56072c",
+  "remote_independent_machines": {
+    "source_commit": "08081f6f9fdea965b89fe6430efcf64dd41f8843",
+    "run_id": 47174894138,
+    "Windows": {
+      "job_id": 144497932669,
+      "status": "success",
+      "archive_sha256": "19dc818ec7c98d13a93162aaf99d2eb4882e9d46257276689588af7f4254744e"
+    },
+    "Linux": {
+      "job_id": 144497932674,
+      "status": "success",
+      "archive_sha256": "7a01127cfd9a84343eff82129dc87b23afa5c09d972d76f4198c5aefa9105e4f"
+    },
+    "runtime_modules_from_package": 65,
+    "identity_rows": 240,
+    "controlled_task": "SUCCEEDED",
+    "report_saved": true,
+    "workers_drained": true,
+    "credential_environment_not_forwarded": true,
+    "transport": "Official SDK in-memory; separate stdio tests also pass",
+    "actual_model_CLI": 0,
+    "actual_source_HTTP": 0,
+    "analysis_quality_verified": false
+  },
+  "prior_harness_failure": "First local harness expected cancel_job; actual API is cancel_research. Corrected harness and newline encoding in a new output. Original failed output retained. No package defect claimed.",
+  "cross_platform_archive_bytes_identical_before_fix": false,
+  "prospective_zip_origin_fix": "Verified on actual independent Windows and Linux CI: identical archive SHA256 after fixing create_system. Original different-hash receipts preserved.",
+  "full_offline_tests": {
+    "run": 1535,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 8,
+    "seconds": 55.297,
+    "log": "results/scratch/workflow_20261130/full_suite_20261203_package_install.log",
+    "sha256": "cf4af2c0aa80378a8649f6d474f7356e6d7abed2025a4d24c6fc1f22c253bc77"
+  },
+  "targeted_packaging_tests": 12,
+  "existing_evaluation_candidate_unchanged": true,
+  "new_model_calls": 0,
+  "new_company_source_HTTP": 0,
+  "quality_gate_passed": false,
+  "final_release_accepted": false,
+  "fixed_build_cross_platform": {
+    "source_commit": "a64cbf37a475c6bb0f9432ab4d86c2993556bde1",
+    "run_id": 47176277141,
+    "Windows_job": 144502901157,
+    "Linux_job": 144502901345,
+    "both_installations_and_controlled_tasks_passed": true,
+    "archive_bytes_identical": true,
+    "archive_sha256": "31babfcfef3b5e921332aaf16e826f0df6ee43f603b5bdd9522186989b81204d",
+    "all_runtime_modules_from_package": true,
+    "report_saved": true,
+    "workers_drained": true,
+    "actual_model_CLI": 0,
+    "actual_source_HTTP": 0,
+    "quality_gate_passed": false
+  }
+}

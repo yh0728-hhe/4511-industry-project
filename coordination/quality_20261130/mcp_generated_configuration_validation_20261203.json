@@ -1,0 +1,22 @@
+{
+  "status": "GENERATED_CONFIG_TWO_REAL_STDIO_CONNECTIONS_PASSED",
+  "config_sha256": "483b0e0e5309721330c1bfb41f67236025b5bd80de36dba295465672a40a917b",
+  "checks": [
+    {
+      "connection": 1,
+      "tool_count": 5,
+      "company_allowlist_verified": true
+    },
+    {
+      "connection": 2,
+      "tool_count": 5,
+      "company_allowlist_verified": true
+    }
+  ],
+  "new_sessions": 2,
+  "research_jobs": 0,
+  "model_calls": 0,
+  "company_HTTP": 0,
+  "target_AI_host_verified": false,
+  "quality_gate_passed": false
+}

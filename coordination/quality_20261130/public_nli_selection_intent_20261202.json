@@ -1,0 +1,25 @@
+{
+  "status": "SELECTION_FROZEN_BEFORE_NEW_PREDICTIONS",
+  "purpose": "Current binary NLI calibration, not startup quality acceptance or full claim decomposition",
+  "corpus_commit": "c103204b9ce28d6bbad859304bf30de72b8ed8fe",
+  "selection": "Exclude all source IDs in both prior reference protocols; sort eligible sources by SHA256(seed + source_id); select first four with two distinct responses of each human binary label; order responses by SHA256(seed + response_id). Reject repeated context/response text.",
+  "seed": "quality-nli-20261202-v1",
+  "source_count": 4,
+  "responses_per_source": 4,
+  "limits_utf8_bytes": {
+    "question": 1024,
+    "context": 6000,
+    "response": 1200
+  },
+  "eligible": "QA, split=test, quality=good; binary supported iff human labels is empty; implicit_true remains unsupported as in prior corpus interpretation",
+  "model_calls_authorized_by_this_file": 0,
+  "gold_in_model_inputs": false,
+  "quality_gate_passed": false,
+  "limitations": [
+    "Balanced selection is not prevalence representative",
+    "Binary labels do not establish contradiction versus insufficient evidence",
+    "Full responses are composite statement groups",
+    "Public corpus may have appeared in model pretraining",
+    "No model execution or budget revision authorized by selection manifest"
+  ]
+}

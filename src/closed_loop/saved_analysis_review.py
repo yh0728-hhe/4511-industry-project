@@ -10,6 +10,9 @@ import json
 from pathlib import Path
 
 from .analysis_acceptance import gate_analysis
+from .typed_claim_inventory import build_typed_review_packet,summarize_typed_review
+
+from .typed_review_audit import build_audit_packet,summarize_typed_audit
 
 FINAL_KEYS=('decision','rationale','admitted_fact_ids','essential_gaps','thesis')
 
@@ -33,7 +36,7 @@ def _load(path):
     return value,hashlib.sha256(raw).hexdigest()
 
 
-def review_saved_run(run_dir,output_dir,*,review_path=None,proposal_name='proposal.json'):
+def review_saved_run(run_dir,output_dir,*,review_path=None,typed_review_path=None,typed_audit_path=None,proposal_name='proposal.json'):
     """Write a new review artifact outside the original run, without inference.
 
     Legacy result.json must be explicitly requested and must contain the original
@@ -60,7 +63,21 @@ def review_saved_run(run_dir,output_dir,*,review_path=None,proposal_name='propos
         if review_path is not None:
             review,review_sha=_load(Path(review_path))
         accepted=gate_analysis({k:proposal[k] for k in FINAL_KEYS},fingerprint,review=review)
-        report=dict(status='SAVED_ANALYSIS_REVIEW_WRITTEN',acceptance=accepted,
+        typed_packet=(build_typed_review_packet({k:proposal[k] for k in FINAL_KEYS},fingerprint)
+            if "packet" in accepted else None)
+        typed_summary=None;typed_sha=None
+        if typed_review_path is not None:
+            if typed_packet is None:raise ValueError("INVALID_SAVED_REVIEW_INPUT")
+            supplied,typed_sha=_load(Path(typed_review_path))
+            typed_summary=summarize_typed_review(typed_packet,supplied)
+        audit_packet=build_audit_packet(typed_packet,supplied) if typed_summary is not None else None
+        audit_summary=None;audit_sha=None
+        if typed_audit_path is not None:
+            if audit_packet is None:raise ValueError("INVALID_SAVED_REVIEW_INPUT")
+            audit,audit_sha=_load(Path(typed_audit_path))
+            audit_summary=summarize_typed_audit(typed_packet,supplied,audit)
+        report=dict(typed_audit_packet=audit_packet,typed_audit_summary=audit_summary,typed_audit_sha256=audit_sha,typed_review_packet=typed_packet,typed_review_completed=typed_summary is not None,
+            typed_review_summary=typed_summary,typed_review_sha256=typed_sha,status='SAVED_ANALYSIS_REVIEW_WRITTEN',acceptance=accepted,
             input_sha256=dict(plan=plan_sha,proposal=proposal_sha,review=review_sha),
             proposal_source=proposal_name,legacy_source_explicit=proposal_name=='result.json',
             review_supplied=review is not None,review_validated='review_summary' in accepted,
@@ -79,10 +96,12 @@ def main(argv=None):
     parser.add_argument('--run-dir',required=True)
     parser.add_argument('--output-dir',required=True)
     parser.add_argument('--review')
+    parser.add_argument('--typed-review',help='Optional exhaustive span annotations; diagnostic only, does not release a decision')
+    parser.add_argument('--typed-audit',help='Optional separately supplied span audit; diagnostic only')
     parser.add_argument('--proposal-name',choices=['proposal.json','result.json'],default='proposal.json')
     args=parser.parse_args(argv)
     try:
-        report=review_saved_run(args.run_dir,args.output_dir,review_path=args.review,proposal_name=args.proposal_name)
+        report=review_saved_run(args.run_dir,args.output_dir,review_path=args.review,typed_review_path=args.typed_review,typed_audit_path=args.typed_audit,proposal_name=args.proposal_name)
     except ValueError:
         print(json.dumps({'status':'INVALID_SAVED_REVIEW_INPUT'}));return 2
     state=report['acceptance']['acceptance_state']

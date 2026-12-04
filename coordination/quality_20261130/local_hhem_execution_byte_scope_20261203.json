@@ -1,0 +1,29 @@
+{
+  "scope": "Execution hashes bind observed local checkout bytes, not automatically Git-normalized blobs. Reconstruct CRLF from canonical LF when indicated, before binding verification; never change a sealed hash.",
+  "files": [
+    {
+      "path": "src/closed_loop/local_hhem.py",
+      "observed_execution_bytes_sha256": "d51990e433e2e7006f9e7e84175501bbf4b3790a5faf9bd06cfb489641ae760c",
+      "LF_normalized_sha256": "5fe109333e34616eb253c27bbbeb7edd46a9a5e5f39d91cd2d6eea7dd3828e90",
+      "CRLF_count": 80,
+      "LF_count": 80,
+      "UTF8_BOM": false
+    },
+    {
+      "path": "src/closed_loop/offline_network.py",
+      "observed_execution_bytes_sha256": "bab2f05c0e94c7195763a92e90f3927a7d12c7b96fbff034e19217145a4b4b67",
+      "LF_normalized_sha256": "aaa7ff1a4bdbcd5da215849dbf39b4be4a3f0bb6d3d47df676db20a888ef19d3",
+      "CRLF_count": 78,
+      "LF_count": 78,
+      "UTF8_BOM": false
+    },
+    {
+      "path": "scripts/run_local_hhem_probe_20261203.py",
+      "observed_execution_bytes_sha256": "b16b282681240f9de31a86164dc718f1dd0f9edfe672c9c95322ac2551d51f0d",
+      "LF_normalized_sha256": "ca9c7fd420045844a8e55ef3dea228e4ff820478d8f9de91ebfdfccde43ae730",
+      "CRLF_count": 1,
+      "LF_count": 39,
+      "UTF8_BOM": false
+    }
+  ]
+}

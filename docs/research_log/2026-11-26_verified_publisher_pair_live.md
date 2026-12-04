@@ -1,0 +1,9 @@
+# First real verified-publisher fixed-analysis comparison
+
+Pre-registered protocol committed in2c286f0 before model execution. This is the first actual use of the new trusted historical-publisher pair route, not a retry/replay of the completed dynamic discovery experiment. Source bytes were reused, old model responses were not. Captured HTTP/source hashes matched; re-verification returned the original source/fact IDs. The fixed source is a development case chosen for availability, not a holdout or representative sample.
+
+Both arms completed and returned MORE_DILIGENCE with9essential gaps. Committee-first consumed11CLI attempts/263.889seconds; single analyst consumed1CLI/18.027seconds. Overall harness282.792seconds,12of24shared reservations used. Source HTTP0; managed model network/inference count and invoice remainUNKNOWN. Frozen order was not randomised, and allowances/cost were not equal. The observed difference does not establish comparative quality or superiority.
+
+All12saved prompt hashes reconciled with dispatch journal; actual model-visible historical evidence, company token, mandate and cutoff were identical across arms. No checked private outcome-file/column markers appeared. Sealed source inputs were unchanged. These are literal artifact checks, not proof of pretrained-future-knowledge exclusion or source truth. Native generation/critique/refinement/scoring/review executed; Ragas/EvidenceCheckedCommittee and dynamic research were not part of this fixed-analysis comparison. No substantive recommendation was released, no retry or budget reset, no Y/training changes.
+
+Curated receipt: verified_publisher_pair_result_20261126.json. This motivates testing an OPTIONAL existing-baseline-first evidence screen, rather than assuming full deliberation is always worth its extra process cost. No default workflow switch or accuracy claim follows from one case.

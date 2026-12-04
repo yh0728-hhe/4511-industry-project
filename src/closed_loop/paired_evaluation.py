@@ -17,7 +17,7 @@ from .package_source import verify_wheel_source
 from .npm_source import verify_npm_source
 from .runtime import FactStore,committee_input,RunContext
 from .native_committee import NativeDialecticCommittee,NativeConfig
-from .single_analyst import SingleAnalystBaseline,SINGLE_ANALYST_INSTRUCTION
+from .single_analyst import SingleAnalystBaseline,SINGLE_ANALYST_INSTRUCTION,LEGACY_INSTRUCTION_PROFILE,baseline_instruction
 from .thesis_synthesis import ThesisSynthesizer
 from .analysis_acceptance import gate_analysis
 
@@ -59,8 +59,9 @@ def execute_fixed_evidence_pair(*,request,artifact_bytes,file_metadata,expected_
 
 
 def execute_verified_evidence_pair(*,request,source_items,output_dir,backend_factory,
-        approved=False,arm_order=('single_analyst','committee')):
+        approved=False,arm_order=('single_analyst','committee'),baseline_instruction_profile=LEGACY_INSTRUCTION_PROFILE):
     _validate_approval_order_and_bounds(approved,arm_order,request)
+    baseline_instruction(baseline_instruction_profile)
     if not callable(backend_factory):raise ValueError('explicit backend required')
     _validate_source_items(source_items)
     budget=CallBudget(request);budget.check()
@@ -77,10 +78,29 @@ def execute_verified_evidence_pair(*,request,source_items,output_dir,backend_fac
     plan_extra=dict(source_proofs=source_proofs,trusted_verifier_input=True,
         assessment_scope='fixed_evidence_analysis_only_not_research')
     return _run_pair_core(request=request,facts=tuple(facts),plan_extra=plan_extra,
-        output_dir=output_dir,backend_factory=backend_factory,arm_order=arm_order,budget=budget)
+        output_dir=output_dir,backend_factory=backend_factory,arm_order=arm_order,budget=budget,baseline_instruction_profile=baseline_instruction_profile)
 
 
-def _run_pair_core(*,request,facts,plan_extra,output_dir,backend_factory,arm_order,budget):
+def execute_no_evidence_pair(*, request, output_dir, approved=False,
+        arm_order=('single_analyst','committee'),baseline_instruction_profile=LEGACY_INSTRUCTION_PROFILE):
+    """Exercise both real empty-evidence paths without constructing live transport.
+    Missing evidence is unknown, never a financing negative or quality pass.
+    """
+    _validate_approval_order_and_bounds(approved, arm_order, request)
+    baseline_instruction(baseline_instruction_profile)
+    class NoInferenceBackend:
+        process_count = 0
+        def __init__(self, budget): self.call_budget = budget
+        def generate(self, *args, **kwargs):
+            raise RuntimeError('EMPTY_EVIDENCE_MUST_NOT_DISPATCH_MODEL')
+    return _run_pair_core(request=request, facts=(),
+        plan_extra=dict(source_proofs=[], assessment_scope='empty_evidence_abstention_not_research'),
+        output_dir=output_dir, backend_factory=lambda budget, root: NoInferenceBackend(budget),
+        arm_order=arm_order, budget=CallBudget(request),baseline_instruction_profile=baseline_instruction_profile)
+
+
+def _run_pair_core(*,request,facts,plan_extra,output_dir,backend_factory,arm_order,budget,baseline_instruction_profile=LEGACY_INSTRUCTION_PROFILE):
+    selected_instruction=baseline_instruction(baseline_instruction_profile)
     store=FactStore();store.merge(list(facts));view=committee_input(request,store,1)
     config=NativeConfig(selection_policy='balanced_per_side')
     root=Path(output_dir);root.mkdir(parents=True,exist_ok=False)
@@ -89,7 +109,7 @@ def _run_pair_core(*,request,facts,plan_extra,output_dir,backend_factory,arm_ord
     plan=dict(mode='FIXED_EVIDENCE_PAIR_NOT_AN_OUTCOME_BACKTEST',company=asdict(request.company),
         mandate=request.mandate,as_of=request.as_of.isoformat(),model=request.model_version,
         source_policy=request.source_policy,evidence_sha256=evidence_sha,
-        prompt_bundle_sha256=prompt_fingerprint(),baseline_instruction_sha256=digest(SINGLE_ANALYST_INSTRUCTION),
+        prompt_bundle_sha256=prompt_fingerprint(),baseline_instruction_sha256=digest(selected_instruction),baseline_instruction_profile=baseline_instruction_profile,
         native_config=asdict(config),arm_order=list(arm_order),
         max_total_model_calls=request.max_model_calls,deadline=request.deadline.isoformat(),
         max_http_requests=0,http_budget_scope='source retrieval only; CLI transport network requests remain unknown',research_disabled=True,Y_read=False,predictive_accuracy_evaluated=False,
@@ -120,7 +140,7 @@ def _run_pair_core(*,request,facts,plan_extra,output_dir,backend_factory,arm_ord
         start=time.monotonic();committee=None
         try:
             budget.check()
-            proposal,committee=_assess_arm(arm,backend,budget,view,request,store,config,root,admitted_fact_ids)
+            proposal,committee=_assess_arm(arm,backend,budget,view,request,store,config,root,admitted_fact_ids,baseline_instruction_profile=baseline_instruction_profile)
             acceptance=gate_analysis(proposal,plan['fingerprint']+':'+arm)
             entry=dict(arm=arm,status='EXECUTED_REVIEW_PENDING',proposal=proposal,acceptance=acceptance)
         except BudgetStopped as exc:
@@ -145,11 +165,11 @@ def _run_pair_core(*,request,facts,plan_extra,output_dir,backend_factory,arm_ord
     return result
 
 
-def _assess_arm(arm,backend,budget,view,request,store,config,root,admitted_fact_ids):
+def _assess_arm(arm,backend,budget,view,request,store,config,root,admitted_fact_ids,*,baseline_instruction_profile=LEGACY_INSTRUCTION_PROFILE):
     """Shared assessment path; caller owns allocation and failure policy."""
     committee=None
     if arm=='single_analyst':
-        raw=SingleAnalystBaseline(backend,budget).assess(view)
+        raw=SingleAnalystBaseline(backend,budget,instruction_profile=baseline_instruction_profile).assess(view)
         (root/'single_analyst_raw.json').write_text(json.dumps(raw,indent=2)+'\n',encoding='utf-8')
         proposal={key:raw[key] for key in ('decision','rationale','essential_gaps','thesis','admitted_fact_ids')}
     else:

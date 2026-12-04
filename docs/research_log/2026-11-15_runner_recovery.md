@@ -1,0 +1,7 @@
+# Overnight queue failure and bounded recovery
+
+Original run01:19:42–02:03:35 America/Port-au-Prince November15 stopped on an internal publication path allowlist error. Ten Claude calls completed (fiveworker/fivereview),zero explicit account-limit events. It did not consume two windows and did not resume03:41. No claim of uninterrupted overnight work.
+
+Already privately pushed:workflowaudit,two funding batches,specialisttool/actionloop implementation. Thesis implementation+review also completed,but result artifact directory was absent from publicationallowlist. Root verified task-ownedfiles and reran14thesis tests,10specialisttests,and204fundingtests(202pass2skip);preservedthesiscode/offlineartifacts inbf374aa. Root fulltests-suite retry stalled and was stopped;reviewer earlier reported fullsuite success,but root doesnot claim its stalledretry passed. Syntheticfixture demonstration is not livepredictionaccuracy.
+
+Recovery narrowly allows results/candidates/thesis_synthesis_20261115/ only. Other forbidden/raw/secret/pre-existing-user-file protections remain. Controller now supports exact completedjob filtering and stop-before-launch. Prior failed state/finalsummary retained inruntime archives. Remaining funding3/funding4/finalreconciliation resume in second knownquota window,hardstop08:35local as originally authorized. If an explicitquota error occursnow,stop;do notpromise bothwindowsconsumed. CurrentY121/24050.4% unchanged,proposedfundingleads awaitrootreview.

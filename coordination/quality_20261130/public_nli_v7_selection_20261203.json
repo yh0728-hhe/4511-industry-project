@@ -1,0 +1,53 @@
+{
+  "status": "PUBLIC_INPUTS_AND_GOLD_FROZEN_NOT_EXECUTED",
+  "source_ids": [
+    "15111",
+    "15302"
+  ],
+  "case_ids": [
+    "13152",
+    "13153",
+    "13157",
+    "13156",
+    "14296",
+    "14294",
+    "14297",
+    "14295"
+  ],
+  "excluded_source_ids": [
+    "12218",
+    "12342",
+    "14300",
+    "14318",
+    "14319",
+    "14323",
+    "14327",
+    "14334",
+    "14339",
+    "14347",
+    "14353",
+    "14355",
+    "14357",
+    "14360",
+    "14366",
+    "14373",
+    "14390",
+    "14394",
+    "14404",
+    "14418",
+    "15397",
+    "15533"
+  ],
+  "source_count": 2,
+  "response_count": 8,
+  "human_labels": {
+    "supported": 4,
+    "not_supported": 4
+  },
+  "input_sha256": "9d45a0a31691dbeb2a1f6e547686baf7495e645ce4cd957394ca37a78db8f884",
+  "gold_sha256": "3a07ef5c1544affd09eccd27c1c7b4ce382da64c2175173243854a544dd1dc3f",
+  "corpus_commit": "c103204b9ce28d6bbad859304bf30de72b8ed8fe",
+  "response_corpus_sha256": "e4c2e4ac24fff676d8984cc61c35d791612fadc58015335d97dd632375e18073",
+  "source_corpus_sha256": "0dffc26ea9f3c1c3d7c7e8336b56ef1646e3cec876edffcca3c9c624d12d578b",
+  "quality_gate_passed": false
+}

@@ -1,0 +1,9 @@
+{
+  "protocol_id": "QUALITY-AUTOMATED-REVIEW-20261202-002",
+  "canonical_sha256": "ea30f678591d9699fa1a3eb9095aba385de720d4d2e558981f801e766d701e01",
+  "parent_protocol_sha256": "d1d97790c0a69e8308f3bf326d0027f10dd27c18a59f117ea78c82bb2be90b60",
+  "case_manifest_sha256": "f63e2848742a3852cd032187230a31df40e84494e2452b556f38a03a56b9990f",
+  "reference_inference_dispatched": false,
+  "formal_report_evaluation_dispatched": false,
+  "quality_gate_passed": false
+}

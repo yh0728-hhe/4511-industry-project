@@ -1,0 +1,63 @@
+{
+  "status": "IDENTITY_ONLY_NOMINEES_PENDING_UPDATED_EXPOSURE_AUDIT",
+  "seed": "QUALITY-ACCEPTANCE-20261130-001:identity-only-heldout-v1",
+  "method": "Continue original ascending SHA256(seed|original_YC_slug); excludes all old exclusion refs plus exposed Marr/DryMerge. No source or outcome selection.",
+  "identity_csv_sha256": "9ac6b85e33e7f57b301a0b3acdd4e75a98642e4c781b3ca7a2e37639aa4b51fd",
+  "excluded_refs": [
+    "abel",
+    "adagy-robotics",
+    "aedilic",
+    "aether-energy",
+    "agenthub",
+    "agentic-labs-2",
+    "aidy",
+    "airfront",
+    "alacrity",
+    "alai",
+    "amber-ai",
+    "anaphero",
+    "attunement",
+    "corefin",
+    "danswer",
+    "drymerge",
+    "hatchet-2",
+    "lantern-2",
+    "marr-labs",
+    "million-js",
+    "resonance",
+    "zep-ai"
+  ],
+  "cases": [
+    {
+      "company_ref": "quary",
+      "name": "Quary",
+      "domain": "www.quary.dev",
+      "yc_url": "https://www.ycombinator.com/companies/quary",
+      "original_declared_url": "https://www.quary.dev",
+      "rank_sha256": "098398f9840b000ac44d797bdaba25536cfa096c226f5ca8cb89a5b78dc58bbb"
+    },
+    {
+      "company_ref": "synsorybio",
+      "name": "SynsoryBio",
+      "domain": "www.synsorybio.com",
+      "yc_url": "https://www.ycombinator.com/companies/synsorybio",
+      "original_declared_url": "https://www.synsorybio.com/",
+      "rank_sha256": "0aaffb479d3e9e5f62060958643c75987c725ce52e9d2be628030d910e391982"
+    }
+  ],
+  "record_exposure_clear": false,
+  "sources_inspected_for_selection": false,
+  "candidate_frozen": false,
+  "source_success_replacement_allowed": false,
+  "dispatch_authorized": false,
+  "new_model_calls": 0,
+  "new_HTTP": 0,
+  "quality_gate_passed": false,
+  "known_exposure_flags": [
+    {
+      "company_ref": "synsorybio",
+      "scope": "User-provided prior funding research in this conversation mentioned an NSF grant; no source body inspected this turn.",
+      "action": "Must resolve conservative exclusion and update exposure intent before any independent-test claim; do not silently swap after looking at sources."
+    }
+  ]
+}

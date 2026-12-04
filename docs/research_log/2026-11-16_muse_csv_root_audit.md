@@ -1,0 +1,19 @@
+# Independent review of user-supplied Muse research CSV
+
+Input102rows,102uniquecompanyIDs. Original file retained unchanged in user Downloads; filename/hash receipt versioned. Detailed102-row root dispositions in data/metadata/muse_csv_review_20261116/root_audit.md. Table completeness is not102full-body verifications:25 classified read(including2obscured and1limitedarchive),69summary(including2identity-onlybodychecks),6reuse,2restricted.
+
+## Two admissions, not the claimed Focal increment
+
+BetterBasket: independently read Ben Lang NextPlay original newsletter https://nextplayso.substack.com/p/next-play-opportunities-917 dated2024-09-17. Paragraph identifies Leon founderCEO,BetterBasket,YCW24,grocerypricing and recently raised overUSD1M. AdoptSOURCE_PUBLICATION_DATE,nottransactiondate. Exactamountunknown;originalamounttext andexclusiveUSD1Mlowerboundpreserved,notconvertedintoexactroundamount. Namedround/investors/instrumentnotasserted.
+
+ErisBiotech: independently read BioSpace original reporting https://www.biospace.com/business/founders-face-pressure-from-all-sides-as-biotech-crawls-toward-recovery dated2026-05-06. Context discussesraisingcapitalandinvestors;CEOEvitaWeagelrecentlyreceivedcheckforErisfrombaseballteamowner. AdoptunspecifiedfinancingeventandSOURCE_PUBLICATION_DATE underexistingpolicy. Amount,instrument,investorname,transactiondatenotdisclosed;donotassigncumulativeUSD500K. NotproofclosingbeforeApril4. TheCSVincorrectlyrequiredactualsaledateandnamedroundforthisnonSECdisclosure.
+
+FocalUSD5Mrejected:JohnConnellfinancialadvisorsoftwarecompanynotourAIfilmmakingFocal;alreadyexcludedinbatch7. Midenpolygonspinoutnotmatchedtoourmiden.co/Tyrus. Attunementdomainmismatchfrombatch5remainsidentityblock;quarterfirstdate/amountabsencearenotvalidstandalonerejectiongrounds. VelesMay23signatureisnotfirstsale;prewindowfirstsalesalreadyknown.
+
+## Followup priority
+
+Read actual source/provider body and identity for Dragoneye2024-07-03,AndyAI2024-04-10,Nuanced2024-08-01/2026-02-01,Eggnog2026-03-26,PocketPod2024-07-05. MonthprecisionFileForgeJuly2024,ScritchJuly2024,MetoficoJune2024areinsidewindow;readactualsourcebeforeadmission. Do notinventuniversalSECcorroborationrequirementsorinterpretunchangedtotalasnonewround. KabilahJuly15isdayprecision,notmonthonly. Ecliptorclosuredateunknown. Old-source-modifieddatesandrepublishedcumulativesnotnewevents.
+
+## Reproduction and limits
+
+205fundingtests:203pass,2optionalcache-skips;33outcometestsallpass. Bothbuildersrepeatedbyte-identically. Funding128to130,composite138to140,100unresolved. NoAPIcalls,nofinancingnegative,frozen/verifieduntouched,teamrepountouched. No new runner launched. Onlytwo sourcesindependentlyadmitted;other100rowsnotdeclaredfullyverified.

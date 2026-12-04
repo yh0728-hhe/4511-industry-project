@@ -1,0 +1,25 @@
+{
+  "status": "FROZEN_BEFORE_SAVED_REAL_BODY_REPLAY",
+  "mode": "EXPLICIT_OPT_IN_ONLY",
+  "generic_publisher_policy_unchanged": true,
+  "source_url": "Exact HTTPS www.ycombinator.com/companies/<single-lowercase-slug>, no query/fragment/credentials/aliases",
+  "layout": "Unique visible ShowPage UUID root; one exact company h1 and matching official-domain labelled link in same root; exactly one bounded substantive div.prose inside section",
+  "reject": [
+    "navigation/hidden/script-only binding",
+    "multiple profile roots or company headlines",
+    "ambiguous or nested prose",
+    "unclosed/misnested root",
+    "wrong domain or unsafe anchor",
+    "post-cutoff capture",
+    "template-only shells",
+    "missing valid memento or mismatched original URL"
+  ],
+  "non_claims": [
+    "historical domain legal ownership",
+    "claim truth",
+    "editorial independence",
+    "financing event or Y label",
+    "independent holdout quality"
+  ],
+  "first_saved_replay": "Development fixture only; keep original held probe unchanged; zero new HTTP/model calls"
+}

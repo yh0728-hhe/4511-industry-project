@@ -1,0 +1,125 @@
+{
+  "status": "PINNED_LOCAL_MODEL_ELIGIBLE_FOR_PUBLIC_BENCHMARK_NOT_PRODUCTION",
+  "model_repository": "vectara/hallucination_evaluation_model",
+  "revision": "de9a5e6ba9ba49531a022dba17e35ffeb2a6fad8",
+  "license": "Apache-2.0",
+  "foundation_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "files": [
+    {
+      "relative_path": "hhem/README.md",
+      "repository": "vectara/hallucination_evaluation_model",
+      "revision": "de9a5e6ba9ba49531a022dba17e35ffeb2a6fad8",
+      "bytes": 15801,
+      "sha256": "85f87c95ca2ced124cc3a2f2ff27ea00874787d460b684ab12755b9eac0f677c",
+      "seconds": 0.247
+    },
+    {
+      "relative_path": "hhem/config.json",
+      "repository": "vectara/hallucination_evaluation_model",
+      "revision": "de9a5e6ba9ba49531a022dba17e35ffeb2a6fad8",
+      "bytes": 389,
+      "sha256": "773139fe764fe20e146ab14e627b188ccafae35f93cf6f5258dc6c237016b870",
+      "seconds": 0.157
+    },
+    {
+      "relative_path": "hhem/configuration_hhem_v2.py",
+      "repository": "vectara/hallucination_evaluation_model",
+      "revision": "de9a5e6ba9ba49531a022dba17e35ffeb2a6fad8",
+      "bytes": 760,
+      "sha256": "ec57fe344e3104d0d4a99b13d893529aac1e2bd69e83c2814235baf37cdcacc7",
+      "seconds": 0.147
+    },
+    {
+      "relative_path": "hhem/modeling_hhem_v2.py",
+      "repository": "vectara/hallucination_evaluation_model",
+      "revision": "de9a5e6ba9ba49531a022dba17e35ffeb2a6fad8",
+      "bytes": 2767,
+      "sha256": "f1fcfd46e85eef7b941efdcc854ad33e914d328126e28206ca965154e64da262",
+      "seconds": 0.146
+    },
+    {
+      "relative_path": "hhem/model.safetensors",
+      "repository": "vectara/hallucination_evaluation_model",
+      "revision": "de9a5e6ba9ba49531a022dba17e35ffeb2a6fad8",
+      "bytes": 438535352,
+      "sha256": "634de18a38cf1e991c1acd0f7a9e0d30f7ea187fba42bb4798f862d3edd31e72",
+      "seconds": 11.105
+    },
+    {
+      "relative_path": "foundation/config.json",
+      "repository": "google/flan-t5-base",
+      "revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+      "bytes": 1404,
+      "sha256": "7c1853dbfa0e4aac093eb109a358b6ab25fe86b7c15185a91322f0ed26f0f940",
+      "seconds": 0.294
+    },
+    {
+      "relative_path": "foundation/special_tokens_map.json",
+      "repository": "google/flan-t5-base",
+      "revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+      "bytes": 2201,
+      "sha256": "5c87151ef0f72a99d1f766a4c418bd2a1f90aaa30a8e22fe5eca9641daebb64f",
+      "seconds": 0.111
+    },
+    {
+      "relative_path": "foundation/spiece.model",
+      "repository": "google/flan-t5-base",
+      "revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+      "bytes": 791656,
+      "sha256": "d60acb128cf7b7f2536e8f38a5b18a05535c9e14c7a355904270e15b0945ea86",
+      "seconds": 0.253
+    },
+    {
+      "relative_path": "foundation/tokenizer.json",
+      "repository": "google/flan-t5-base",
+      "revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+      "bytes": 2424064,
+      "sha256": "fe2ebbbbde2985be723e0ce18217853e4020c5e9d35bd07be2c27ab9d3ead57a",
+      "seconds": 0.238
+    },
+    {
+      "relative_path": "foundation/tokenizer_config.json",
+      "repository": "google/flan-t5-base",
+      "revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+      "bytes": 2537,
+      "sha256": "4c55124402e4ce48c7125d04b9af152a125eda9e7c80829f8f99f2ec69f3f68d",
+      "seconds": 0.108
+    }
+  ],
+  "model_card": "https://huggingface.co/vectara/hallucination_evaluation_model",
+  "reviewed_code": [
+    "configuration_hhem_v2.py",
+    "modeling_hhem_v2.py"
+  ],
+  "source_review": "Imports torch/transformers and the local config. Forward/predict are tensor operations. The constructor reads foundation config/tokenizer; these are explicitly rebound to pinned local files. No eval/exec/subprocess/file-write path is used in reviewed model code. populate is not used. Python socket guard plus HF offline mode are tested controls, not an OS sandbox against hostile native code.",
+  "compatibility_warning": "Upstream model_type string differs from config class; all weight keys match and toy scores match official examples. Keep warning and full loading_info.",
+  "initial_smoke_harness_failure": "JSON serialization of empty set after successful toy inference; original script preserved, serialization-only correction verified. No formal benchmark replay.",
+  "smoke": {
+    "status": "LOCAL_CPU_MODEL_LOADED_AND_TOY_SMOKE_COMPLETED",
+    "scores": [
+      0.01106148399412632,
+      0.6473637819290161
+    ],
+    "loading_info": {
+      "missing_keys": [],
+      "unexpected_keys": [],
+      "mismatched_keys": [],
+      "error_msgs": []
+    },
+    "seconds": 1.94,
+    "device": "cpu",
+    "torch": "2.15.0+cpu",
+    "threshold_fixed": 0.5,
+    "weights_trained_or_modified": false,
+    "benchmark_accuracy_measured": false,
+    "network_during_model_load_or_inference": false,
+    "CLI_calls": 0,
+    "API_calls": 0,
+    "quality_gate_passed": false
+  },
+  "model_weights_trained": false,
+  "threshold_fixed_before_benchmark": 0.5,
+  "upstream_RAGTruth_exposure_unknown": true,
+  "no_company_data_or_private_reports_sent": true,
+  "quality_gate_passed": false
+}

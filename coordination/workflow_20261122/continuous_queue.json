@@ -1,0 +1,202 @@
+{
+  "as_of": "2026-11-24T23:11:13.629096+00:00",
+  "goal": "ENGINEERING_CONTINUING_BY_EXPLICIT_USER_REQUEST_UI_STATUS_BLOCKED",
+  "orchestration": "Codex active goal dispatches bounded Claude tasks, reviews and continues; not an installed daemon or provider-quota reset mechanism",
+  "routine_user_confirmation_required": false,
+  "prohibited": [
+    "new paid API credentials/services",
+    "budget resets",
+    "slides/demo expansion",
+    "Y rule changes",
+    "unbounded retries"
+  ],
+  "tasks": [
+    {
+      "id": "SOURCE_PREFLIGHT",
+      "state": "REVIEWED_PUBLISHED",
+      "commit": "3a723c9",
+      "primary": "Claude",
+      "reviewer": "Codex"
+    },
+    {
+      "id": "CLI_BACKEND",
+      "state": "REVIEWED_FULL_REGRESSION_PASSED",
+      "primary": "Claude",
+      "reviewer": "Codex",
+      "evidence": "claude_cli_backend_task.json"
+    },
+    {
+      "id": "CLI_HARDEN",
+      "state": "REVIEWED_FULL_REGRESSION_PASSED",
+      "primary": "Claude",
+      "reviewer": "Codex",
+      "evidence": "claude_cli_hardening_task.json"
+    },
+    {
+      "id": "TYPED_CLI_LIVE_PROBE",
+      "state": "REAL_TYPED_CLI_CALL_PASSED",
+      "max_CLI_process_attempts": 1,
+      "max_seconds": 120,
+      "experiment_API_calls": 0,
+      "inputs": "Synthetic identity and empty evidence; wiring test, not a company investment result",
+      "actual_cli_attempts": 1,
+      "elapsed_seconds": 7.582,
+      "inner_inference_count": "UNKNOWN"
+    },
+    {
+      "id": "HISTORICAL_SOURCE",
+      "state": "HATCHET_NARROW_PACKAGE_SOURCE_ADMITTED",
+      "evidence": "data/metadata/workflow_20261121/pypi_source_admission_20261123.json; only SDK README, no business metrics"
+    },
+    {
+      "id": "REAL_COMPANY_FULL_LOOP",
+      "state": "ONE_REAL_SOURCE_BOUNDED_RUNTIME_EXECUTED_WITH_GROUNDING_FINDINGS",
+      "requirements": [
+        "hash-verified package source scoped to SDK README",
+        "source-first validation before CLI construction/dispatch",
+        "fixed model/call/time bounds",
+        "no expanded paid API budget"
+      ],
+      "evidence": "data/metadata/workflow_20261121/hatchet_package_runtime_20261123.json",
+      "next_action": "Address unsupported inferences before accepting model analysis; expand historical sources without current-web fallback"
+    },
+    {
+      "id": "BASELINE_COMPARISON",
+      "state": "ONE_REAL_FIXED_EVIDENCE_PAIR_EXECUTED_BOTH_ABSTAIN",
+      "requirements": [
+        "independent gold",
+        "identical inputs and model",
+        "preserve failures"
+      ],
+      "evidence": "data/metadata/workflow_20261121/paired_evaluation_result_20261124.json",
+      "next_action": "Do not replay. Fix observed structured-text formatting offline; preserve grounding limitations and do not claim predictive accuracy or multi-agent superiority."
+    },
+    {
+      "id": "PACKAGE_SOURCE_VERIFIER",
+      "state": "CODEX_IMPLEMENTED_AFTER_CLAUDE_TIMEOUT_VALIDATED",
+      "primary": "Codex fallback implementation after recorded Claude timeout",
+      "reviewer": "Codex",
+      "next_action": "Source-first entry point integrated and fresh acquisition/current baseline verified; no additional replay needed.",
+      "tests": "12 focused; full readiness passed"
+    },
+    {
+      "id": "SEMANTIC_GROUNDING_REVIEW",
+      "state": "REVISED_SYSTEM_LIVE_TESTED_STILL_UNSUPPORTED_PRO_ARGUMENT",
+      "primary": "Claude",
+      "reviewer": "Codex",
+      "evidence": "data/metadata/workflow_20261121/grounding_generation_result_20261123.json",
+      "requirements": [
+        "Do not relabel syntactically valid citations as semantic support",
+        "Review unsupported maturity inference and linked-target assertions",
+        "No automatic live replay or budget reset",
+        "Preserve failed/overreaching argument evidence and final MORE_DILIGENCE"
+      ],
+      "next_action": "No repeat probe; strengthen independent acceptance and acquire richer admissible evidence. Prompt-only mitigation is insufficient."
+    },
+    {
+      "id": "CLAUDE_WORKER_DIAGNOSTICS",
+      "state": "SAFE_MODE_READ_AND_SMALL_CODING_TASK_VERIFIED",
+      "reason": "Two bounded coding invocations timed out without files; no automatic retry. Research structured-output invocations worked.",
+      "requirements": [
+        "Capture safe partial lifecycle signals for a future bounded coding task",
+        "Do not publish raw prompts or model trace",
+        "Do not launch repeated workers without new diagnostic evidence"
+      ],
+      "evidence": "data/metadata/workflow_20261121/claude_worker_diagnostic_20261123.json",
+      "result": "One actual Read and successful result in6.204s; separate two-file coding task exit0 in45.58s. Prior timeout root cause remains unproven."
+    },
+    {
+      "id": "RICHER_HISTORICAL_SOURCE",
+      "state": "MILLION_HISTORICAL_NPM_README_ADMITTED_RUNNER_INTEGRATED",
+      "requirements": [
+        "Original cohort identity-only sampling",
+        "Immutable timestamp/hash-bound artifacts or independently dated original publications",
+        "Do not treat current project descriptions as historical features",
+        "Do not treat source absence as business failure",
+        "No new paid API or Y changes"
+      ],
+      "evidence": "data/metadata/workflow_20261121/npm_source_admission_20261123.json",
+      "next_action": "Use source scope and independent claim review when planning a future bounded run; do not infer performance/adoption from documentation. Lantern metadata had9 pre-cutoff artifacts but no file fetched under this acquisition cap."
+    },
+    {
+      "id": "NPM_SOURCE_VERIFIER",
+      "state": "CLAUDE_IMPLEMENTED_CODEX_REVIEWED_FULL_OFFLINE_PASSED",
+      "primary": "Claude",
+      "reviewer": "Codex",
+      "evidence": "coordination/workflow_20261122/claude_npm_source_task.json",
+      "offline_tests": {
+        "total": 587,
+        "passed": 584,
+        "skipped": 3
+      },
+      "new_company_model_calls": 0
+    },
+    {
+      "id": "FINAL_ANALYSIS_ACCEPTANCE",
+      "state": "GATE_AND_OFFLINE_SAVED_REVIEW_PATH_VALIDATED",
+      "evidence": "data/metadata/workflow_20261121/saved_analysis_review_validation_20261123.json",
+      "next_action": "Independent reference review pending; do not auto-fill reviewer judgments or spend model calls to simulate external review."
+    },
+    {
+      "id": "AUTOMATED_PACKAGE_ACQUISITION",
+      "state": "ONE_FRESH_LIVE_ACQUISITION_TO_CURRENT_BASELINE_VERIFIED",
+      "evidence": "data/metadata/workflow_20261121/live_acquisition_analyst_result_20261124.json",
+      "primary": "Claude partial draft; Codex completion/review",
+      "next_action": "Do not replay this check. Source coverage and independent model-quality reference data remain limited."
+    },
+    {
+      "id": "ARGUMENT_OUTPUT_FORMAT",
+      "state": "OFFLINE_FIXED_THREE_REAL_BAD_FIELDS_REJECTED_ORIGINALS_RETAINED",
+      "evidence": "data/metadata/workflow_20261121/output_text_validation_20261124.json",
+      "requirements": [
+        "Preserve original sealed pair and raw outputs",
+        "Investigate JSON-encoded refined_argument inside typed content and stray baseline suffix",
+        "No additional company model calls to hide/repair this run",
+        "Formatting fixes cannot certify semantic support"
+      ],
+      "next_action": "No replay of sealed pair. New prompt fingerprint requires new protocol for any later live study. Syntax checks are not semantic validation."
+    },
+    {
+      "id": "SCOPE_ACCEPTANCE_AUDIT",
+      "state": "AUDITED_NOT_COMPLETE_CLEAN_OFFLINE_REPRODUCED",
+      "evidence": "data/metadata/workflow_20261121/workflow_acceptance_update_20261124.json",
+      "next_action": "Independent review owner/results pending; eight-item unreviewed packet published. Current full refinement live path remains unverified."
+    },
+    {
+      "id": "INDEPENDENT_SOURCE_REVIEW",
+      "state": "PACKET_PUBLISHED_ALL_EIGHT_PENDING",
+      "evidence": "data/metadata/workflow_20261121/independent_review_packet_20261124/README.md",
+      "next_action": "Optional later effectiveness evaluation, NOT prerequisite or blocker for engineering."
+    },
+    {
+      "id": "RAGAS_SOURCE_SUPPORT",
+      "state": "SAVED_INTERFACE_IMPLEMENTED_LIVE_MISMATCH_OFFLINE_CORRECTED",
+      "evidence": "data/metadata/workflow_20261121/saved_ragas_result_20261124.json",
+      "next_action": "Do not replay sealed check; preserve failure. Continue role-based integration, keep automated diagnostics distinct from human review and investment gates."
+    },
+    {
+      "id": "ODR_RESEARCH_ROLE",
+      "state": "OPTIONAL_ROLE_PATTERN_MAIN_RUNTIME_OFFLINE_VALIDATED",
+      "evidence": "data/metadata/workflow_20261121/odr_adapter_validation_20261124.json",
+      "next_action": "No full upstream graph/real research-quality claim. Preserve source/date/budget gates and distinguish automatic evidence assessment."
+    },
+    {
+      "id": "EVIDENCE_SUPPORT_FEEDBACK",
+      "state": "REAL_BOUNDED_FULL_PATH_EXECUTED_WITH_PLACEHOLDER_FINDING_OFFLINE_FIXED",
+      "evidence": "data/metadata/workflow_20261121/full_evidence_feedback_result_20261124.json",
+      "next_action": "Make existing acquisition/run/receipts accessible by one bounded CLI command; do not replay sealed run or claim broad accuracy."
+    },
+    {
+      "id": "BOUNDED_PACKAGE_COMMAND",
+      "state": "OFFLINE_TESTED_AND_CAPTURED_REAL_OUTPUT_REPLAY_VALIDATED",
+      "evidence": "data/metadata/workflow_20261121/package_workflow_validation_20261124.json",
+      "next_action": "Clean-checkout reproduction and no-redispatch checks; broader historical business sources remain limited."
+    },
+    {
+      "id": "EXTERNAL_REFERENCE_SANITY",
+      "state": "THREE_EXTERNAL_HUMAN_REFERENCE_ITEMS_MATCHED_ONE_PREMISE",
+      "evidence": "data/metadata/workflow_20261121/external_nli_result_20261124.json",
+      "next_action": "Do not call3items general accuracy or run arbitrary larger benchmarks. Domain coverage remains separate."
+    }
+  ]
+}

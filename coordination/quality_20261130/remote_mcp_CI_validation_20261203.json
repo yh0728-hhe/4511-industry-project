@@ -1,0 +1,43 @@
+{
+  "status": "REMOTE_ENGINEERING_CI_VERIFIED_NOT_ANALYSIS_ACCEPTANCE",
+  "source_commit": "cde4df35eb0d81215a9f63d9d68ee71e8a13ad28",
+  "repository": "YueYu-Rose/4511-industry-project",
+  "run_id": 47041367679,
+  "event": "push",
+  "run_url": "https://github.com/YueYu-Rose/4511-industry-project/actions/runs/47041367679",
+  "status_observed": "completed",
+  "conclusion": "success",
+  "jobs": [
+    {
+      "id": 144030229655,
+      "name": "MCP transport (ubuntu-latest)",
+      "conclusion": "success",
+      "targeted_tests": 7,
+      "test_seconds": 1.972,
+      "log_verified": true
+    },
+    {
+      "id": 144030229856,
+      "name": "MCP transport (windows-latest)",
+      "conclusion": "success",
+      "targeted_tests": 7,
+      "test_seconds": 2.396,
+      "log_verified": true
+    },
+    {
+      "id": 144030229938,
+      "name": "readiness",
+      "conclusion": "success",
+      "steps_verified": [
+        "fixed offline pipeline",
+        "completed-run resume skips dispatch",
+        "integrated research with injected I/O"
+      ]
+    }
+  ],
+  "query_correction": "Previous short-SHA queries returning no runs did not establish absence. Full head SHA returned push and PR runs. No workflow setting change or manual rerun was needed.",
+  "scope": "Hosted CI installs official SDK and exercises synthetic MCP transport, real service cleanup and offline engine report. No live Claude provider, Jeff host, full outcome classifier or company quality claim.",
+  "quality_gate_passed": false,
+  "live_provider_verified": false,
+  "new_research_model_calls": 0
+}

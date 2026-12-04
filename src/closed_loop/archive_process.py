@@ -13,6 +13,7 @@ from pathlib import Path
 
 from .cli_backend import ProcessExecutor
 from .guards import BudgetStopped
+from .source_process_errors import completed_source_timeout
 from .archive_transport import RetrievalFailed, archive_url_allowed
 
 def _reject_duplicate_keys(items):
@@ -72,6 +73,8 @@ class IsolatedArchiveHTTPClient:
     @staticmethod
     def _parse_response(returncode, stdout, url, max_bytes):
         if type(returncode) is not int or returncode != 0:
+            if completed_source_timeout(returncode,stdout,worker='archive'):
+                raise BudgetStopped('ARCHIVE_REQUEST_TIMEOUT')
             raise RetrievalFailed('HTTP_TRANSPORT_ERROR')
         if not isinstance(stdout, bytes) or len(stdout) > 2 * max_bytes + 131072:
             raise RetrievalFailed('HTTP_TRANSPORT_ERROR')

@@ -59,6 +59,22 @@ class CommonCrawlRecordTests(unittest.TestCase):
         self.assertFalse(receipt['domain_ownership_independently_certified'])
         self.assertEqual(receipt['compressed_sha256'],hashlib.sha256(response.body).hexdigest())
         self.assertEqual(receipt['source_http_requests'],0)
+    def test_exact_repository_links_come_from_same_verified_html_bytes(self):
+        html=HTML.replace(b'</body>',b'<a href="https://github.com/exampleorg/exampleco">Code</a><a href="https://github.com/exampleorg/exampleco/blob/main/LICENSE">License</a><a href="https://github.com/exampleorg/exampleco?token=x">Bad</a></body>')
+        candidate,record,receipt=verify(fixture(html=html))
+        links=receipt['observed_repository_links']
+        self.assertEqual(len(links),1)
+        self.assertEqual(links[0]['repository_url'],'https://github.com/exampleorg/exampleco')
+        self.assertEqual(links[0]['found_in_source_id'],candidate.source_id)
+        self.assertEqual(links[0]['observed_at'],record.availability_upper_bound.isoformat())
+        self.assertEqual(links[0]['html_sha256'],hashlib.sha256(html).hexdigest())
+    def test_observed_repository_targets_are_bounded_and_not_implicit_aliases(self):
+        anchors=b''.join(('<a href="https://github.com/org/repo'+str(i)+'">Code</a>').encode() for i in range(6))
+        anchors+=b'<a href="https://www.github.com/org/repo">Alias</a>'
+        _,_,receipt=verify(fixture(html=HTML.replace(b'</body>',anchors+b'</body>')))
+        self.assertEqual(len(receipt['observed_repository_links']),4)
+        self.assertTrue(all(link['repository_url'].startswith('https://github.com/org/') for link in receipt['observed_repository_links']))
+
     def test_archive_integrity_never_releases_investment_without_claim_review(self):
         from closed_loop.analysis_acceptance import gate_analysis
         p,response,req=fixture();candidate,record,_=verify((p,response,req))

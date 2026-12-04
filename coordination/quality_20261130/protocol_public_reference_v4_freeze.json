@@ -1,0 +1,6 @@
+{
+  "protocol_id": "QUALITY-PUBLIC-SOURCE-REFERENCE-20261202-004",
+  "canonical_sha256": "cbc5a5967160d6bac64889ad4f642e3c8a2132d03d0556ad093dfc8e09f69e63",
+  "original_case_manifest_sha256": "f63e2848742a3852cd032187230a31df40e84494e2452b556f38a03a56b9990f",
+  "quality_gate_passed": false
+}

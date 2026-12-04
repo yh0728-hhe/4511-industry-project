@@ -1,0 +1,313 @@
+{
+  "status": "FRESH_RETEST_EXECUTED_QUALITY_GATE_NOT_PASSED",
+  "protocol_id": "QUALITY-FRESH-RETEST-20261203-006",
+  "protocol_sha256": "1f0668cd1b4038fc4c8e040bab104a93095db6784e3d3daf7d295b3500074e62",
+  "new_cases_kept": [
+    "marr-labs",
+    "drymerge"
+  ],
+  "source_attempts": [
+    {
+      "company_ref": "marr-labs",
+      "original_url": "https://www.marrlabs.com/",
+      "status": "SOURCE_UNAVAILABLE_OR_REJECTED",
+      "source_count": 0,
+      "actual_http": 1
+    },
+    {
+      "company_ref": "marr-labs",
+      "original_url": "https://www.ycombinator.com/companies/marr-labs",
+      "status": "HISTORICAL_SOURCE_ADMITTED",
+      "source_count": 1,
+      "actual_http": 2,
+      "fact_id": "1b99f83338732852cc3584249db63f3ffea6bbc1fcbab77031a3d35ba7d699ad",
+      "context_sha256": "5a62b81072b5f77dbb346f48238ca068eb9927c7c280b8427bff400c35d7a11d"
+    },
+    {
+      "company_ref": "drymerge",
+      "original_url": "https://www.drymerge.com",
+      "status": "SOURCE_UNAVAILABLE_OR_REJECTED",
+      "source_count": 0,
+      "actual_http": 1
+    },
+    {
+      "company_ref": "drymerge",
+      "original_url": "https://www.ycombinator.com/companies/drymerge",
+      "status": "SOURCE_UNAVAILABLE_OR_REJECTED",
+      "source_count": 0,
+      "actual_http": 2
+    }
+  ],
+  "reference": {
+    "case": "marr-labs",
+    "status": "AI_PUBLIC_SOURCE_REFERENCE_CROSSCHECKED",
+    "answerability": {
+      "ANSWERABLE": 2,
+      "PARTIAL": 2,
+      "UNANSWERABLE": 1
+    },
+    "audit_verdicts": {
+      "ACCEPT": 5,
+      "REJECT": 0,
+      "UNRESOLVED": 0
+    },
+    "sufficient_source": false,
+    "required_full_questions": 3
+  },
+  "paired_cases": [
+    {
+      "case": "marr-labs",
+      "protocol_sha256": "1f0668cd1b4038fc4c8e040bab104a93095db6784e3d3daf7d295b3500074e62",
+      "binding_sha256": "ef217098dd5e57855ef1f18351f184984a9625620555992071ccf180719221cf",
+      "reference_answers_in_report_inputs": false,
+      "source_count": 1,
+      "source_HTTP": 0,
+      "quality_gate_passed": false,
+      "human_truth_verified": false,
+      "retries": false,
+      "status": "PAIRED_EXECUTION_RECORDED_NOT_A_QUALITY_RESULT",
+      "arm_statuses": [
+        {
+          "arm": "single_analyst",
+          "status": "EXECUTED_REVIEW_PENDING"
+        },
+        {
+          "arm": "committee",
+          "status": "EXECUTED_REVIEW_PENDING"
+        }
+      ],
+      "same_evidence": true,
+      "actual_outer_CLI": 12,
+      "ledger_status": "COMPLETED",
+      "seconds": 156.326,
+      "charged_usage": {
+        "total_cli": 38,
+        "by_kind": {
+          "pair": 24,
+          "evaluator": 14,
+          "retrieval": 0
+        },
+        "http": 13,
+        "unfinished": [],
+        "violations": []
+      }
+    },
+    {
+      "case": "drymerge",
+      "protocol_sha256": "1f0668cd1b4038fc4c8e040bab104a93095db6784e3d3daf7d295b3500074e62",
+      "binding_sha256": "ef217098dd5e57855ef1f18351f184984a9625620555992071ccf180719221cf",
+      "reference_answers_in_report_inputs": false,
+      "source_count": 0,
+      "source_HTTP": 0,
+      "quality_gate_passed": false,
+      "human_truth_verified": false,
+      "retries": false,
+      "status": "PAIRED_EXECUTION_RECORDED_NOT_A_QUALITY_RESULT",
+      "arm_statuses": [
+        {
+          "arm": "committee",
+          "status": "EXECUTED_REVIEW_PENDING"
+        },
+        {
+          "arm": "single_analyst",
+          "status": "EXECUTED_REVIEW_PENDING"
+        }
+      ],
+      "same_evidence": true,
+      "actual_outer_CLI": 0,
+      "ledger_status": "COMPLETED",
+      "seconds": 0.056,
+      "charged_usage": {
+        "total_cli": 38,
+        "by_kind": {
+          "pair": 24,
+          "evaluator": 14,
+          "retrieval": 0
+        },
+        "http": 13,
+        "unfinished": [],
+        "violations": []
+      }
+    }
+  ],
+  "report_review": [
+    {
+      "arm": "single_analyst",
+      "case": "marr-labs",
+      "protocol_sha256": "1f0668cd1b4038fc4c8e040bab104a93095db6784e3d3daf7d295b3500074e62",
+      "packet_sha256": "01df8510064838efe0e3be8365b7f53efad326ff6803d7749ea1eec285c97552",
+      "source_HTTP": 0,
+      "quality_gate_passed": false,
+      "human_truth_verified": false,
+      "private_code_or_Y_sent": false,
+      "legacy_report_sent": false,
+      "status": "FRESH_REPORT_REVIEW_FAILED_NO_RETRY",
+      "error_type": "BudgetStopped",
+      "actual_outer_CLI": 0,
+      "ledger_status": "FAILED",
+      "seconds": 0.003,
+      "charged_usage": {
+        "total_cli": 40,
+        "by_kind": {
+          "pair": 24,
+          "evaluator": 16,
+          "retrieval": 0
+        },
+        "http": 13,
+        "unfinished": [],
+        "violations": []
+      }
+    },
+    {
+      "arm": "committee",
+      "case": "marr-labs",
+      "protocol_sha256": "1f0668cd1b4038fc4c8e040bab104a93095db6784e3d3daf7d295b3500074e62",
+      "packet_sha256": "7b26107f3b76d5068b41acfee31eaa136066c7212ddbc912e511c80b0f030934",
+      "source_HTTP": 0,
+      "quality_gate_passed": false,
+      "human_truth_verified": false,
+      "private_code_or_Y_sent": false,
+      "legacy_report_sent": false,
+      "status": "FRESH_REPORT_REVIEW_FAILED_NO_RETRY",
+      "error_type": "BudgetStopped",
+      "actual_outer_CLI": 1,
+      "ledger_status": "FAILED",
+      "seconds": 60.618,
+      "charged_usage": {
+        "total_cli": 42,
+        "by_kind": {
+          "pair": 24,
+          "evaluator": 18,
+          "retrieval": 0
+        },
+        "http": 13,
+        "unfinished": [],
+        "violations": []
+      }
+    }
+  ],
+  "critical_diagnostics": [
+    {
+      "case": "marr-labs",
+      "arm": "single_analyst",
+      "diagnostic_only": true,
+      "full_atomic_support_assessment": false,
+      "quality_gate_passed": false,
+      "source_HTTP": 0,
+      "accepted_critical_findings": 0,
+      "disputed_critical_findings": 0,
+      "no_issue_is_not_a_quality_pass": true,
+      "status": "CRITICAL_DIAGNOSTIC_COMPLETED",
+      "scan_status": "NO_CRITICAL_ISSUE_IDENTIFIED",
+      "scan_findings": 0,
+      "actual_outer_CLI": 1,
+      "seconds": 10.33,
+      "charged_usage": {
+        "total_cli": 43,
+        "by_kind": {
+          "pair": 24,
+          "evaluator": 19,
+          "retrieval": 0
+        },
+        "http": 13,
+        "unfinished": [],
+        "violations": []
+      }
+    },
+    {
+      "case": "marr-labs",
+      "arm": "committee",
+      "diagnostic_only": true,
+      "full_atomic_support_assessment": false,
+      "quality_gate_passed": false,
+      "source_HTTP": 0,
+      "accepted_critical_findings": 0,
+      "disputed_critical_findings": 0,
+      "no_issue_is_not_a_quality_pass": true,
+      "status": "CRITICAL_DIAGNOSTIC_COMPLETED",
+      "scan_status": "NO_CRITICAL_ISSUE_IDENTIFIED",
+      "scan_findings": 0,
+      "actual_outer_CLI": 1,
+      "seconds": 13.433,
+      "charged_usage": {
+        "total_cli": 44,
+        "by_kind": {
+          "pair": 24,
+          "evaluator": 20,
+          "retrieval": 0
+        },
+        "http": 13,
+        "unfinished": [],
+        "violations": []
+      }
+    }
+  ],
+  "per_arm_usage": [
+    {
+      "arm": "single_analyst",
+      "calls": 1,
+      "seconds": 11.5,
+      "proposal": "MORE_DILIGENCE"
+    },
+    {
+      "arm": "committee",
+      "calls": 11,
+      "seconds": 144.773,
+      "proposal": "MORE_DILIGENCE"
+    }
+  ],
+  "metrics": {
+    "full_factual_support_rate": null,
+    "question_coverage_rate": null,
+    "current_whole_workflow_accuracy": null,
+    "outcome_prediction_confusion_matrix": null,
+    "retrieval_recall": null,
+    "baseline_superiority_established": false,
+    "critical_scan_negative_does_not_certify_full_report": true
+  },
+  "failure_explanations": [
+    "Baseline typed review: unsupported typing.Optional schema before provider dispatch;0 actual calls,2 reserved charged. Failure preserved, no retry.",
+    "Committee typed review: one provider call timed out at60seconds;2 reserved charged. Failure preserved, no retry.",
+    "Marr Labs reference has2full/2partial/1unanswerable questions, below unchanged3full sufficiency criterion.",
+    "DryMerge has no admitted source after visible and existing captured-payload gates; no substitute case."
+  ],
+  "repairs": {
+    "shared_schema_Optional_Union_compatibility": "fixed after sealed runs;49 targeted and1455 offline tests pass, no semantic retest",
+    "full_offline_suite": {
+      "run": 1455,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 7,
+      "seconds": 23.817
+    }
+  },
+  "usage": {
+    "cumulative_charged": {
+      "total_cli": 44,
+      "by_kind": {
+        "pair": 24,
+        "evaluator": 20,
+        "retrieval": 0
+      },
+      "http": 13,
+      "unfinished": [],
+      "violations": []
+    },
+    "recorded_actual_cli": 39,
+    "new_actual_cli": 17,
+    "new_charged_cli": 20,
+    "new_source_HTTP": 6,
+    "caps": {
+      "CLI": 72,
+      "source_HTTP": 20
+    },
+    "paid_API_created": false
+  },
+  "source_core_mutated_during_evaluation": false,
+  "post_evaluation_core_repair_requires_new_candidate": true,
+  "no_sealed_reruns": true,
+  "Y_changed": false,
+  "training_run": false,
+  "quality_gate_passed": false,
+  "Jeff_trial_acceptance_passed": false
+}
