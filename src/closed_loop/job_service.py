@@ -118,6 +118,7 @@ class ResearchJobService:
                 discovery_factory=make_discovery_factory(request,self._executable,verify_packages=extra['verify_packages'],recorder_factory=recorder),
                 http_client=ArchiveHTTPClient(executor=deferred(root/'archive_wire')),approved=True,
                 check_argument_support=extra['check_argument_support'],max_sources=extra['max_sources'],verify_publishers=extra['verify_publishers'],
+                seed_official_root=extra['seed_official_root'],
                 enable_yc_profiles=extra['enable_yc_profiles'],max_specialists=extra['max_specialists'],publisher_max_body_bytes=extra['publisher_max_body_bytes'],
                 preliminary_screen=extra['preliminary_screen'],verify_packages=extra['verify_packages'],
                 registry_http_client=IsolatedRegistryHTTPClient(executor=deferred(root/'registry_wire')) if extra['verify_packages'] else None,

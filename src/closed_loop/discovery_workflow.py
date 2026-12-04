@@ -35,7 +35,7 @@ _REQUIRED_CONFIG_KEYS = frozenset({
     'max_specialists', 'max_sources', 'check_argument_support',
     'verify_publishers', 'publisher_max_body_bytes',
 })
-_OPTIONAL_CONFIG_KEYS = frozenset({'preliminary_screen','verify_packages','analysis_cli_stream_output','analysis_cli_effort','sealed_warc_bundle','verify_commoncrawl','commoncrawl_collection','verify_linked_repositories','enable_yc_profiles','sealed_profile_bundle','sealed_profile_payload_bundle'})
+_OPTIONAL_CONFIG_KEYS = frozenset({'preliminary_screen','verify_packages','analysis_cli_stream_output','analysis_cli_effort','sealed_warc_bundle','verify_commoncrawl','commoncrawl_collection','verify_linked_repositories','enable_yc_profiles','sealed_profile_bundle','sealed_profile_payload_bundle','seed_official_root'})
 _SOURCE_POLICY = 'archived-web-discovery-managed-search-v1'
 
 
@@ -188,6 +188,9 @@ def _parse_config(config):
     sealed_profile_payload=validate_sealed_profile_config(config.get('sealed_profile_payload_bundle'))
     if (sealed_profile is not None or sealed_profile_payload is not None) and not enable_yc_profiles:raise ValueError('SEALED_PROFILE_REQUIRES_PROFILE_OPT_IN')
 
+    seed_official_root=config.get('seed_official_root',False)
+    if type(seed_official_root) is not bool:raise ValueError('EXPLICIT_OFFICIAL_ROOT_SEED_BOOLEAN_REQUIRED')
+
     verify_packages = config.get('verify_packages', False)
     if type(verify_packages) is not bool:
         raise ValueError('EXPLICIT_BOOLEAN_PACKAGE_FLAG_REQUIRED')
@@ -220,6 +223,7 @@ def _parse_config(config):
     prompt_version = (f'discovery-workflow-v1:{prompt_fingerprint()}:'
         f'support={check_argument_support}:publishers={verify_publishers}:packages={verify_packages}')
     if enable_yc_profiles:prompt_version += ':yc_profiles=True'
+    if seed_official_root:prompt_version += ':seed_official_root=True'
     if sealed_profile is not None:
         import hashlib
         prompt_version += ':sealed_profile='+hashlib.sha256(json.dumps(sealed_profile,sort_keys=True).encode()).hexdigest()
@@ -243,7 +247,7 @@ def _parse_config(config):
         publisher_max_body_bytes=publisher_max_body_bytes, preliminary_screen=preliminary_screen,verify_packages=verify_packages,
         analysis_cli_stream_output=analysis_stream,analysis_cli_effort=analysis_effort,sealed_warc_bundle=sealed_bundle,
         verify_commoncrawl=verify_commoncrawl,commoncrawl_collection=commoncrawl_collection,
-        verify_linked_repositories=verify_linked_repositories,enable_yc_profiles=enable_yc_profiles,sealed_profile_bundle=sealed_profile,sealed_profile_payload_bundle=sealed_profile_payload)
+        verify_linked_repositories=verify_linked_repositories,enable_yc_profiles=enable_yc_profiles,sealed_profile_bundle=sealed_profile,sealed_profile_payload_bundle=sealed_profile_payload,seed_official_root=seed_official_root)
 
 
 def _validate_analysis_options(stream_output, effort):
@@ -342,6 +346,7 @@ def main(argv=None):
             http_client=ArchiveHTTPClient(executor=DeferredRecordingExecutor(Path(args.output_dir)/'archive_wire')), approved=True,
             check_argument_support=extra['check_argument_support'],
             max_sources=extra['max_sources'], verify_publishers=extra['verify_publishers'],enable_yc_profiles=extra['enable_yc_profiles'],
+            seed_official_root=extra['seed_official_root'],
             max_specialists=extra['max_specialists'],
             publisher_max_body_bytes=extra['publisher_max_body_bytes'],
             preliminary_screen=extra['preliminary_screen'],

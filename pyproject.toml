@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "closed-loop-research-mcp"
+version = "0.1.0.dev20261203"
+description = "IEOR 4511 historical startup research as a local MCP server (compatibility preview; analysis quality not accepted)."
+readme = "MCP_INSTALL.md"
+requires-python = ">=3.10"
+dependencies = ["mcp==2.3.0"]
+
+[project.scripts]
+closed-loop-mcp = "closed_loop.mcp_entry:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["closed_loop*"]
+
+[tool.setuptools.package-data]
+closed_loop = ["data/*.csv", "vendor/LICENSE-*"]

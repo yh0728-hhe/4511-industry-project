@@ -33,7 +33,7 @@ class DiscoveredResearchProvider:
     """
     controls_historical_navigation = True
 
-    def __init__(self, request, gateway, budget, discovery_factory, archive_provider, *, max_sources=3, publisher_verifier=None, package_verifier=None, commoncrawl_verifier=None, initial_hint_source=None, repository_verifier=None):
+    def __init__(self, request, gateway, budget, discovery_factory, archive_provider, *, max_sources=3, publisher_verifier=None, package_verifier=None, commoncrawl_verifier=None, initial_hint_source=None, repository_verifier=None, seed_official_root=False):
         if gateway.request != request or budget.bound_request != request:
             raise ValueError('request/gateway/budget contexts must match')
         if (archive_provider.request != request or archive_provider.gateway is not gateway
@@ -92,6 +92,15 @@ class DiscoveredResearchProvider:
         self.discovery_factory = discovery_factory
         self.archive_provider = archive_provider
         self.max_sources = max_sources
+        if type(seed_official_root) is not bool:
+            raise ValueError('seed_official_root must be a bool')
+        # Opt-in (default False keeps the frozen behaviour byte-for-byte in effect):
+        # try the declared official homepage through the first-party exact-anchor
+        # verifier once per run, and do not spend verification slots re-checking a
+        # URL already attempted in an earlier discovery pass.
+        self.seed_official_root = seed_official_root
+        self._official_root_tried = set()
+        self._attempted_urls = set()
         self.trace = []
 
     @property
@@ -101,7 +110,7 @@ class DiscoveredResearchProvider:
         fingerprint = dict(component='DiscoveredResearchProvider-v1',
             domain_anchors=dict(sorted(self.archive_provider.domain_anchors.items())),
             initial_link_hints=self._initial_link_hints,
-            max_sources=self.max_sources,publisher_enabled=self.publisher_verifier is not None,
+            max_sources=self.max_sources,seed_official_root=self.seed_official_root,publisher_enabled=self.publisher_verifier is not None,
             yc_profile_context_enabled=bool(self.publisher_verifier and getattr(self.publisher_verifier,'enable_yc_profiles',False)),
             package_enabled=self.package_verifier is not None,
             repository_association_fingerprint=(self.repository_verifier.association_fingerprint if self.repository_verifier else None),
@@ -230,15 +239,26 @@ class DiscoveredResearchProvider:
             raise BudgetStopped(self.call_budget.stop_reason)
         self.trace.append(dict(event='DISCOVERY_COMPLETE', status=result.status,
             lead_count=len(result.source_urls)))
-        if result.status == 'NO_LEADS' or not result.source_urls:
+        seeded=()
+        if self.seed_official_root and subject not in self._official_root_tried:
+            self._official_root_tried.add(subject)
+            root_url='https://'+domain+'/'
+            if root_url not in result.source_urls:
+                seeded=(root_url,)
+                self.trace.append(dict(event='OFFICIAL_ROOT_SEEDED',url_sha256=digest(root_url)))
+        if (result.status == 'NO_LEADS' or not result.source_urls) and not seeded:
             return ()
         found = []
         attempted = 0
         def host_of(url):
             try:return urlsplit(url).hostname
             except ValueError:return None
-        ordered=sorted(result.source_urls,key=lambda u:host_of(u)!=domain)
+        ordered=list(seeded)+sorted(result.source_urls,key=lambda u:host_of(u)!=domain)
         for url in ordered:
+            if self.seed_official_root:
+                if url in self._attempted_urls:
+                    self.trace.append(dict(event='DISCOVERED_URL_ALREADY_ATTEMPTED',url_sha256=digest(url)))
+                    continue
             try:
                 self.call_budget.check()
             except BudgetStopped as exc:
@@ -263,6 +283,8 @@ class DiscoveredResearchProvider:
                     reason='SOURCE_VERIFICATION_CAP'))
                 continue
             attempted += 1
+            if self.seed_official_root:
+                self._attempted_urls.add(url)
             try:
                 verifier=(self.archive_provider if host==domain else
                     self.package_verifier if package_supported else

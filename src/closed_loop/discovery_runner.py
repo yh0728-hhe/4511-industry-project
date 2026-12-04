@@ -40,7 +40,7 @@ def execute_discovery_run(*,request,output_dir,backend_factory,discovery_factory
                           approved=False,domain_anchors=None,check_argument_support=True,max_sources=2,verify_publishers=False,
                           max_specialists=2,publisher_max_body_bytes=262144,preliminary_screen=False,
                           verify_packages=False,registry_http_client=None,sealed_warc_bundle=None,
-                          verify_commoncrawl=False,commoncrawl_http_client=None,commoncrawl_collection=None,verify_linked_repositories=False,enable_yc_profiles=False,sealed_profile_bundle=None,sealed_profile_payload_bundle=None):
+                          verify_commoncrawl=False,commoncrawl_http_client=None,commoncrawl_collection=None,verify_linked_repositories=False,enable_yc_profiles=False,sealed_profile_bundle=None,sealed_profile_payload_bundle=None,seed_official_root=False):
     """One exclusive bounded run; no retry, fallback, scheduler or resume.
 
     Search reservations count managed discovery invocations plus direct archive
@@ -80,6 +80,7 @@ def execute_discovery_run(*,request,output_dir,backend_factory,discovery_factory
     if enable_yc_profiles and not verify_publishers:raise ValueError('YC profile requires publisher opt-in')
     if type(preliminary_screen) is not bool:raise ValueError('explicit preliminary-screen boolean required')
     if type(check_argument_support) is not bool:raise ValueError('explicit support boolean required')
+    if type(seed_official_root) is not bool:raise ValueError('explicit official-root seed boolean required')
     if type(max_sources) is not int or not 1<=max_sources<=3:raise ValueError('max_sources must be 1..3')
     if not callable(backend_factory) or not callable(discovery_factory) or not callable(getattr(http_client,'get',None)):
         raise ValueError('explicit backend, discovery and HTTP implementations required')
@@ -128,7 +129,7 @@ def execute_discovery_run(*,request,output_dir,backend_factory,discovery_factory
         component_sha256={name:digest(Path(__file__).with_name(name).read_text(encoding='utf-8')) for name in code_names},
         domain_anchors=anchors,deadline=request.deadline.isoformat(),max_model_calls=request.max_model_calls,
         max_search_reservations=request.max_search_calls,max_research_passes=request.max_research_passes,
-        max_sources=max_sources,argument_support_check_enabled=check_argument_support,
+        max_sources=max_sources,argument_support_check_enabled=check_argument_support,official_root_seed_enabled=seed_official_root,
         commoncrawl_verification_enabled=verify_commoncrawl,commoncrawl_collection=commoncrawl_collection,
         linked_repository_verification_enabled=verify_linked_repositories,
         linked_repository_targets=([item['repository_url'] for item in bootstrap[2]['observed_repository_links']] if bootstrap and verify_linked_repositories else []),
@@ -224,7 +225,7 @@ def execute_discovery_run(*,request,output_dir,backend_factory,discovery_factory
             package=DiscoveredPackageVerifier(request,gateway,budget,registry_recording,root/'registry_verification')
         provider=DiscoveredResearchProvider(request,gateway,budget,factory,archive,max_sources=max_sources,publisher_verifier=publisher,package_verifier=package,commoncrawl_verifier=cc_verifier,
             initial_hint_source=(bootstrap[0],tuple(bootstrap_hints)) if bootstrap else None,
-            repository_verifier=repository)
+            repository_verifier=repository,seed_official_root=seed_official_root)
         committee=NativeDialecticCommittee(backend,budget,NativeConfig(selection_policy='balanced_per_side'))
         if check_argument_support:
             from .evidence_checked_committee import EvidenceCheckedCommittee
