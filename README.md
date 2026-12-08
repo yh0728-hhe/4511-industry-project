@@ -188,3 +188,7 @@ Decisions, corrections and uncertainty sets: [`docs/research_log/2026-10-29_y_me
 ### 2026-12-08 — MCP 0.1.18 install link
 
 Live research MCP 0.1.18 (screening-analyst output: INVEST/PASS lean with confidence, cited reasons, founder questions) is in [`mcp_release/0.1.18/`](mcp_release/0.1.18/README.md) on branch `mcp-install-0.1.18`. Install by pasting one sentence into Claude; see that folder's README. Accuracy: validated only for follow-on funding (y2) ranking, see `ACCURACY_RESULT_20261207.md`; Series A not validated; not investment advice.
+
+### 2026-12-08 — MCP 0.1.19 (replaces 0.1.18)
+
+Install link: `https://raw.githubusercontent.com/yh0728-hhe/4511-industry-project/mcp-install-0.1.18/mcp_release/0.1.19/INSTALL_FOR_AGENT.md`. Fixes company-rename detection (always reads the company's own YC profile first) and number-check false alarms. See [`mcp_release/0.1.19/`](mcp_release/0.1.19/README.md).
