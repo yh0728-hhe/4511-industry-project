@@ -184,3 +184,7 @@ Decisions, corrections and uncertainty sets: [`docs/research_log/2026-10-29_y_me
 - **Dataset:** [`results/verified/funding_y_v1/`](results/verified/funding_y_v1/) — 240 companies, 53 confirmed positive, 187 UNKNOWN. UNKNOWN is not zero, and there are no verified negatives. The 2026-11-18 composite-Y snapshot in `data/team_snapshot_20261118/` is unchanged.
 - **Code:** `src/`, `tests/` and `scripts/` updated to the private development branch, including the quality-acceptance tools (shared budget ledger, binding checks, reviewer packets). Offline suite on this branch: 1580 run, 0 failures, 9 optional skips. The tests check mechanics and safeguards; they are not evidence of analysis quality.
 - **Evaluation records:** `coordination/quality_20261130/` holds frozen protocols, case splits, hashes and receipts. Raw source text, billing records and personal speaking notes are not included.
+
+### 2026-12-08 — MCP 0.1.18 install link
+
+Live research MCP 0.1.18 (screening-analyst output: INVEST/PASS lean with confidence, cited reasons, founder questions) is in [`mcp_release/0.1.18/`](mcp_release/0.1.18/README.md) on branch `mcp-install-0.1.18`. Install by pasting one sentence into Claude; see that folder's README. Accuracy: validated only for follow-on funding (y2) ranking, see `ACCURACY_RESULT_20261207.md`; Series A not validated; not investment advice.
